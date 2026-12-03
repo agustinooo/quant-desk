@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-03T07:59:34-05:00",
-  "count": 102,
+  "updated_at": "2026-12-03T08:54:41-05:00",
+  "count": 103,
   "briefs": [
+    {
+      "date": "2026-12-03",
+      "type": "postdata",
+      "path": "briefs/2026-12-03_postdata.json",
+      "md_path": "briefs/2026-12-03_postdata.md",
+      "generated_at": "2026-12-03T08:54:00-05:00",
+      "summary": "_As of ~8:54 AM ET. ETF pre-market data is live to 8:53. Futures, VIX and yields come from Yahoo, delayed about 10 min (last print 8:38\u20138:43)._"
+    },
     {
       "date": "2026-12-03",
       "type": "premarket",
