@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-03T08:54:41-05:00",
-  "count": 103,
+  "updated_at": "2026-12-03T16:21:47-05:00",
+  "count": 104,
   "briefs": [
+    {
+      "date": "2026-12-03",
+      "type": "close",
+      "path": "briefs/2026-12-03_close.json",
+      "md_path": "briefs/2026-12-03_close.md",
+      "generated_at": "2026-12-03T16:10:00-05:00",
+      "summary": "_Data from Yahoo Finance: ETFs are 4:00 PM closes; futures are last prints at ~4:10 PM ET, not settlement prices. Index closes come from RTTNews/MetaCap. Headline times are ET._"
+    },
     {
       "date": "2026-12-03",
       "type": "postdata",
