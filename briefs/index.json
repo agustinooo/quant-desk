@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-03T16:21:47-05:00",
-  "count": 104,
+  "updated_at": "2026-12-03T17:12:32-05:00",
+  "count": 105,
   "briefs": [
+    {
+      "date": "2026-12-03",
+      "type": "afterhours",
+      "path": "briefs/2026-12-03_afterhours.json",
+      "md_path": "briefs/2026-12-03_afterhours.md",
+      "generated_at": "2026-12-03T17:12:00-05:00",
+      "summary": "No alert tonight. Futures are flat against the 4:00 PM recap, no mega-cap or major semi reported, and there's been no major breaking news since the close. The only after-hours moves are in mid-cap sof"
+    },
     {
       "date": "2026-12-03",
       "type": "close",
