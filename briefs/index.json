@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-04T16:21:57-05:00",
-  "count": 108,
+  "updated_at": "2026-12-04T17:08:02-05:00",
+  "count": 109,
   "briefs": [
+    {
+      "date": "2026-12-04",
+      "type": "afterhours",
+      "path": "briefs/2026-12-04_afterhours.json",
+      "md_path": "briefs/2026-12-04_afterhours.md",
+      "generated_at": "2026-12-04T17:10:00-05:00",
+      "summary": "Alert: major NVDA news after the close. At 4:46 PM ET NVDA filed a late 10-Q. It disclosed material weaknesses in internal control over financial reporting, and its board is probing CEO Huang over a c"
+    },
     {
       "date": "2026-12-04",
       "type": "close",
