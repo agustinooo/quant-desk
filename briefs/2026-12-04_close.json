@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "type": "close",
+  "generated_at": "2026-12-04T16:10:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_Data from Yahoo Finance: ETFs are 4:00 PM closes; futures are last prints at ~4:10 PM ET, not settlement prices; 10y (TNX) last 2:59 PM. Headline times are ET._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": 21.73,
+      "us10y": 5.022,
+      "dxy": 104.94,
+      "wti": null,
+      "brent": 91.63,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Close Recap: Fri Dec 4, 2026 (NFP day)\n_Data from Yahoo Finance: ETFs are 4:00 PM closes; futures are last prints at ~4:10 PM ET, not settlement prices; 10y (TNX) last 2:59 PM. Headline times are ET._\n\n**⚠️ Quant Data is still signed out.** /page/built-in/exposure shows \"Logging in…\" and then redirects to `/pricing?planType=OPTIONS`. This is the 6th check in a row. There's no EOD net GEX, flip, walls or 9k+ contract prints. The contract-flow widget wasn't touched (Session Date still May 29). **Please sign in again in the box browser.**\n\n**In one line:** the NFP miss (-6K) gap-up faded at the open. An NVDA pile-on (-7.8%) dragged NQ down -2.9%. The lows came at 3:25 PM right after the NYT China-hacking headlines. VIX went to 21.7 (+18%) and BTC fell below $50K. Small caps held up best.\n\n## Closes\n| | Close | Chg | High | Low |\n|---|---|---|---|---|\n| SPY | 728.08 | **-1.50%** | 736.20 (09:34) | 725.66 (15:25) |\n| QQQ | 654.41 | **-2.64%** | 663.90 (09:33) | 652.06 (15:25) |\n| IWM | 275.83 | -0.32% | 278.25 (09:33) | 275.25 (15:25) |\n| ES | 7,290.50 | -1.69% | RTH 7,384.00 / O/N 7,420.25 | 7,278.25 (15:25) |\n| NQ | 26,854.50 | **-2.90%** | RTH 27,306.75 / O/N 27,737 | 26,818.75 (15:25) |\n| RTY | 2,769.90 | -0.46% | 2,797.30 (09:33) | RTH 2,767.20 / O/N 2,758.50 |\n- **Index closes:** S&P 500 7,297.07 (-1.47%), Nasdaq 24,186.78 (-2.37%), NDX 26,895.39 (-2.59%), Dow 50,760.79 (-0.77%), R2K 2,772.90 (-0.21%).\n- **Shape:** highs at 9:33–9:34, a steady bleed after that, and a second leg down from 3:00. The lows printed at 3:25, with a small bounce into the close.\n\n## Morning levels: held or broke\n**SPY:** the NFP pop above the PMH failed at the open. It opened 734.11, already below the 736.0 failure line, and its high of 736.20 never got near the PDH of 740.7. **The PDL 733.0 broke** on the 9:45 15-min close (732.37). **The PML 729.7 and the untested 728.8 broke** at 10:00 (low 728.92), with 15-min closes below them from 12:45. It closed near the lows.\n**QQQ:** **the 663.4–663.8 rejection worked exactly as planned.** It tagged 663.90 at 9:33 and was rejected, a failed reclaim. Price then slid to the **PML of 654.8 and the untested 653.4, tagged at 10:00 (653.66)**. It held there midday, then broke through on the 3:15 15-min close (652.90, low 652.06). It closed at 654.41, back just under the PML. **649.35 is the next untested low.**\n**IWM:** it broke the untested 277.78 at the open (high 278.25), then **failed back under the PDH of 276.9** on the 10:00 15-min close. It chopped around 276.9–277.7 into midday, then faded. **The PML of 274.4 held** (low 275.25). It was the relative-strength name again.\n\n## Drivers\n- **Data:** **NFP came in at -6K** vs 92K expected (prior revised to 144K). Unemployment 4.0%, AHE +0.2% m/m and 3.0% y/y. **Michigan sentiment came in at 55.7** vs 53.4 expected. 1-yr inflation expectations were 3.5% and 5-yr 3.2% (Nasdaq calendar). The dovish data produced the pre-market pop but couldn't hold it.\n- **NVDA (-7.81%, 138.81):**\n  - Semafor reported NVDA is likely to delay its 10-Q.\n  - NYT reported NVDA ignored warning signs of chip smuggling to China (10:24).\n  - CBS reported that VSTECS, a \"core\" NVDA distributor, is part-owned by China and has military links (10:54).\n  - NYT reported Huang's security clearance was revoked after his November resignation (12:48).\n  - Rep. Meeks will call Huang back to testify in 2027.\n  - Headlines at 12:42 ET said \"Nvidia stock falls 9%, hitting session low.\"\n- **AI/credit:** the OpenAI revenue-miss story carried over. **Oracle's 5-yr CDS hit a new peak of 384.9** (+21bp, Markit), and its 2031 bond yield hit a record 8.47%. FT said Anthropic and OpenAI systems are vulnerable to Chinese state hackers. The EU opened probes into AI agent escapes.\n- **3:23–3:25 PM:** the NYT reported **China likely hacked several US agencies, including CIA/FBI networks.** That set the session lows.\n- **Crypto:** **BTC fell below $50K** at 1:01 PM on AI-encryption fears. It's now about $48.5K (-8%). The crypto Fear & Greed index is at 6/100.\n- **Fed/politics:**\n  - Hassett: \"Think the Fed will raise rates, but they shouldn't.\" He also said \"this is what full employment looks like.\"\n  - Earlier this morning, FJ: traders kept bets on a hike at next week's FOMC (Dec 8–9).\n  - Trump spoke at TSMC Arizona: \"TSMC investment now $365b.\"\n- **Geopolitics:** UKMTO reclassified the tanker fire 9nm east of Fujairah as an attack by projectile (3:35). Fars News/IRGC said a tanker exploded in the eastern Strait of Hormuz. CENTCOM struck another Iranian mine-laying drone. Russian missile incursions into Poland were called an \"attack\" by Germany's military chief.\n- Sources: Financial Juice RSS; X (DeItaone, FirstSquawk, LiveSquawk, zerohedge); Nasdaq and ForexFactory calendars; Yahoo Finance.\n\n## Macro\n- **VIX** 21.73 (**+17.7%**). The low was 18.98 at 8:56, the high 22.42 at 3:28.\n- **10y** 5.022% (-5bp, range 5.00–5.08). 13-wk bill 4.22%.\n- **DXY** 104.94 (-0.1%).\n- **WTI** settled $83.15 (-1.43%) and **Brent** $91.63 (-1.41%) (FJ). The WTI low was $81.65 at 10:21.\n- **Gold** futures 3,805.9 (+0.9%), near the session high.\n\n## Positioning (GEX / flow)\n- **Not available, because Quant Data is signed out.** There's no net GEX, flip, walls or 9k+ prints.\n- **Price only:** a VIX expansion into the close with the lows at the bell is a short-gamma-style tape. Your history studies found the deepest negative-gamma readings came before snap-backs on a catalyst, but GEX would be needed to confirm that.\n\n## After the close tonight\n- Nothing major. Nasdaq's Friday list is micro-caps only (AREC, SIDU, TORO and others).\n- **Weekend risk:** NVDA filing and Huang headlines, the China-hacks story, Hormuz/Iran (Araghchi is at the Doha Forum tonight), and BTC trading 24/7 below $50K.\n\n## Next session: Mon Dec 7 (FOMC Tue–Wed Dec 8–9; blackout in effect)\n- **Monday calendar (Nasdaq):** 10:00 CB Employment Trends; 11:00 NY Fed 1-yr inflation expectations (prior 3.9%); 11:30 3- and 6-month bill auctions; **1:00 PM 3-yr note auction**; 3:00 PM consumer credit.\n- **Previous-day levels for Monday (RTH):**\n  - **SPY** PDH 736.20 / PDL 725.66 (close 728.08)\n  - **QQQ** PDH 663.90 / PDL 652.06 (close 654.41). The next untested low is 649.35, then 643.83.\n  - **IWM** PDH 278.25 / PDL 275.25 (close 275.83)\n  - **ES** RTH 7,384 / 7,278.25 · **NQ** RTH 27,306.75 / 26,818.75 · **RTY** RTH 2,797.3 / 2,767.2\n- **Overhead references:** SPY 729.7/733.0 (Friday's PML/PDL, now resistance) and QQQ 663.4–663.9 (the rejection zone, which is now the PDH).\n- Rebuild the pre-market range Monday morning. As usual: no trades inside it and nothing before 9:45.\n\n_Information, not advice._\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-04_close.md"
+}
