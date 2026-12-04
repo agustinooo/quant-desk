@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "type": "postdata",
-  "generated_at": "2026-12-03T08:54:00-05:00",
+  "generated_at": "2026-12-04T08:55:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:54 AM ET. ETF pre-market data is live to 8:53. Futures, VIX and yields come from Yahoo, delayed about 10 min (last print 8:38–8:43)._",
+  "summary": "_As of ~8:55 AM ET. ETF pre-market data is live to 8:54–8:55. Futures, VIX and 10y come from Yahoo, delayed (last prints 8:39–8:45). Data comes from Financial Juice and CNBC/BLS._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 733.33,
+      "spot": 737.15,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 662.4,
+      "spot": 663.16,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 275.2,
+      "spot": 277.35,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -99,10 +99,10 @@
     "calendar": null,
     "earnings": null,
     "headlines": [
-      "The Huang hearing is under way. Sen. Cotton: \"No doubt China had access to chips above NVIDIA's H200.\" Sen. Rounds: need to keep China from the most advanced chips. Sen. Warren: focusing on national security and corruption, will tighten chip loopholes. NVDA ~147.9 pre-market (Yahoo), up from ~145.4 at the 8:00 brief.",
-      "FJ: \"first broad risk-off mood since the US-Iran conflict; crypto fears and NVDA in focus.\"",
-      "Trump on Iran: \"We could end it very quickly.\" He also denies a report that he's replacing Hegseth.",
-      "@Team2Trading 8:53: \"Overnight session on $SPY giving us a masterclass on support & resistance\" (chart only)."
+      "8:27–8:41 Trump: \"Personally don't want to lose [Nvidia's] Huang … he should still be running the company.\" He also said \"Nvidia's next chip is far better than Blackwell,\" he's \"meeting TSMC today,\" and TSMC \"probably will do something in Texas.\"",
+      "8:11 SK Hynix dropped its $45B NAND factory plan in upstate New York.",
+      "7:55 UKMTO: a tanker has an engine-room fire, cause unconfirmed.",
+      "The OpenAI revenue-miss story is still what's driving NQ's underperformance against the other indexes."
     ],
     "cross_asset": {
       "vix": null,
@@ -114,7 +114,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Thu Dec 3, 2026\n_As of ~8:54 AM ET. ETF pre-market data is live to 8:53. Futures, VIX and yields come from Yahoo, delayed about 10 min (last print 8:38–8:43)._\n\n**Verdict: drastic enough to flag.** Claims were a large beat, the lowest since 1969 per Financial Juice. The gap-down is being bought: NQ is up about 0.5% since 8:00, QQQ is back at its PDL, and VIX is fading.\n\n## 8:30 data\n| Release | Actual | Consensus | Prior |\n|---|---|---|---|\n| Initial jobless claims | **181K** | 191.5–193K (range 190–198K) | 189K (rev. 191K) |\n| Continuing claims | 1.73M | 1.7075M | 1.697M |\n| 4-week avg | 194K | – | 196.5K (rev.) |\n- Initial claims came in below even the lowest forecast. Econoday says this \"helps seal a Fed rate hike next week,\" which is a hawkish read. Continuing claims were a bit higher than expected.\n- Coming up: S&P Services PMI at 9:45 and **ISM Services at 10:00** (consensus ~54.5). **NFP tomorrow at 8:30.**\n\n## Market reaction (8:00 → now)\n| | 8:00 | 8:29 | Now | Since 8:00 | vs prior settle |\n|---|---|---|---|---|---|\n| ES | 7,325.0 | 7,342.0 | 7,348.25 (8:43) | **+0.32%** | -0.90% |\n| NQ | 27,071 | 27,174 | 27,204 (8:43) | **+0.49%** | -0.77% |\n| RTY | 2,764.1 | 2,766.3 | 2,765.3 (8:43) | +0.04% | -0.72% |\n| VIX | 21.52 | 20.92 | 20.84 (8:38) | -0.7 pt | +13% |\n| 10y | – | 5.024% | 5.024% | flat | -5bp |\n| 5y | – | 4.862% | 4.86% | flat | -6bp |\n- Futures set their overnight lows at 7:49–7:55 (ES 7,315.5, NQ 27,012), then bounced into the data and popped on the release. The 8:31 highs were ES 7,349.5 and NQ 27,223.5, and price has held near them since. There was no follow-through selling.\n- Yields barely moved on a hawkish-looking number. The hearing headlines and the risk-off mood are still driving.\n\n## ETFs vs Team2Trading levels\n**SPY** 733.33 (8:00 = 730.17, +0.43%)\n- **The PML moved lower:** SPY printed **729.20 at 7:55**, before the data, below the 729.37 in the 8:00 brief. PM range is now **729.20–739.82**.\n- Price is mid-range, below the PDL of 736.75, which is now resistance. The 734.2 area (200-day SMA, per X chatter) is the next test overhead.\n\n**QQQ** 662.40 (8:00 = 657.99, +0.67%). High since 8:30: 662.87.\n- **QQQ is reclaiming its PDL of 662.01**, which is also where the 2-min 200 EMA sat at 8:00 (~662.2). This is the key line.\n- The PML of 656.56 held. PM range is 656.56–670.71.\n\n**IWM** 275.20 (8:00 = 274.87, +0.12%)\n- Back above the PDL of 274.75 but flat. The PML of 274.46 held, and the 275.9 area (2-min 200 EMA at 8:00) is overhead. IWM is the laggard on this bounce.\n\nNone of them broke the pre-market high or low on the news. All three are inside their PM ranges, which are no-trade zones until a 15-min close beyond them after 9:45.\n\n## Positioning (GEX / flow)\n- **Not available: Quant Data is still signed out.** The Exposure page redirects to `/pricing?planType=OPTIONS`, the fourth check in a row. There's no flip, walls, magnets or 9k+ contract prints. The box browser needs a fresh sign-in.\n\n## Breaking headlines since 8:00 (Financial Juice)\n- **The Huang hearing is under way.** Sen. Cotton: \"No doubt China had access to chips above NVIDIA's H200.\" Sen. Rounds: need to keep China from the most advanced chips. Sen. Warren: focusing on national security and corruption, will tighten chip loopholes. NVDA ~147.9 pre-market (Yahoo), up from ~145.4 at the 8:00 brief.\n- FJ: \"first broad risk-off mood since the US-Iran conflict; crypto fears and NVDA in focus.\"\n- Trump on Iran: \"We could end it very quickly.\" He also denies a report that he's replacing Hegseth.\n- @Team2Trading 8:53: \"Overnight session on $SPY giving us a masterclass on support & resistance\" (chart only).\n\n## Updated game plan (information, not advice)\n- **QQQ 662.0 decides direction.** If it holds after 9:45 with a retest, the PDL-reclaim setup is on toward the 669.6–670.7 area (PDH/PMH). If it loses 662 again, it's a failed reclaim back toward 656.6.\n- **SPY:** watch 734.2 and then the PDL at 736.75 overhead. Downside is the new PML at 729.20.\n- **Whipsaw risk is high.** ISM at 10:00, live Huang Q&A, and NFP tomorrow, with VIX still around 20.8. Strong claims are also a hawkish signal for next week's Fed.\n\n_Sources: CME/Econoday, AP, Financial Juice RSS, Yahoo Finance charts, X (@Team2Trading). Quant Data unavailable (signed out)._\n",
+  "markdown": "# Post-Data Check: Fri Dec 4, 2026 (NFP)\n_As of ~8:55 AM ET. ETF pre-market data is live to 8:54–8:55. Futures, VIX and 10y come from Yahoo, delayed (last prints 8:39–8:45). Data comes from Financial Juice and CNBC/BLS._\n\n**Verdict: drastic enough to flag.** NFP came in at **-6K against a consensus of about +86–90K**, a large miss. Yields fell, rate-hike bets were trimmed, and futures bounced. **SPY, QQQ and IWM all broke their pre-market highs on the news.** IWM also broke its PDH.\n\n## 8:30 data\n| Release | Actual | Consensus | Prior |\n|---|---|---|---|\n| **Nonfarm payrolls** | **-6K** | 86K (Dow Jones) / 90K (FJ) | 165K, revised to 144K |\n| Private payrolls | 6K | 89K | 159K, revised to 141K |\n| Government payrolls | -12K | – | 6K |\n| Manufacturing payrolls | 13K | 15K | 19K, revised to 20K |\n| Unemployment rate | **4.0%** | 4.1% | 4.1% |\n| Avg hourly earnings m/m | **0.2%** | 0.3% | 0.4% |\n| Avg hourly earnings y/y | 3.0% | 3.0% | 3.1%, revised to 3.2% |\n| Participation rate | 61.8% | 61.9% | 61.9% |\n| Avg workweek | 34.4 | 34.4 | 34.4 |\n- The unemployment rate fell only because the labor force shrank by 178K (CNBC). Headline jobs and wages were both soft, which is dovish.\n- FJ 8:32–8:34: \"US short-term rate futures jump after jobs data.\" \"Traders trim bets on Fed rate hikes.\" **\"Traders maintain bets on Fed rate hike next week\"** (FOMC Dec 8–9). \"Traders pare bets on additional hikes in 2027.\"\n- Canada beat: 23.9K jobs (consensus 18K), unemployment rate 6.4% (consensus 6.7%).\n- Next: **Michigan sentiment at 10:00** (consensus 53.4).\n\n## Market reaction (8:00 → now)\n| | 8:00 | 8:29 | Now | Since 8:00 | vs prior settle | Post-8:30 high/low |\n|---|---|---|---|---|---|---|\n| ES | 7,374.50 | 7,373.25 | 7,394.50 (8:44) | **+0.27%** | -0.28% | 7,395.75 / 7,371.00 |\n| NQ | 27,208.50 | 27,202.00 | 27,305.00 (8:44) | **+0.35%** | -1.27% | 27,333.00 / 27,181.00 |\n| RTY | 2,771.6 | 2,771.6 | 2,787.7 (8:45) | **+0.58%** | +0.18% | 2,790.6 / 2,771.3 |\n| VIX | 20.01 | 19.92 | 19.24 (8:39) | -0.77 pt | +4.2% | – |\n| 10y | 5.072% | 5.072% | 5.032% (8:39) | **-4bp** | -4bp | 5.05 / 5.01 |\n- Futures dipped briefly on the release, then rallied. **ES and NQ are at their post-data highs, below the 0.5% \"sharp move\" threshold.** RTY is the leader and has turned green on the day. VIX is fading, and the 10y is sharply lower.\n\n## ETFs vs Team2Trading levels\n**SPY** 737.15 (8:00 = 735.47, +0.23%). High since 8:30: 737.43.\n- **It broke its PMH of 736.02 on the news.** The new PM range is **729.69–737.43** and can still change before 9:30.\n- Next overhead is the **PDH at 740.73** plus the untested cluster at 740.9–741.3 (ES ~7,429–7,435). Below, the old PMH of 736.0 becomes the first support, then the PDL at 733.0.\n\n**QQQ** 663.16 (8:00 = 661.66, +0.23%). High since 8:30: 664.46.\n- **It broke its PMH of 662.40** and poked above the **PDL plus 2-min 200 zone at 663.4–663.8**. It's now sitting right on that line. The new PM range is about **654.83–664.46**. (Yahoo shows a 672.66 print before 8:30 that I treated as a bad tick.)\n- This is the key decision line. If it holds above 663.8 after 9:45 with a 15-min close, the reclaim is on toward 672.8. A rejection makes it a failed reclaim, with puts toward 654.8.\n\n**IWM** 277.35 (8:00 = 275.66, +0.61%). High since 8:30: 277.54.\n- **It broke both its PMH of 276.28 and its PDH of 276.92.** The next target is the untested 15m high at 277.78 (RTY ~2,793). The new PM range is **274.42–277.54**.\n- IWM is the relative-strength name, since small caps like lower yields. A 15-min close above 277.8 after 9:45 targets fresh highs. If it slips back below 276.9, the PDH breakout has failed.\n\n## Positioning (GEX / flow)\n- **Not available. Quant Data is still signed out.** The Exposure page shows \"Personalizing your experience…\" and then redirects to `https://v3.quantdata.us/pricing`. That's the fifth check in a row. There's no flip, walls, magnets or 9k+ contract prints. **The box browser needs a fresh Quant Data sign-in, or a check that the Options subscription is active.**\n\n## Breaking headlines since 8:00 (Financial Juice)\n- 8:27–8:41 Trump: \"Personally don't want to lose [Nvidia's] Huang … he should still be running the company.\" He also said \"Nvidia's next chip is far better than Blackwell,\" he's \"meeting TSMC today,\" and TSMC \"probably will do something in Texas.\"\n- 8:11 SK Hynix dropped its $45B NAND factory plan in upstate New York.\n- 7:55 UKMTO: a tanker has an engine-room fire, cause unconfirmed.\n- The OpenAI revenue-miss story is still what's driving NQ's underperformance against the other indexes.\n\n## Updated game plan (information, not advice)\n- **Bad news is good news for now.** The jobs miss means lower yields and fewer hike bets, and futures are bouncing off the overnight tech selloff. But a hike is still priced for next week, and NQ is still about -1.3% on the day.\n- **All three opened above their PMH on the news,** so after 9:45 look for a 15-min close and hold above the PMH rather than chasing the open. Targets: SPY 740.7–741.3, QQQ 672.8 (only if 663.8 holds), IWM 277.8 and higher.\n- **Failure lines:** SPY 736.0, QQQ 663.4, IWM 276.9. A quick drop back into the PM range would be the whipsaw profile you get on event days.\n- It's Friday, and Team2Trading trades lightly on Fridays. Michigan sentiment at 10:00 is the next catalyst.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-03_postdata.md"
+  "source_file": "2026-12-04_postdata.md"
 }
