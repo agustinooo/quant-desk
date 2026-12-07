@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07T08:53:38-05:00",
-  "count": 111,
+  "updated_at": "2026-12-07T16:20:42-05:00",
+  "count": 112,
   "briefs": [
+    {
+      "date": "2026-12-07",
+      "type": "close",
+      "path": "briefs/2026-12-07_close.json",
+      "md_path": "briefs/2026-12-07_close.md",
+      "generated_at": "2026-12-07T16:08:00-05:00",
+      "summary": "_ETFs and indexes are 4:00 PM closes from Yahoo Finance. Futures are last prints at ~4:08 PM ET, not settlement prices. The 10y is the 2:59 PM print. All times are ET._"
+    },
     {
       "date": "2026-12-07",
       "type": "postdata",
