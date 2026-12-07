@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "type": "postdata",
+  "generated_at": "2026-12-07T08:55:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:55 AM ET. ETF pre-market data runs to 8:52 ET. Futures, VIX and 10y are from Yahoo and delayed (last prints 8:37–8:42). Headlines are from Financial Juice and X squawk._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 724.67,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 646.67,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 274.9,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "No US releases at 8:30. Still to come: 10:00 Conference Board Employment Trends, 11:00 NY Fed 1-yr inflation expectations, 11:30 3m/6m bill auctions, 13:00 3-yr note auction, 15:00 consumer credit.",
+      "ECB nominee De Cos (8:36 onward), EU Parliament hearing: \"ready to act to defend price stability\", \"supply shocks larger, more frequent\", \"AI could deliver largest boost to productivity\". No market impact.",
+      "CoreWeave (CRWV): it filed a large stock and warrant offering (shares fell ~10% pre-market at 8:11). Jane Street is investing an extra $3B. At 8:38–8:42 CoreWeave priced a $3.0B equity offering at $60 with warrants at $95, plus a $4.3B delayed-draw term loan and >$1.5B in prepayments from a new customer, and reiterated FY revenue of $13.0–13.3B. Shares cut their loss to about -2% (8:32). This is AI-credit and financing sentiment, so it's relevant to the NQ tech tape.",
+      "JPM cut its TSLA target to $380 from $430. MSTR bought 500 BTC."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Mon Dec 7, 2026\n_As of ~8:55 AM ET. ETF pre-market data runs to 8:52 ET. Futures, VIX and 10y are from Yahoo and delayed (last prints 8:37–8:42). Headlines are from Financial Juice and X squawk._\n\n**Verdict: nothing drastic.** There was no tier-1 US data at 8:30; it's a light Monday. Futures have barely moved since 8:00 (NQ -0.1%, ES -0.1%, RTY -0.1%), VIX is flat around 22.7 and the 10y is near 5.01%. Pre-market lows slipped slightly lower as tech kept bleeding, but there was no news-driven break or spike. **Quant Data is still redirecting to the pricing page (6th check in a row)**, so there's no GEX and no 9k+ flow.\n\n## 8:30 data / headlines\n- **No US releases at 8:30.** Still to come: 10:00 Conference Board Employment Trends, 11:00 NY Fed 1-yr inflation expectations, 11:30 3m/6m bill auctions, 13:00 3-yr note auction, 15:00 consumer credit.\n- **ECB nominee De Cos (8:36 onward), EU Parliament hearing:** \"ready to act to defend price stability\", \"supply shocks larger, more frequent\", \"AI could deliver largest boost to productivity\". No market impact.\n- **CoreWeave (CRWV):** it filed a large stock and warrant offering (shares fell ~10% pre-market at 8:11). Jane Street is investing an extra $3B. At 8:38–8:42 CoreWeave priced a $3.0B equity offering at $60 with warrants at $95, plus a $4.3B delayed-draw term loan and >$1.5B in prepayments from a new customer, and reiterated FY revenue of $13.0–13.3B. Shares cut their loss to about -2% (8:32). This is AI-credit and financing sentiment, so it's relevant to the NQ tech tape.\n- JPM cut its TSLA target to $380 from $430. MSTR bought 500 BTC.\n\n## Market reaction (8:00 → now)\n| | ~8:00 | Now | Since 8:00 | Low since 7:55 |\n|---|---|---|---|---|\n| NQ | 26,657 | 26,629 (8:42) | ≈ -0.1% | 26,593.25 (under O/N low 26,621.5) |\n| ES | 7,277.5 | 7,272.25 (8:42) | ≈ -0.1% | 7,266.25 |\n| RTY | 2,766.5 | 2,765.5 (8:42) | ≈ 0.0% | 2,762.8 |\n| VIX | 22.60 | 22.73 (8:35) | +0.1 pt | – |\n| 10y | ~5.00% | 5.01% (8:37) | flat | – |\n\n## ETFs vs Team2Trading levels (pre-market, 8:52)\n- **SPY 724.67.** It slipped under the 7:50 PML of 725.24 and the PDL of 725.66. The new PML is **724.55**, so the PM range is now ~724.55–730.03. The PDL/PML zone of 725.2–725.7 is now overhead resistance. The bear trigger is still a 15-min close below the PML after 9:45. The bull trigger is a reclaim of 727.4, then a close above 730.\n- **QQQ 646.67.** It's under the 647.45 PML. The new PML is **646.46**, and the PM range is now ~646.5–655.25. NQ traded under its overnight low (26,593 vs 26,621.5). Resistance is still at 651.8–652.1 (PDL + 2-min 200). Next supports are the untested lows at 643.83, then 636.72.\n- **IWM 274.90.** It's under the PDL of 275.25 and the PML of 275.45. The new PML is **274.90**. 275.25–275.45 becomes resistance, and next support is 273.63.\n- These are pre-market range extensions on a slow drift, not a break on news. Before 9:30 they only widen the PM range. The plan is unchanged: no trades inside the PM range and nothing before 9:45.\n\n## Positioning (GEX / flow)\n- **Not available.** At ~8:53 AM, https://v3.quantdata.us/page/built-in/exposure again redirected to /pricing?planType=OPTIONS. Nothing was entered or changed. The Quant Data sign-in or Options subscription needs to be checked in the box browser. Until it's fixed there's no flip, walls, magnets or 9k+ prints.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-07_postdata.md"
+}

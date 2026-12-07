@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07T07:55:32-05:00",
-  "count": 110,
+  "updated_at": "2026-12-07T08:53:38-05:00",
+  "count": 111,
   "briefs": [
+    {
+      "date": "2026-12-07",
+      "type": "postdata",
+      "path": "briefs/2026-12-07_postdata.json",
+      "md_path": "briefs/2026-12-07_postdata.md",
+      "generated_at": "2026-12-07T08:55:00-05:00",
+      "summary": "_As of ~8:55 AM ET. ETF pre-market data runs to 8:52 ET. Futures, VIX and 10y are from Yahoo and delayed (last prints 8:37\u20138:42). Headlines are from Financial Juice and X squawk._"
+    },
     {
       "date": "2026-12-07",
       "type": "premarket",
