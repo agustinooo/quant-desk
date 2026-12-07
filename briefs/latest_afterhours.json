@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "type": "afterhours",
-  "generated_at": "2026-12-04T17:10:00-05:00",
+  "generated_at": "2026-12-07T17:05:00-05:00",
   "generated_at_source": "text",
-  "summary": "Alert: major NVDA news after the close. At 4:46 PM ET NVDA filed a late 10-Q. It disclosed material weaknesses in internal control over financial reporting, and its board is probing CEO Huang over a conflict of interest. The market's reaction was muted: NVDA fell as much as -3.3% after hours, then won back most of it. ES/NQ dipped briefly and closed for the weekend slightly *above* the 4:00 PM recap. The risk now is a gap when futures reopen Sunday at 6:00 PM ET.",
+  "summary": "ES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": null,
+      "spot": 720.95,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 652.06,
+      "spot": 644.4,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": null,
+      "spot": 271.3,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -97,27 +97,19 @@
   "big_flow": [],
   "macro": {
     "calendar": null,
-    "earnings": [
-      "No major after-close reports Friday (Nasdaq list is micro-caps only). I don't have options-implied expected moves, because Quant Data is still signed out."
-    ],
-    "headlines": [
-      "\"Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting.\" It has since filed the 10-Q late.",
-      "\"Nvidia board probes CEO Huang over conflict of interest.\" \"Former exec Puri part of board investigation.\" \"Hotline reports on former executive not escalated.\"",
-      "\"Nvidia reviews Taiwan shipments for export rule compliance.\" \"Re-evaluating and reviewing its disclosures following recent hearings before US congressional committees.\"",
-      "Nvidia says the weaknesses \"did not result in a misstatement\" of previously issued financial statements, but they \"could result in material misstatement… not prevented/detected on timely basis.\"",
-      "Context: NVDA already fell -7.8% today on the smuggling, clearance and 10-Q-delay reports (see the close recap)."
-    ],
+    "earnings": null,
+    "headlines": null,
     "cross_asset": {
       "vix": null,
       "us10y": null,
       "dxy": null,
-      "wti": null,
+      "wti": 81.23,
       "brent": null,
       "gold": null
     }
   },
-  "takeaway": null,
-  "markdown": "# After-Hours Check: Fri Dec 4, 2026, pulled ~5:10 PM ET\n\n**Alert: major NVDA news after the close.** At 4:46 PM ET NVDA filed a late 10-Q. It disclosed **material weaknesses in internal control over financial reporting**, and its **board is probing CEO Huang over a conflict of interest**. The market's reaction was muted: NVDA fell as much as -3.3% after hours, then won back most of it. ES/NQ dipped briefly and closed for the weekend slightly *above* the 4:00 PM recap. The risk now is a gap when futures reopen Sunday at 6:00 PM ET.\n\n## NVDA filing headlines (Financial Juice, 4:46–4:56 PM ET)\n- \"Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting.\" It has since filed the 10-Q late.\n- \"Nvidia board probes CEO Huang over conflict of interest.\" \"Former exec Puri part of board investigation.\" \"Hotline reports on former executive not escalated.\"\n- \"Nvidia reviews Taiwan shipments for export rule compliance.\" \"Re-evaluating and reviewing its disclosures following recent hearings before US congressional committees.\"\n- Nvidia says the weaknesses \"did not result in a misstatement\" of previously issued financial statements, but they \"could result in material misstatement… not prevented/detected on timely basis.\"\n- Context: NVDA already fell -7.8% today on the smuggling, clearance and 10-Q-delay reports (see the close recap).\n\n## Reaction vs the 4:00 PM recap (Yahoo; futures last prints 4:57 PM before the weekend halt)\n| | 4 PM recap | Now | Chg | Post-close low |\n|---|---|---|---|---|\n| ES | 7,290.50 | 7,297.25 | +0.09% | 7,281.25 (4:46) |\n| NQ | 26,854.50 | 26,911.25 | +0.21% | 26,840.00 (4:46) |\n| RTY | 2,769.90 | 2,773.80 | +0.14% | 2,769.5 |\n| SPY | 728.08 | 727.63 (5:06) | -0.06% | |\n| QQQ | 654.41 | 653.96 (5:07) | -0.07% | |\n| IWM | 275.80 | 275.75 (5:06) | -0.02% | |\n| NVDA | 138.81 | 137.45 (5:05) | -1.0% | 134.25 (4:47, -3.3%) |\n- The headline cost NQ about 75 points (26,915 to 26,840) in one minute, and it was fully recovered by 4:51. **ES and NQ stayed far below the 0.5% threshold.**\n- BTC is about $48.3K, still below $50K.\n\n## Other headlines since 4:00 PM\n- Rep. Mast (Fox): \"We should be rooting for Nvidia\"; \"You will read Huang wants to sell Blackwell to China.\" The Huang closed-door transcript was released (Fox).\n- Samsung is said to be near a $15B Modexus data-center deal. SpaceX SEC filing: Apollo affiliate equipment financing of up to $51.3B.\n- Exxon executives inspected a Venezuelan heavy-oil project in which China's CNPC has a stake (sources).\n- No new Fed, tariff or Iran/oil headline after 4 PM. The earlier Hormuz tanker attack and the China-hacks story still carry weekend risk.\n\n## Earnings\n- No major after-close reports Friday (Nasdaq list is micro-caps only). I don't have options-implied expected moves, because Quant Data is still signed out.\n\n## For Monday, Dec 7 (levels from the 4:00 PM recap)\n- **SPY** PDH 736.20 / PDL 725.66. Overhead: 729.7/733.0.\n- **QQQ** PDH 663.90 / PDL 652.06. Untested lows: 649.35, then 643.83.\n- **IWM** PDH 278.25 / PDL 275.25.\n- **ES** RTH 7,384 / 7,278.25. **NQ** RTH 27,306.75 / 26,818.75. **RTY** 2,797.3 / 2,767.2.\n- **The NQ PDL of 26,818.75 is only about 90 points below the weekend close.** A risk-off Sunday open on the NVDA governance story would test it right away, and QQQ 652.06 → 649.35 matches that zone. If the open shrugs it off, as the after-hours tape did, the 26,840 post-close low becomes first support.\n- FOMC is Dec 8–9.\n\n_Sources: Financial Juice RSS, Yahoo Finance. Information, not advice._\n",
+  "takeaway": "nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.",
+  "markdown": "# After-hours check Mon Dec 7, 2026 ~5:05 PM ET (Yahoo Finance, FinancialJuice RSS, Tickzen earnings calendar)\nES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23\nSPY 720.95 AH (close 721.14) | QQQ 644.40 (644.16) | IWM 271.30 (271.44) | NVDA 130.44 AH (-0.3%) | TSLA 366.91 (-0.3%)\nEarnings: TOL -8.7% AH (implied ±7.9%), a bit past its expected move but not index-moving (homebuilders/IWM read-through only); GME +0.3% AH (implied ±8.5%). Others small (ARQQ, ODC, PLAY). No mega-cap reporters.\nNews: NVDA general counsel Teter's Dec 2 House interview transcript released (Megaspeed/China chip-diversion, Alice Huang, Jensen's devices in China); Blumenthal says NVDA raised Trump ballroom donation to $25M around H200 China authorization. CNN: top US commander questions what \"victory\" in Iran means. Stifel initiates AMZN/META Buy. AT&T updated 2026 outlook. No futures reaction to any of it.\nVerdict: nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-04_afterhours.md"
+  "source_file": "2026-12-07_afterhours.md"
 }

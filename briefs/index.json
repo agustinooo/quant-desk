@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07T16:20:42-05:00",
-  "count": 112,
+  "updated_at": "2026-12-07T17:08:56-05:00",
+  "count": 113,
   "briefs": [
+    {
+      "date": "2026-12-07",
+      "type": "afterhours",
+      "path": "briefs/2026-12-07_afterhours.json",
+      "md_path": "briefs/2026-12-07_afterhours.md",
+      "generated_at": "2026-12-07T17:05:00-05:00",
+      "summary": "ES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23"
+    },
     {
       "date": "2026-12-07",
       "type": "close",

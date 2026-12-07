@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "type": "close",
-  "generated_at": "2026-12-07T16:08:00-05:00",
+  "type": "afterhours",
+  "generated_at": "2026-12-07T17:05:00-05:00",
   "generated_at_source": "text",
-  "summary": "_ETFs and indexes are 4:00 PM closes from Yahoo Finance. Futures are last prints at ~4:08 PM ET, not settlement prices. The 10y is the 2:59 PM print. All times are ET._",
+  "summary": "ES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": null,
+      "spot": 720.95,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": null,
+      "spot": 644.4,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": null,
+      "spot": 271.3,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -96,25 +96,20 @@
   },
   "big_flow": [],
   "macro": {
-    "calendar": [
-      "NFIB small-business index.",
-      "8:30 trade balance.",
-      "10-yr note auction.",
-      "Bessent and DNI on the Iran economy (Fox)."
-    ],
+    "calendar": null,
     "earnings": null,
     "headlines": null,
     "cross_asset": {
-      "vix": 23.37,
-      "us10y": 5.004,
-      "dxy": 104.67,
-      "wti": null,
-      "brent": 89.89,
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": 81.23,
+      "brent": null,
       "gold": null
     }
   },
-  "takeaway": null,
-  "markdown": "# Close Recap: Mon Dec 7, 2026 (FOMC week)\n_ETFs and indexes are 4:00 PM closes from Yahoo Finance. Futures are last prints at ~4:08 PM ET, not settlement prices. The 10y is the 2:59 PM print. All times are ET._\n\n**⚠️ Quant Data: your subscription has lapsed. You're not signed out.** You're still signed in, but every page redirects to /pricing?planType=OPTIONS. Settings → Billing shows:\n- **Options + Futures Monthly:** expired **Nov 12, 2026**.\n- **API Monthly:** expired **Nov 22**, after **4 failed payments** on Nov 22–25.\n\nRenewing either plan under Settings → Billing → Manage Subscription restores the data. Until then there's no EOD GEX, flip, walls or 9k+ prints. I didn't change anything: the contract-flow widget is untouched and its Session Date is still May 29.\n\n**In one line:** tech kept bleeding for a second day. NQ was -1.6%, with NVDA -5.7% and TSLA -10.4%. All three ETFs opened under their PDLs, tagged them from below and got rejected, then ground lower into a 1:00–3:30 PM low. VIX rose to 23.4, its highest close in about a week. META +4% was the lone bright spot.\n\n## Closes\n| | Close | Chg | High | Low |\n|---|---|---|---|---|\n| SPY | 721.19 | **-0.95%** | 725.64 (9:30) | 718.92 (2:45) |\n| QQQ | 644.16 | **-1.57%** | 648.66 (10:00) | 641.28 (1:00) |\n| IWM | 271.44 | **-1.58%** | 275.58 (9:30) | 270.89 (3:30) |\n| ES | 7,231 | -1.01% | RTH 7,277 / O/N 7,331 | 7,209.5 (2:45) |\n| NQ | 26,508 | **-1.60%** | RTH 26,679 / O/N 27,120 | 26,373.5 (1:00) |\n| RTY | 2,727.2 | -1.67% | RTH 2,770.4 / O/N 2,783.7 | 2,723.5 (3:30) |\n- **Index closes:**\n  - S&P 500: 7,222.54 (-1.02%)\n  - NDX: 26,454.18 (-1.64%)\n  - Nasdaq: 23,826.04 (-1.49%)\n  - Dow: 50,420.61 (-0.67%)\n  - R2K: 2,725.26 (-1.72%)\n- **Shape:** the highs came in the first 30 minutes, then a stair-step lower. QQQ and NQ bottomed at 1:00 PM. SPY, ES, IWM and RTY made their lows at 2:45–3:30, followed by a small bounce into the bell. IWM closed near its lows.\n\n## Morning levels: held or broke\n**SPY:** the PDL/PML zone (725.2–725.7) worked as resistance, as planned.\n- It opened at 723.27, already under the zone, then tagged **725.64 at 9:30**, 2c below the PDL, and got rejected.\n- The 9:45 15-min bar closed at 723.47, under the PML (724.55 after the 8:52 update). That triggered the **bear plan, with puts into open air**: the low was 718.92.\n- The bull triggers (727.4, then 729.9–730.0) were never reached.\n- @Team2Trading posted the same read at 12:45: \"Rejected the Previous Day Low… PDL is always going to be your main resistance.\"\n\n**QQQ:** the **bear plan worked.**\n- The 651.8–652.1 resistance was never reached; the high was 648.66.\n- The 9:45 15-min bar closed at 645.19, **losing the 647.45 / 646.46 PML**.\n- The **untested 643.83 broke** with the 11:15 close at 642.68. The low was 641.28.\n- **636.72 is the next untested low**, and it is still open.\n\n**IWM:** it opened at 274.90, under the PDL, and tagged **275.58**: a rejection of the 275.25–275.45 PDL/PML zone.\n- The **273.6 target was hit** around 10:30.\n- The **untested 272.28–272.35 broke** at 11:00.\n- The low was 270.89, just 21c above the **untested 270.68**, which is still open.\n- IWM wasn't the relative-strength name today; it underperformed SPY.\n\n## Drivers\n- **NVDA (-5.72%, 130.87):** the 10-Q delay and internal-control weakness carried over from the weekend.\n  - 12:12, CBS: Chinese filings show a secret 2020 NVDA agreement with the Chinese government that helped state-controlled firms bypass export controls.\n  - 12:06: NVDA hired Russell Reynolds to find a chief compliance officer.\n  - 13:38, Vance: Huang \"isn't, and hasn't been, under investigation.\"\n  - 15:56 onward: House committees released the transcript of their interview with NVDA's general counsel Tim Teter, covering Megaspeed, Alice Huang, and Jensen's devices in China. Headlines were still coming after the close.\n- **TSLA (-10.36%):** the SpaceX merger talks ended (SEC filing, morning). At 13:01 the WSJ reported that Rep. Raskin is probing Musk's and QTS's data centers.\n- **AI and semis:**\n  - MU -6.7%, AMD -5.0%, CRWV -5.7% after its $3B equity raise priced at $60 pre-market.\n  - ORCL -2.8%, AVGO -2.2%.\n  - **META +4.0%.**\n  - 15:29, Reuters: Italy warns the tech bubble has parallels with 2008.\n- **Data and auctions:**\n  - **3-yr auction, 4.819%:** about 0.8bp through the 4.827% when-issued yield. Bid-to-cover was 2.74 (prior 2.53) and indirects 70.2%, so solid demand.\n  - **Consumer credit:** $6.15B vs $13.1B expected.\n  - 3-month bills 4.255%, 6-month bills 4.390%.\n  - I didn't capture the 10:00 Conference Board Employment Trends or the 11:00 NY Fed inflation-expectations prints.\n- **Fed:** in blackout. Gold headlines cite a 25bp hike being expected at Wednesday's FOMC.\n- **Politics:**\n  - 12:19, Politico: House GOP prepares a stopgap to fund the government through Mar 31.\n  - 13:24, Trump: if Democrats force a shutdown, troops get pulled from abroad.\n- **Iran and Hormuz:**\n  - 12:51, IRGC/state media: 3 tankers hit mines in the Strait of Hormuz.\n  - 15:08, UKMTO: an LNG tanker was struck by a projectile near Khasab.\n  - Vance said the US is \"not in a stage of major combat operations.\"\n  - Araghchi (Tucker Carlson interview): Iran is open to a deal and \"a fair and equitable plan is on the table\".\n  - Oil still fell; the SPR is at a record-low 267.1M barrels.\n- Sources: Financial Juice RSS; X (DeItaone, FirstSquawk, LiveSquawk, zerohedge, @Team2Trading); Yahoo Finance.\n\n## Macro\n- **VIX 23.37 (+7.8%).** The high was 24.71 around 1:00 PM, the low 21.33.\n- **10y 5.004%** (-1.8bp, range 4.996–5.028). 13-week bill 4.23%.\n- **DXY 104.67** (-0.22%).\n- **WTI** settled $81.59 (-1.88%) and **Brent** $89.89 (-1.9%) (FJ). OPEC's November output fell 610k bpd (survey).\n- **Gold** futures 3,803 (+0.5%), after trading in a 3,772–3,848 range. BTC is about $47.5K (+2.5%).\n\n## Positioning (GEX / flow)\n- **Not available, because the Quant Data subscription has expired** (see the top). There's no net GEX, flip, walls or 9k+ prints.\n- **Price only:** a second straight trend-down day with VIX rising and closes near the lows (IWM, SPY) looks short-gamma. Your history studies found the deepest negative-GEX readings came before snap-back rallies on a catalyst, and FOMC/CPI are this week's catalysts. That can't be confirmed without the data.\n\n## After the close tonight\n- **Earnings:** TOL, ODC, SGU. TOL results weren't out at 4:18 (TOL closed at 144.85).\n- **NVDA:** the Teter transcript is still producing headlines (H200 licensing, Megaspeed), so watch NQ overnight.\n\n## Next session: Tue Dec 8 (FOMC decision Wed 2:00 PM, CPI Thu)\n- **Calendar:**\n  - NFIB small-business index.\n  - 8:30 trade balance.\n  - **10-yr note auction.**\n  - Bessent and DNI on the Iran economy (Fox).\n- **Earnings:** AZO before the open. **SNPS, LULU and CASY after the close.**\n- **Previous-day levels for Tuesday (RTH):**\n  - **SPY** PDH 725.64 / PDL 718.92 (close 721.19). Above sits 725.2–725.7 (Friday's PDL plus today's high), stacked resistance. There's no untested 15-min support within 3% below.\n  - **QQQ** PDH 648.66 / PDL 641.28 (close 644.16). The next untested lows are 636.72, then 629.00. Overhead is 651.8–652.1.\n  - **IWM** PDH 275.58 / PDL 270.89 (close 271.44). The untested 270.68 sits just under the PDL, a confluence.\n  - **ES** RTH 7,277 / 7,209.5 · **NQ** RTH 26,679 / 26,373.5 · **RTY** RTH 2,770.4 / 2,723.5\n- Rebuild the pre-market range in the morning. As usual: no trades inside it and nothing before 9:45.\n\n_Information, not advice._\n",
+  "takeaway": "nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.",
+  "markdown": "# After-hours check Mon Dec 7, 2026 ~5:05 PM ET (Yahoo Finance, FinancialJuice RSS, Tickzen earnings calendar)\nES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23\nSPY 720.95 AH (close 721.14) | QQQ 644.40 (644.16) | IWM 271.30 (271.44) | NVDA 130.44 AH (-0.3%) | TSLA 366.91 (-0.3%)\nEarnings: TOL -8.7% AH (implied ±7.9%), a bit past its expected move but not index-moving (homebuilders/IWM read-through only); GME +0.3% AH (implied ±8.5%). Others small (ARQQ, ODC, PLAY). No mega-cap reporters.\nNews: NVDA general counsel Teter's Dec 2 House interview transcript released (Megaspeed/China chip-diversion, Alice Huang, Jensen's devices in China); Blumenthal says NVDA raised Trump ballroom donation to $25M around H200 China authorization. CNN: top US commander questions what \"victory\" in Iran means. Stifel initiates AMZN/META Buy. AT&T updated 2026 outlook. No futures reaction to any of it.\nVerdict: nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-07_close.md"
+  "source_file": "2026-12-07_afterhours.md"
 }

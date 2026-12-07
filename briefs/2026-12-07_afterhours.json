@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "type": "afterhours",
+  "generated_at": "2026-12-07T17:05:00-05:00",
+  "generated_at_source": "text",
+  "summary": "ES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 720.95,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 644.4,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 271.3,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": 81.23,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": "nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.",
+  "markdown": "# After-hours check Mon Dec 7, 2026 ~5:05 PM ET (Yahoo Finance, FinancialJuice RSS, Tickzen earnings calendar)\nES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23\nSPY 720.95 AH (close 721.14) | QQQ 644.40 (644.16) | IWM 271.30 (271.44) | NVDA 130.44 AH (-0.3%) | TSLA 366.91 (-0.3%)\nEarnings: TOL -8.7% AH (implied ±7.9%), a bit past its expected move but not index-moving (homebuilders/IWM read-through only); GME +0.3% AH (implied ±8.5%). Others small (ARQQ, ODC, PLAY). No mega-cap reporters.\nNews: NVDA general counsel Teter's Dec 2 House interview transcript released (Megaspeed/China chip-diversion, Alice Huang, Jensen's devices in China); Blumenthal says NVDA raised Trump ballroom donation to $25M around H200 China authorization. CNN: top US commander questions what \"victory\" in Iran means. Stifel initiates AMZN/META Buy. AT&T updated 2026 outlook. No futures reaction to any of it.\nVerdict: nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-07_afterhours.md"
+}
