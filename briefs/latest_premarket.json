@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "type": "premarket",
-  "generated_at": "2026-12-04T07:45:00-05:00",
+  "generated_at": "2026-12-07T07:52:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~7:45 AM ET. ETF pre-market data is live to 7:42–7:43 ET. Futures quotes (Yahoo/CNBC) are ~10 min delayed, with the last print at 7:33 ET. NFP comes out at 8:30, so everything below can change after the number._",
+  "summary": "_As of ~7:52 AM ET. ETF pre-market data runs to 7:50–7:52 ET. Futures (Yahoo/CNBC) are ~10 min delayed, last print 7:42 ET. Pre-market highs and lows can still change before 9:30._",
   "futures": {
     "NQ": {
       "last": null,
@@ -28,11 +28,11 @@
   "tickers": {
     "SPY": {
       "spot": null,
-      "pdh": 740.7,
-      "pdl": null,
+      "pdh": null,
+      "pdl": 725.66,
       "pdc": null,
-      "pmh": null,
-      "pml": 729.7,
+      "pmh": 729.86,
+      "pml": 725.24,
       "net_gex_b": null,
       "flip": null,
       "sign_change": null,
@@ -47,7 +47,7 @@
       "pdl": null,
       "pdc": null,
       "pmh": null,
-      "pml": 654.8,
+      "pml": 647.45,
       "net_gex_b": null,
       "flip": null,
       "sign_change": null,
@@ -59,10 +59,10 @@
     "IWM": {
       "spot": null,
       "pdh": null,
-      "pdl": 273.6,
+      "pdl": 275.25,
       "pdc": null,
-      "pmh": null,
-      "pml": 274.4,
+      "pmh": 276.6,
+      "pml": 275.45,
       "net_gex_b": null,
       "flip": null,
       "sign_change": null,
@@ -78,17 +78,17 @@
       "pdl": null,
       "pdc": null,
       "pmh": null,
-      "pml": 26931.27,
-      "ratio_to_etf": 41.129,
+      "pml": 26632.21,
+      "ratio_to_etf": 41.134,
       "approximate": true,
-      "basis": "QQQ level x stated ratio 41.129"
+      "basis": "QQQ level x stated ratio 41.134"
     },
     "ES": {
-      "pdh": 7428.48,
-      "pdl": null,
+      "pdh": null,
+      "pdl": 7277.64,
       "pdc": null,
-      "pmh": null,
-      "pml": 7318.16,
+      "pmh": 7319.77,
+      "pml": 7273.43,
       "ratio_to_etf": 10.029,
       "approximate": true,
       "basis": "SPY level x stated ratio 10.029"
@@ -97,40 +97,50 @@
   "big_flow": [],
   "macro": {
     "calendar": [
-      "08:30 Nov NFP: consensus 92K (prior 165K). Private consensus 86K (prior 159K).",
-      "08:30 Unemployment rate: consensus 4.1% (prior 4.1%).",
-      "08:30 Average hourly earnings: consensus 0.3% m/m (prior 0.4%), 3.0% y/y (prior 3.1%). Average weekly hours: consensus 34.4.",
-      "08:30 Canada jobs: consensus 19.2K (prior -4.7K), unemployment rate 6.7%.",
-      "10:00 Michigan sentiment (prelim): consensus 53.4. The prior is 51.5 per Nasdaq and 51.0 per ForexFactory.",
-      "13:00 Baker Hughes rig count. 15:30 CFTC positioning.",
-      "Fed speakers: none listed. Blackout before the Dec 8–9 FOMC (federalreserve.gov).",
-      "Framing: Goldman's Privorotsky (via zerohedge) says the market is \"pining for a poor payrolls print\" (\"good is bad\"). BofA's Hartnett warns that stocks underprice recession risk.",
-      "Thursday's data: claims 181K (consensus 192K). ISM services 55.8 (consensus 54.6), with employment 48.9 and prices 68.5."
+      "08:30 ECB's Hernandez de Cos speaks.",
+      "10:00 Conference Board Employment Trends (prior 108.36).",
+      "11:00 NY Fed 1-yr inflation expectations (prior 3.9%).",
+      "11:30 3-month bill auction (prior 4.220%) and 6-month bill auction (prior 4.370%).",
+      "13:00 3-yr note auction (prior 4.627%).",
+      "15:00 Consumer credit: consensus $14.2B, prior $27.8B.",
+      "Fed speakers: none (blackout).",
+      "Tue: NFIB and 08:30 trade balance, plus the 10-yr auction.",
+      "Wed: FOMC at 14:00 with projections and Powell at 14:30 (federalreserve.gov). ForexFactory shows a 25bp hike to 4.25%; squawk puts the odds at ~95% (not checked against CME FedWatch).",
+      "Thu 08:30 CPI: headline -0.1% m/m (consensus) and 3.7% y/y; core 0.2% m/m and 2.9% y/y. Also the 30-yr auction.",
+      "Fri: Barkin, Goolsbee, Waller and Cook speak.",
+      "NFP -6K vs +90K expected, with -78K in revisions.",
+      "Unemployment rate 4.0%. Average hourly earnings 0.2% m/m.",
+      "Michigan sentiment 55.7 (consensus 53.2)."
     ],
     "earnings": [
-      "Thu after the close (PM moves from CNBC; results from an X recap, not checked against company releases):",
-      "GWRE -11.0% and PATH -10.9%: both beat but guided light.",
-      "VEEV -8.3%: flat Q4 guide.",
-      "S +10.5% and DOCU +8.1%: beat and raised.",
-      "ULTA +2.4%: beat and raised.",
-      "IOT +1.3%, COO +0.7%.",
-      "Before the open today: nothing index-moving.",
-      "Mega caps and AI pre-market:",
-      "Down: ORCL -5.8%, MRVL -5.0%, NVDA -4.5% (143.73), AMD -4.4%, AVGO -4.0%, SMCI -3.8%, MSFT -2.2%, PLTR -1.8%, TSLA -0.9%, AMZN -0.6%, GOOGL -0.5%.",
-      "Up: AAPL +0.4%.",
-      "Morgan Stanley cut US large-cap banks to in-line and BAC to equal-weight."
+      "Fri after the close: micro-caps only.",
+      "Before the open today: MOMO only. After the close today: TOL, ODC, SGU.",
+      "Later this week: Tue after the close SNPS, LULU, CASY (AZO Tue before the open). Wed after the close AVGO and ADBE.",
+      "Pre-market movers (CNBC 07:51):",
+      "Down: TSLA -8.4%, MU -6.0%, NVDA -5.4% (131.30), AMD -5.4%, MRVL -4.7%, TSM -3.5%, SMCI -3.4%, ORCL -2.4%, AVGO -2.2%.",
+      "Up: META +2.4%, IBM +2.1%, GOOGL +1.2%, AAPL +0.7%, MSFT +0.5%."
     ],
     "headlines": [
-      "OpenAI revenue miss (WSJ 21:30 Thu): chips, ORCL and SoftBank fell, and the hit spread to Korea and Taiwan.",
-      "Crypto is still weak after Thursday's post-quantum scare. BTC is ~$52.3k (overnight low ~$50.0k). Metaplanet may sell up to 15% of its BTC.",
-      "03:58 Iran's IRGC claims 3 tankers hit mines, but oil is still down 2.6%.",
-      "05:00 OECD raised US 2026 GDP to 2.5% and said global risks are \"tilted to the downside.\"",
-      "Russia struck Kyiv and Dnipro power substations. A fire at Russia's nuclear weapons lab killed 5.",
-      "FTSE 100 hit an intraday record.",
-      "@Team2Trading: no posts yet today. Thursday he called it \"tough conditions this week\" and posted QQQ bull-flag pullbacks into the 13 EMA."
+      "NVDA: it delayed its 10-Q, citing material internal-control weaknesses and an Asian shipment probe. WSJ says it may have to revise past financials over Megaspeed. Citi cut its target to $190, Baird to $154. Huang testifies behind closed doors on Dec 10.",
+      "TSLA/SpaceX: merger talks ended (SEC filing).",
+      "ORCL: credit default swaps at a record ~400bp (Friday, -9.4%).",
+      "Offsets:",
+      "Morgan Stanley's Wilson says the correction has likely ended and he is the most bullish he has been since April.",
+      "The BIS calls the AI sell-off \"healthy.\"",
+      "Goldman says hedge funds are \"fully deployed with zero conviction.\"",
+      "Global:",
+      "BoJ is expected to hike to 1.5% in December (sources).",
+      "German factory orders -3.1% vs +1% expected.",
+      "France: Le Pen expects the budget to be forced through with Article 49.3.",
+      "Iran/Hormuz:",
+      "The US disabled a tanker trying to breach the blockade.",
+      "The F-16 lost near Hormuz on Dec 4 was friendly fire.",
+      "A Houthi drone hit a Riyadh tower.",
+      "Crypto: BTC ~$46.9k (weekend low $40.9k).",
+      "@Team2Trading: nothing since Friday night (no weekend or Monday posts, no levels yet). On Friday he took two SPY shorts: a 15-min bear flag under the PDL and PML, with entries on the 2-min 13 EMA retest."
     ],
     "cross_asset": {
-      "vix": 18.5,
+      "vix": 22.63,
       "us10y": null,
       "dxy": null,
       "wti": null,
@@ -138,8 +148,8 @@
       "gold": null
     }
   },
-  "takeaway": "- **QQQ is the weak name:** below its PDL, with 663.4–663.8 (PDL plus the 2-min 200) as the key overhead line and 654.8 (PML = NQ overnight low) as the floor.\n- **SPY and IWM are inside Thursday's range.** SPY's lines are 736.0 PMH, 733.0 PDL and 740.7–741.3 overhead. IWM's are 276.3–276.9 and 274.4/273.6.\n- NFP plus a vol bid makes the open whipsaw-prone. Wait for a 15-min close beyond a level after 9:45.\n- **GEX walls and magnets are unknown again.** Signing back in to Quant Data restores the confluence layer.\n\n_Sources: Yahoo Finance charts, CNBC quotes, ForexFactory and Nasdaq calendars, federalreserve.gov, Nasdaq earnings, Financial Juice RSS, X (DeItaone, FirstSquawk, LiveSquawk, zerohedge, @MacroMoonshot recap, @Team2Trading)._",
-  "markdown": "# Pre-Market Brief: Fri Dec 4, 2026 (NFP day)\n_As of ~7:45 AM ET. ETF pre-market data is live to 7:42–7:43 ET. Futures quotes (Yahoo/CNBC) are ~10 min delayed, with the last print at 7:33 ET. **NFP comes out at 8:30**, so everything below can change after the number._\n\n**⚠️ Quant Data is still signed out.** v3.quantdata.us/page/built-in/exposure shows \"Logging in…\" and then redirects to `/pricing?planType=OPTIONS`. This is the fourth brief in a row with this problem. **Please sign in again in the box browser** and check that the Options subscription shows as active. Until then there's no net GEX, flip, walls, heatmap magnets or 9k+ contract-flow prints. No widget settings were changed. Everything below comes from public sources.\n\n**Setup in one line:** tech-led risk-off. NQ -1.6%, ES -0.5%, RTY -0.2%. The driver is a WSJ report that OpenAI is trailing its Q4 revenue targets (about $50B annualized, ~20% below internal plans). That hit chips: NVDA -4.5%, AMD -4.4%, AVGO -4.0%, MRVL -5.0%, ORCL -5.8%. KOSPI fell 5%. VIX is 19.9 (+7.8%). Since the 4:00 AM lows, SPY and QQQ have climbed back to their PM highs. **QQQ is gapping below Thursday's low. SPY and IWM are inside Thursday's range.** NFP at 8:30 and Michigan sentiment at 10:00. FOMC is Dec 8–9, so the blackout is in effect.\n\n## Positioning (GEX / flow)\n- **Not available:** Quant Data is signed out. There's no GEX regime, flip, walls, heatmap nodes, or 9k+ prints for Thu Dec 3 or this pre-market.\n- **History lens (can't confirm without GEX):** your study found that short-dated put buying into an event tended to come before whipsaws, and a lack of big prints didn't mean calm. Today combines an event (NFP) with a vol bid (VIX 18.5 to 19.9, overnight high 21.5) and a sector-specific gap. That fits the whipsaw profile more than a clean trend.\n\n## Combined levels map (Team2Trading layer)\nPrevious day = **Thu Dec 3**. The pre-market range runs 4:00 to 7:42 AM ET and **can still change before 9:30, especially at 8:30**. Untested 15-min zones come from an algorithmic swing screen (Nov 27–Dec 3), not hand-drawn levels. ES/NQ/RTY equivalents are **approximate**, using ratios ES/SPY 10.029, NQ/QQQ 41.129 and RTY/IWM 10.054.\n\n### SPY (last ~735.97, -0.43%), inside Thursday's range\n| Level | Price | ES ≈ |\n|---|---|---|\n| Untested 15m highs (12/02) | 740.89–741.32 | ~7,431–7,435 |\n| **PDH** (12:50) = untested 15m high | **740.73** | ~7,429 |\n| **PMH** (07:42, being tested) | **736.02** | ~7,382 |\n| **PDL** (09:32) | **732.98** | ~7,351 |\n| **PML** (04:04) | **729.69** | ~7,318 (ES O/N low 7,316.75) |\n| Untested 15m low (11/30 10:30) | 728.83 | ~7,309 |\n- **2-min EMA stack 13/48/200:** 735.63 / 735.20 / 735.63. **Bunched**, turning up, with price just above all three.\n- **Game plan (his style):** the PM range (729.69–736.02) is a no-trade zone, and nothing before 9:45. Break and hold 736.0, then a 15-min close above it, and calls toward 740.7–741.3 (PDH plus the untested cluster). Lose 733.0 (PDL) and puts toward 729.7/728.8.\n\n### QQQ (last ~662.35, -1.46%), opening below the PDL\n| Level | Price | NQ ≈ |\n|---|---|---|\n| PDH (12:50) = untested 15m high | 675.47 | ~27,781 |\n| Untested 15m high (12/03 15:00) | 672.80 | ~27,672 |\n| 2-min 200 EMA | 663.76 | ~27,300 |\n| **PDL** (09:32), now resistance | **663.42** | ~27,286 |\n| **PMH** (07:40) | **662.40** | ~27,244 |\n| **PML** (04:01) | **654.83** | ~26,932 (NQ O/N low 26,931.25) |\n| Untested 15m lows | 653.39 / 649.35 / 643.83 | ~26,873 / ~26,707 / ~26,480 |\n- **2-min EMA stack:** 661.77 / 661.05 / 663.76. The 13 and 48 are bouncing but **both sit below the 200**, so the structure is still bearish.\n- **Game plan:** the opening below the PDL makes **663.4–663.8 (PDL plus the 2-min 200) resistance**. A rejection there is the classic short, with puts toward 654.8, then 653.4. A 15-min close above 663.8 with a retest, and calls toward 672.8.\n\n### IWM (last ~276.13, -0.21%), inside Thursday's range\n| Level | Price | RTY ≈ |\n|---|---|---|\n| Untested 15m high (12/02 15:15) | 277.78 | ~2,793 |\n| **PDH** (12:50) = untested 15m high | **276.92** | ~2,784 |\n| **PMH** (07:20) | **276.28** | ~2,778 |\n| **PML** (04:04) | **274.42** | ~2,759 (RTY O/N low 2,758.5) |\n| **PDL** (09:44) = untested 15m low | **273.63** | ~2,751 (RTY Thu low 2,752.3) |\n| Untested 15m lows | 272.35 / 272.28 / 270.68 | ~2,738 / ~2,721 |\n- **2-min EMA stack:** 276.12 / 276.00 / 276.04. **Bunched and flat**, which is chop. IWM is the relative-strength name again.\n- **Game plan:** a 15-min close above 276.3–276.9 (PMH/PDH) and calls toward 277.8. Lose 274.4, then 273.6, and puts toward 272.3.\n\n**Confluence (price only, GEX not checkable):**\n- **QQQ 663.4 PDL = 663.8 2-min 200 EMA** (0.05% apart), the key overhead line (NQ ~27,290–27,300).\n- **QQQ PML 654.8 = NQ O/N low 26,931**, the downside line.\n- **SPY PML 729.7 / 728.8 untested low** (0.12% apart) = ES O/N low ~7,317.\n- **IWM PML 274.4 = RTY O/N low**, and **IWM PDL 273.6 = RTY Thu low**.\n- **SPY PDH 740.7 sits with the 740.9–741.3 untested cluster** overhead.\n\n## Futures / overnight (Yahoo/CNBC, 7:33 ET, delayed)\n| | Last | vs settle | O/N H / L (since Thu 6 PM) |\n|---|---|---|---|\n| ES | 7,377.00 | -38.50 (-0.52%) | 7,420.25 (18:01) / 7,316.75 (01:00) |\n| NQ | 27,218.00 | -438.50 (-1.59%) | 27,737.00 (20:09) / 26,931.25 (00:57) |\n| RTY | 2,775.90 | -6.70 (-0.24%) | 2,785.20 (18:05) / 2,758.50 (00:59) |\n- NQ fell after the WSJ headline at 21:30 ET. It was -2.1% at 4:04 and has recovered to about -1.6%.\n- ES's overnight low retested Thursday's low of 7,315.5. NQ's overnight low undercut Thursday's low of 27,012.\n- Thursday RTH ranges: ES 7,432.25–7,354, NQ 27,792.75–27,295.25, RTY 2,785.4–2,752.3.\n\n## Macro calendar (ET)\n- **08:30 Nov NFP:** consensus 92K (prior 165K). Private consensus 86K (prior 159K).\n- **08:30 Unemployment rate:** consensus 4.1% (prior 4.1%).\n- **08:30 Average hourly earnings:** consensus 0.3% m/m (prior 0.4%), 3.0% y/y (prior 3.1%). Average weekly hours: consensus 34.4.\n- 08:30 Canada jobs: consensus 19.2K (prior -4.7K), unemployment rate 6.7%.\n- **10:00 Michigan sentiment (prelim):** consensus 53.4. The prior is 51.5 per Nasdaq and 51.0 per ForexFactory.\n- 13:00 Baker Hughes rig count. 15:30 CFTC positioning.\n- **Fed speakers:** none listed. Blackout before the **Dec 8–9 FOMC** (federalreserve.gov).\n- Framing: Goldman's Privorotsky (via zerohedge) says the market is \"pining for a poor payrolls print\" (\"good is bad\"). BofA's Hartnett warns that stocks underprice recession risk.\n- Thursday's data: claims 181K (consensus 192K). ISM services 55.8 (consensus 54.6), with employment 48.9 and prices 68.5.\n\n## Earnings\n- **Thu after the close** (PM moves from CNBC; results from an X recap, not checked against company releases):\n  - GWRE -11.0% and PATH -10.9%: both beat but guided light.\n  - VEEV -8.3%: flat Q4 guide.\n  - S +10.5% and DOCU +8.1%: beat and raised.\n  - ULTA +2.4%: beat and raised.\n  - IOT +1.3%, COO +0.7%.\n- **Before the open today:** nothing index-moving.\n- **Mega caps and AI pre-market:**\n  - Down: ORCL -5.8%, MRVL -5.0%, NVDA -4.5% (143.73), AMD -4.4%, AVGO -4.0%, SMCI -3.8%, MSFT -2.2%, PLTR -1.8%, TSLA -0.9%, AMZN -0.6%, GOOGL -0.5%.\n  - Up: AAPL +0.4%.\n- Morgan Stanley cut US large-cap banks to in-line and BAC to equal-weight.\n\n## Headlines (Financial Juice + X squawk)\n- **OpenAI revenue miss (WSJ 21:30 Thu):** chips, ORCL and SoftBank fell, and the hit spread to Korea and Taiwan.\n- Crypto is still weak after Thursday's post-quantum scare. BTC is ~$52.3k (overnight low ~$50.0k). Metaplanet may sell up to 15% of its BTC.\n- 03:58 Iran's IRGC claims 3 tankers hit mines, but oil is still down 2.6%.\n- 05:00 OECD raised US 2026 GDP to 2.5% and said global risks are \"tilted to the downside.\"\n- Russia struck Kyiv and Dnipro power substations. A fire at Russia's nuclear weapons lab killed 5.\n- FTSE 100 hit an intraday record.\n- **@Team2Trading:** no posts yet today. Thursday he called it \"tough conditions this week\" and posted QQQ bull-flag pullbacks into the 13 EMA.\n\n## Global\n- **Asia:**\n  - Nikkei -2.70%, KOSPI -5.01%, Hang Seng -1.17%, Shanghai -1.24%.\n  - ASX ~+1.1% (Yahoo, not verified).\n- **Europe (~7:28):** DAX +0.42%, FTSE +0.60%, CAC +0.24%, Euro Stoxx 50 +0.09%. Europe is firm, so the selling is AI and tech-specific.\n\n## Vol / rates / FX / commodities\n- **VIX 19.89** (+7.8%, prior 18.46; overnight high 21.53). VX front month 19.60, putting the curve in mild backwardation.\n- 10y **5.072%** (flat), 2y **4.871%** (+1bp). DXY **105.17** (+0.12%).\n- WTI **82.16** (-2.6%), Brent **90.55** (-2.6%). **Gold 3,669.8** (-2.7%), giving back Thursday's spike. BTC ~52.3k.\n\n## Calendar notes\n- **Friday:** Team2Trading trades lightly on Fridays.\n- Not monthly OpEx. December monthly and quarterly OpEx is **Fri Dec 18**.\n- NFP at 8:30 will likely reset the PM range, so recheck the PMH and PML at 9:30.\n\n## Takeaway (information, not advice)\n- **QQQ is the weak name:** below its PDL, with 663.4–663.8 (PDL plus the 2-min 200) as the key overhead line and 654.8 (PML = NQ overnight low) as the floor.\n- **SPY and IWM are inside Thursday's range.** SPY's lines are 736.0 PMH, 733.0 PDL and 740.7–741.3 overhead. IWM's are 276.3–276.9 and 274.4/273.6.\n- NFP plus a vol bid makes the open whipsaw-prone. Wait for a 15-min close beyond a level after 9:45.\n- **GEX walls and magnets are unknown again.** Signing back in to Quant Data restores the confluence layer.\n\n_Sources: Yahoo Finance charts, CNBC quotes, ForexFactory and Nasdaq calendars, federalreserve.gov, Nasdaq earnings, Financial Juice RSS, X (DeItaone, FirstSquawk, LiveSquawk, zerohedge, @MacroMoonshot recap, @Team2Trading)._\n",
+  "takeaway": "- **QQQ is the weak name:** below its PDL with a bearish 2-min stack. **651.8–652.1** (PDL plus the 2-min 200, NQ ~26,815) is the key overhead line. **647.45** (PML = NQ overnight low ~26,621) is the floor, with 643.8 below.\n- **SPY:** 725.2–725.7 (PDL/PML) is the pivot and there's air below it. 729.9–730.0 is the upside trigger.\n- **IWM:** inside its range. 275.25 (PDL = untested low) and 276.6–276.9 overhead.\n- Wait for a 15-min close beyond a level after 9:45. **GEX walls and magnets are unknown until Quant Data access is restored.**\n\n_Sources: Yahoo Finance charts, CNBC quotes, ForexFactory calendar, federalreserve.gov, Nasdaq earnings, Financial Juice RSS, X (DeItaone, FirstSquawk, LiveSquawk, zerohedge, @Team2Trading)._",
+  "markdown": "# Pre-Market Brief: Mon Dec 7, 2026 (FOMC week)\n_As of ~7:52 AM ET. ETF pre-market data runs to 7:50–7:52 ET. Futures (Yahoo/CNBC) are ~10 min delayed, last print 7:42 ET. Pre-market highs and lows can still change before 9:30._\n\n**⚠️ Quant Data still isn't giving data. This is the 5th brief in a row.** At about 7:50 AM, v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** (Options plan $74.99/mo). The top bar still shows your user icon, so you look signed in, but the **Options subscription isn't active or isn't being recognised**. **Please sign in or check the subscription in the box browser.** Nothing was entered or changed, and no widget dates or filters were touched. Until it's fixed there's no net GEX, flip, walls, heatmap magnets or 9k+ contract-flow prints. Everything below comes from public sources.\n\n**Setup in one line:** tech is still bleeding after Friday's sell-off. Friday closed NDX -2.59%, SPX -1.47% after payrolls of -6K. This morning NQ is -1.0%, ES -0.3%, RTY -0.1%. The drag is NVDA -5.4% (10-Q delayed, internal-control weakness) and TSLA -8.4% (SpaceX merger talks ended). **QQQ is below Friday's low with a clean bearish 2-min stack. SPY is sitting on its PDL. IWM is inside its range.** VIX is 22.6. FOMC is Wed at 2:00 PM (hike odds ~95% per squawk) and CPI is Thu.\n\n## Positioning (GEX / flow)\n- **Not available:** Quant Data is blocked by the pricing redirect. There's no GEX regime, flip, walls, heatmap nodes, or 9k+ prints for Fri Dec 4 or this pre-market.\n- **History lens (can't confirm without GEX):** your study found that short-dated put buying into an event tended to come before whipsaws, and that the cleanest snap-backs followed heavy put selling at the bid in deep negative gamma. This week has two events (FOMC Wed, CPI Thu) after a -2.6% NDX day with VIX >22, which is the kind of tape where deep negative gamma showed up before. I can't verify that without the data.\n\n## Combined levels map (Team2Trading layer)\nPrevious day = **Fri Dec 4**. The pre-market range is 4:00 to ~7:50 AM. Untested 15-min zones come from an algorithmic swing screen (Nov 30–Dec 4), not hand-drawn levels. ES/NQ/RTY equivalents are **approximate**, using ratios ES/SPY 10.029, NQ/QQQ 41.134 and RTY/IWM 10.054.\n\n### SPY (last ~726.00, -0.29%), sitting on the PDL\n| Level | Price | ES ≈ |\n|---|---|---|\n| Untested 15m highs | 739.39 / 740.73–741.32 | ~7,415 / ~7,429–7,435 |\n| **PDH** (09:34) | **736.20** | ~7,383 (ES Fri high 7,384) |\n| Untested 15m high | 732.79 | ~7,349 |\n| Untested 15m high = **PMH** (04:24) | **730.03 / 729.86** | ~7,320 |\n| 2-min 200 EMA | 727.44 | ~7,296 |\n| **PDL** (15:25) | **725.66** | ~7,278 (ES Fri RTH low 7,278.25) |\n| **PML** (07:50) | **725.24** | ~7,273 (ES O/N low 7,264) |\n- **2-min EMA stack 13/48/200:** 726.09 / 726.98 / 727.44, a **bearish** stack.\n- There are **no untested 15-min supports within 3%** below.\n- **Game plan:** the 725.2–729.9 PM range is a no-trade zone, and nothing before 9:45.\n  - **Bearish:** a 15-min close below 725.2 (PDL/PML) makes it resistance, with puts into open air (ES O/N low ~7,264 is the next marker).\n  - **Bullish:** reclaim 727.4, then a 15-min close above 729.9–730.0 (PMH plus untested high), with calls toward 732.8.\n\n### QQQ (last ~648.38, -0.92%), opening below the PDL\n| Level | Price | NQ ≈ |\n|---|---|---|\n| **PDH** (09:33) | 663.90 | ~27,309 (NQ Fri high 27,306.75) |\n| Untested 15m highs | 660.66 / 658.12 | ~27,176 / ~27,071 |\n| **PMH** (04:24) | **655.25** | ~26,953 |\n| **PDL** (15:25), now resistance | **652.06** | ~26,822 (NQ Fri RTH low 26,818.75) |\n| 2-min 200 EMA | 651.80 | ~26,811 |\n| **PML** (07:49) | **647.45** | ~26,632 (NQ O/N low 26,621.5) |\n| Untested 15m lows | 643.83 / 636.72 / 629.00 | ~26,483 / ~26,191 / ~25,874 |\n- **2-min EMA stack:** 648.67 / 650.22 / 651.80, a clean **bearish** stack that is widening.\n- **Game plan:**\n  - **Bearish:** the opening below the PDL makes **651.8–652.1 (PDL plus the 2-min 200) resistance**. A rejection there is the classic short. Lose 647.4 on a 15-min close, and puts toward 643.8, then 636.7.\n  - **Bullish:** a 15-min close back above 652.1 with a retest, and calls toward 655.3, then 658.1.\n\n### IWM (last ~275.60, -0.07%), inside Friday's range\n| Level | Price | RTY ≈ |\n|---|---|---|\n| **PDH** (09:33) = untested 15m high | 278.25 | ~2,797.5 (RTY Fri high 2,797.3) |\n| Untested 15m highs | 277.92 / 276.86 | ~2,794 / ~2,784 |\n| **PMH** (06:49) | **276.60** | ~2,781 (RTY O/N high 2,783.7) |\n| **PML** (07:47) | **275.45** | ~2,769 |\n| **PDL** (15:25) = untested 15m low | **275.25** | ~2,767 (RTY Fri RTH low 2,767.2) |\n| Untested 15m lows | 273.63 / 272.28–272.35 / 270.68 | ~2,751 / ~2,738 / ~2,721 |\n- **2-min EMA stack:** 275.68 / 275.90 / 275.94. **Bunched** (within 0.26), which is chop. IWM is the relative-strength name again.\n- **Game plan:**\n  - **Bullish:** a 15-min close above 276.6–276.9 (PMH plus untested high), and calls toward 277.9–278.25.\n  - **Bearish:** lose 275.25 (PDL = untested low), and puts toward 273.6.\n\n**Confluence (price only, GEX not checkable):**\n- **QQQ 652.06 PDL = 651.80 2-min 200 EMA** (0.04% apart), the key overhead line (NQ ~26,810–26,820, which is also NQ's Fri RTH low).\n- **QQQ PML 647.45 = NQ O/N low 26,621.5** (≈0.04%), the line in the sand.\n- **SPY PMH 729.86 = untested 15m high 730.03** (0.02%), the upside trigger (ES ~7,320).\n- **SPY PDL 725.66 = PML 725.24** (0.06%) = ES Fri RTH low 7,278. Losing it opens air with no untested 15m support nearby.\n- **IWM PDL 275.25 = untested 15m low 275.24 = PML 275.45** (0.07%). PMH 276.60 sits with the untested 276.86 (0.09%).\n\n## Futures / overnight (Yahoo/CNBC, 7:42 ET, delayed)\n| | Last | vs settle | O/N H / L (since Sun 6 PM) | Fri RTH H / L |\n|---|---|---|---|---|\n| ES | 7,282.00 | -23.00 (-0.32%) | 7,331 (18:53) / 7,264 (20:14) | 7,384 / 7,278.25 |\n| NQ | 26,674 | -263.75 (-0.98%) | 27,120 (18:53) / 26,621.5 (20:05) | 27,306.75 / 26,818.75 |\n| RTY | 2,770.5 | -3.00 (-0.11%) | 2,783.7 (18:49) / 2,758.4 (00:48) | 2,797.3 / 2,767.2 |\n- **Sunday open:** a small gap up (ES +4.5, NQ +73), sold from 18:53.\n- **All three overnight lows are under Friday's RTH lows.** ES and NQ are trading below them.\n- QQQ's 07:49 low maps to about NQ 26,630, right at the overnight low. This is unconfirmed because of the futures delay.\n\n## Macro calendar (ET)\n**Today is a light data day:**\n- 08:30 ECB's Hernandez de Cos speaks.\n- 10:00 Conference Board Employment Trends (prior 108.36).\n- 11:00 NY Fed 1-yr inflation expectations (prior 3.9%).\n- 11:30 3-month bill auction (prior 4.220%) and 6-month bill auction (prior 4.370%).\n- **13:00 3-yr note auction** (prior 4.627%).\n- 15:00 Consumer credit: consensus $14.2B, prior $27.8B.\n- **Fed speakers:** none (blackout).\n\n**This week:**\n- **Tue:** NFIB and 08:30 trade balance, plus the 10-yr auction.\n- **Wed:** **FOMC at 14:00** with projections and Powell at 14:30 (federalreserve.gov). ForexFactory shows a 25bp hike to 4.25%; squawk puts the odds at ~95% (not checked against CME FedWatch).\n- **Thu 08:30 CPI:** headline -0.1% m/m (consensus) and 3.7% y/y; core 0.2% m/m and 2.9% y/y. Also the 30-yr auction.\n- **Fri:** Barkin, Goolsbee, Waller and Cook speak.\n\n**Friday's data:**\n- NFP **-6K** vs +90K expected, with -78K in revisions.\n- Unemployment rate 4.0%. Average hourly earnings 0.2% m/m.\n- Michigan sentiment 55.7 (consensus 53.2).\n\n## Earnings\n- **Fri after the close:** micro-caps only.\n- **Before the open today:** MOMO only. **After the close today:** TOL, ODC, SGU.\n- **Later this week:** Tue after the close SNPS, LULU, CASY (AZO Tue before the open). **Wed after the close AVGO and ADBE.**\n- **Pre-market movers (CNBC 07:51):**\n  - Down: TSLA -8.4%, MU -6.0%, NVDA -5.4% (131.30), AMD -5.4%, MRVL -4.7%, TSM -3.5%, SMCI -3.4%, ORCL -2.4%, AVGO -2.2%.\n  - Up: META +2.4%, IBM +2.1%, GOOGL +1.2%, AAPL +0.7%, MSFT +0.5%.\n\n## Headlines (Financial Juice + X squawk)\n- **NVDA:** it delayed its 10-Q, citing material internal-control weaknesses and an Asian shipment probe. WSJ says it may have to revise past financials over Megaspeed. Citi cut its target to $190, Baird to $154. Huang testifies behind closed doors on Dec 10.\n- **TSLA/SpaceX:** merger talks ended (SEC filing).\n- **ORCL:** credit default swaps at a record ~400bp (Friday, -9.4%).\n- **Offsets:**\n  - Morgan Stanley's Wilson says the correction has likely ended and he is the most bullish he has been since April.\n  - The BIS calls the AI sell-off \"healthy.\"\n  - Goldman says hedge funds are \"fully deployed with zero conviction.\"\n- **Global:**\n  - BoJ is expected to hike to 1.5% in December (sources).\n  - German factory orders -3.1% vs +1% expected.\n  - France: Le Pen expects the budget to be forced through with Article 49.3.\n- **Iran/Hormuz:**\n  - The US disabled a tanker trying to breach the blockade.\n  - The F-16 lost near Hormuz on Dec 4 was friendly fire.\n  - A Houthi drone hit a Riyadh tower.\n- **Crypto:** BTC ~$46.9k (weekend low $40.9k).\n- **@Team2Trading:** nothing since Friday night (no weekend or Monday posts, no levels yet). On Friday he took two SPY shorts: a 15-min bear flag under the PDL and PML, with entries on the 2-min 13 EMA retest.\n\n## Global\n- **Asia:** Nikkei -0.54%, Hang Seng +0.36%, Shanghai -0.50%, KOSPI -0.34%, ASX -0.22%.\n- **Europe:** DAX -0.18%, FTSE +0.03%, CAC +0.33%, Euro Stoxx 50 flat. Europe is calm, so this is US tech-specific.\n\n## Vol / rates / FX / commodities\n- **VIX 22.63** (+4.4%, one-week high). VX front month 20.81, so spot is above the front month and the near curve is backwardated.\n- 10y **5.002%** (-2bp), 2y **4.788%** (-1.8bp). DXY **104.68** (-0.20%).\n- WTI **83.22** (+0.1%), Brent **92.04** (+0.45%). Gold **3,784.8** (flat).\n\n## Calendar notes\n- Monday. Not a Friday and not OpEx. December monthly and quarterly OpEx is **Fri Dec 18**.\n- Two events later this week (FOMC Wed, CPI Thu) can compress today's ranges or set up whipsaws.\n\n## Takeaway (information, not advice)\n- **QQQ is the weak name:** below its PDL with a bearish 2-min stack. **651.8–652.1** (PDL plus the 2-min 200, NQ ~26,815) is the key overhead line. **647.45** (PML = NQ overnight low ~26,621) is the floor, with 643.8 below.\n- **SPY:** 725.2–725.7 (PDL/PML) is the pivot and there's air below it. 729.9–730.0 is the upside trigger.\n- **IWM:** inside its range. 275.25 (PDL = untested low) and 276.6–276.9 overhead.\n- Wait for a 15-min close beyond a level after 9:45. **GEX walls and magnets are unknown until Quant Data access is restored.**\n\n_Sources: Yahoo Finance charts, CNBC quotes, ForexFactory calendar, federalreserve.gov, Nasdaq earnings, Financial Juice RSS, X (DeItaone, FirstSquawk, LiveSquawk, zerohedge, @Team2Trading)._\n",
   "macro_markdown": null,
-  "source_file": "2026-12-04_premarket.md"
+  "source_file": "2026-12-07_premarket.md"
 }

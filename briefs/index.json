@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-04T17:08:02-05:00",
-  "count": 109,
+  "updated_at": "2026-12-07T07:55:32-05:00",
+  "count": 110,
   "briefs": [
+    {
+      "date": "2026-12-07",
+      "type": "premarket",
+      "path": "briefs/2026-12-07_premarket.json",
+      "md_path": "briefs/2026-12-07_premarket.md",
+      "generated_at": "2026-12-07T07:52:00-05:00",
+      "summary": "_As of ~7:52 AM ET. ETF pre-market data runs to 7:50\u20137:52 ET. Futures (Yahoo/CNBC) are ~10 min delayed, last print 7:42 ET. Pre-market highs and lows can still change before 9:30._"
+    },
     {
       "date": "2026-12-04",
       "type": "afterhours",
