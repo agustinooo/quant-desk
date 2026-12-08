@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "type": "afterhours",
-  "generated_at": "2026-12-07T17:05:00-05:00",
+  "generated_at": "2026-12-08T17:05:00-05:00",
   "generated_at_source": "text",
-  "summary": "ES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23",
+  "summary": "_As of ~5:05 PM ET. Prices are CNBC quotes: futures stamped ~4:55 PM, ETF and stock extended quotes ~5:05 PM. Headlines are from the Financial Juice RSS, plus IBD, Bloomberg, Reuters and Yahoo for earnings. Quant Data is still blocked, so there are no implied expected moves or 9k+ flow._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 720.95,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 644.4,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 271.3,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,18 +98,24 @@
   "macro": {
     "calendar": null,
     "earnings": null,
-    "headlines": null,
+    "headlines": [
+      "API crude inventories +2.2M vs +1.5M expected. Gasoline +5.1M and distillates +5.3M, both bearish builds for products.",
+      "Supermicro: the company was not charged in the DoJ superseding indictment (SMCI).",
+      "Morgan Stanley cut its Q1 Brent forecast by $5 to $95.",
+      "Fitch says AI capex benefits semis and IT hardware. Meta says no change to Bosworth's CTO role.",
+      "Earlier today, already priced in: NVDA said it is \"cooperating with US government and law enforcement\" (1:53 PM). There was also House stopgap funding to Mar 19 and a strong 10-yr auction (4.977%, bid-to-cover 2.64)."
+    ],
     "cross_asset": {
       "vix": null,
       "us10y": null,
       "dxy": null,
-      "wti": 81.23,
+      "wti": null,
       "brent": null,
       "gold": null
     }
   },
-  "takeaway": "nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.",
-  "markdown": "# After-hours check Mon Dec 7, 2026 ~5:05 PM ET (Yahoo Finance, FinancialJuice RSS, Tickzen earnings calendar)\nES 7230.00 (16:58) vs ~7231.5 at 4:00 PM: flat | NQ 26492 vs ~26491: flat | RTY 2727.2: flat | WTI 81.23\nSPY 720.95 AH (close 721.14) | QQQ 644.40 (644.16) | IWM 271.30 (271.44) | NVDA 130.44 AH (-0.3%) | TSLA 366.91 (-0.3%)\nEarnings: TOL -8.7% AH (implied ±7.9%), a bit past its expected move but not index-moving (homebuilders/IWM read-through only); GME +0.3% AH (implied ±8.5%). Others small (ARQQ, ODC, PLAY). No mega-cap reporters.\nNews: NVDA general counsel Teter's Dec 2 House interview transcript released (Megaspeed/China chip-diversion, Alice Huang, Jensen's devices in China); Blumenthal says NVDA raised Trump ballroom donation to $25M around H200 China authorization. CNN: top US commander questions what \"victory\" in Iran means. Stifel initiates AMZN/META Buy. AT&T updated 2026 outlook. No futures reaction to any of it.\nVerdict: nothing big, no alert sent. Tomorrow's levels from the 4:00 PM close recap are unchanged (QQQ untested 636.72, IWM untested 270.68 still open). FOMC week; NVDA headline risk continues overnight.\n",
+  "takeaway": null,
+  "markdown": "# After-Hours Check: Tue Dec 8, 2026 (FOMC tomorrow at 2:00 PM, CPI Thu)\n_As of ~5:05 PM ET. Prices are CNBC quotes: futures stamped ~4:55 PM, ETF and stock extended quotes ~5:05 PM. Headlines are from the Financial Juice RSS, plus IBD, Bloomberg, Reuters and Yahoo for earnings. Quant Data is still blocked, so there are no implied expected moves or 9k+ flow._\n\n**Verdict: nothing big.** Futures are drifting slightly lower from the 4:00 PM print, and that's well under the 0.5% threshold. After-close earnings moved single names but nothing that moves the index. No major Fed, geopolitical or tariff headline came out after the close.\n\n## Futures and ETFs vs the 4:00 PM close\n| | 4:00 PM | Now | Chg |\n|---|---|---|---|\n| ES | 7,262.25 | 7,252.25 | **-0.14%** |\n| NQ | 26,715.5 | 26,681.75 | **-0.13%** |\n| RTY | 2,719.2 | 2,717.0 | -0.08% |\n| SPY | 724.36 | 723.44 | -0.13% |\n| QQQ | 649.73 | 649.15 | -0.09% |\n| IWM | 270.49 | 270.39 | -0.04% |\n- VIX closed at 21.83 (-6.2%). The 10y is 5.022%. WTI is 82.27 (settled at 82.29, +0.86%), and Brent settled at 90.75.\n- **Mega-caps after hours:**\n  - MSFT -1.1% (471.46), giving back part of today's +4.0%.\n  - META -0.5%, AAPL -0.3%, AMZN -0.2%.\n  - NVDA +0.6% (130.66).\n  - Everything else is flat.\n\n## After-close earnings\n- **SNPS (Synopsys):** after hours +6.5% (447.25 vs 419.81). It beat on Q4 (adj. EPS $4.42, revenue $2.61B per IBD) and guided above estimates. This is the main EDA/semis read, but it isn't moving NQ.\n- **LULU:** after hours -5.9% (90.50). It cut full-year revenue guidance to $10.26–10.36B, comps fell 13%, and it's exiting footwear (Bloomberg/Reuters). This is a consumer name, not an index mover.\n- **AVAV** +15.6% (120.99), **NAVN** +12.2% (32.25), **CASY** -0.8%, **BRZE** +0.2%.\n- No expected-move comparison: Quant Data options pages are still behind the pricing redirect.\n\n## Headlines since the close (Financial Juice)\n- API crude inventories +2.2M vs +1.5M expected. Gasoline +5.1M and distillates +5.3M, both bearish builds for products.\n- Supermicro: the company was not charged in the DoJ superseding indictment (SMCI).\n- Morgan Stanley cut its Q1 Brent forecast by $5 to $95.\n- Fitch says AI capex benefits semis and IT hardware. Meta says no change to Bosworth's CTO role.\n- Earlier today, already priced in: NVDA said it is \"cooperating with US government and law enforcement\" (1:53 PM). There was also House stopgap funding to Mar 19 and a strong 10-yr auction (4.977%, bid-to-cover 2.64).\n\n## What it means for tomorrow\n- The 4:00 PM recap levels are unchanged. Futures sit just under the close, inside today's range.\n  - SPY: PDH/PMH zone 725.3–725.8 above, PDL 718.92 below (still untested).\n  - ES: 7,277.5 RTH high and 7,212.75 RTH low.\n  - NQ: 26,821.5 RTH high and 26,482 RTH low.\n- FOMC at 2:00 PM is the event: about 98% priced for a 25 bp hike, so watch the SEP and dots. Expect a range-bound morning until then.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-07_afterhours.md"
+  "source_file": "2026-12-08_afterhours.md"
 }

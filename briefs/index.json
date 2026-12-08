@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-08T16:27:53-05:00",
-  "count": 116,
+  "updated_at": "2026-12-08T17:06:11-05:00",
+  "count": 117,
   "briefs": [
+    {
+      "date": "2026-12-08",
+      "type": "afterhours",
+      "path": "briefs/2026-12-08_afterhours.json",
+      "md_path": "briefs/2026-12-08_afterhours.md",
+      "generated_at": "2026-12-08T17:05:00-05:00",
+      "summary": "_As of ~5:05 PM ET. Prices are CNBC quotes: futures stamped ~4:55 PM, ETF and stock extended quotes ~5:05 PM. Headlines are from the Financial Juice RSS, plus IBD, Bloomberg, Reuters and Yahoo for ear"
+    },
     {
       "date": "2026-12-08",
       "type": "close",
