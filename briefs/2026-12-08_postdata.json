@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "type": "postdata",
+  "generated_at": "2026-12-08T08:55:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:55 AM ET. Futures, VIX, 10y and ETF pre-market prices come from CNBC 1-min bars and quotes up to 8:54 ET. Headlines come from Financial Juice and X squawk (DeItaone, LiveSquawk, FirstSquawk, zerohedge)._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 722.8,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 646.74,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 271.85,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": 104.84,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Tue Dec 8, 2026\n_As of ~8:55 AM ET. Futures, VIX, 10y and ETF pre-market prices come from CNBC 1-min bars and quotes up to 8:54 ET. Headlines come from Financial Juice and X squawk (DeItaone, LiveSquawk, FirstSquawk, zerohedge)._\n\n**Verdict: nothing drastic.** The 8:30 data was second-tier and mixed-to-benign, with no big surprise. Futures have faded the overnight bounce slowly since 8:00: NQ is down about 0.27% and ES about 0.18%, both under the 0.5% threshold. VIX rose 0.4 point to about 22.7, which is not a spike. The 10y dipped below 5.00%. None of the pre-market highs or lows broke on the news. QQQ only tagged its pre-market low (PML). **Quant Data is still redirecting to /pricing?planType=OPTIONS (7th check in a row)**, so there's no GEX, flip, walls or 9k+ flow.\n\n## 8:30 data (actual vs consensus)\n| Release | Actual | Consensus | Prior |\n|---|---|---|---|\n| Trade balance (Oct) | **-$120.3B** | -$119.5B | -$105.0B (rev -$104.5B) |\n| Q3 unit labor costs (final) | **-2.0%** | -1.5% | -0.7% |\n| Q3 nonfarm productivity (final) | **+4.9%** | +4.5% | +3.6% |\n| ADP weekly employment (8:15) | **9K** (4-wk avg to Nov 21) | – | 21K |\n- **Read:** labor costs were softer and productivity stronger than expected, which is mildly disinflationary. Squawk: \"Treasury yields trim gains after trade and productivity data; 10-year last flat at 5%.\" The weekly ADP pace slowed.\n- **Fed (DeItaone, 8:34):** prediction markets price a **98% chance of a 25 bp hike** at Wednesday's FOMC. That was already the assumption.\n- **Other headlines since 8:00:**\n  - EU's Ribera says more tech antitrust probes are coming, after the EU designated AWS and Azure under the DMA.\n  - The US is easing access to private markets in 401(k)s.\n  - AOC plans a 2028 Senate run.\n  - Russia protested Japan's plan to deploy missiles in Hokkaido.\n  - No new Hormuz escalation since the 7:43 items. WTI is +1.1% at 82.47.\n- **Still to come:**\n  - 10:00 CB Employment Trends.\n  - 11:00 NY Fed 1-yr inflation expectations.\n  - **13:00 10-yr note auction**, which matters with the 10y at about 5%.\n  - 15:00 consumer credit.\n  - After the close: SNPS and LULU.\n\n## Market reaction (8:00 → 8:54)\n| | 8:00 | Now (8:54) | Since 8:00 | Range since 8:00 | 4 AM–now H / L |\n|---|---|---|---|---|---|\n| NQ | 26,670.00 | 26,599.00 | **-0.27%** | 26,693.25 / 26,586.00 | 26,742.50 / 26,585.00 |\n| ES | 7,261.00 | 7,247.75 | **-0.18%** | 7,264.00 / 7,245.75 | 7,273.25 / 7,244.75 |\n| RTY | 2,734.6 | 2,732.8 | -0.07% | 2,735.9 / 2,731.0 | 2,740.1 / 2,730.2 |\n| VIX | 22.23 | 22.66 | +0.43 pt | 22.19 / 22.68 | – |\n| 10y | 5.016% | 4.998% | -1.8 bp | 5.018 / 4.991 | – |\n- 2y is 4.809%, DXY 104.84 (+0.18%), VX front month 21.48.\n- The drift lower began before the data, as the NQ gap faded. NQ and ES are sitting just above their pre-market (4 AM) lows.\n\n## ETFs vs Team2Trading levels (pre-market, 8:54)\n- **SPY 722.80** is under the 2-min 200 EMA (723.63) and just above the **PML of 722.56** (low since 8:00 was 722.69, so it held). The PDH/PMH of 725.3–725.6 is now overhead.\n  - **Bear:** a 15-min close below 722.56 after 9:45 targets 718.9 (PDL/untested low).\n  - **Bull:** reclaim 723.6, then a close above 725.6.\n- **QQQ 646.74** has **given back its PDH (648.66) and the 2-min 200 (648.22)**. It tagged the **PML at 646.53 (8:30–8:40)**, a 3-cent undercut of 646.56.\n  - That puts the brief's bear path in play: fail under 648.2 plus a loss of 646.6 targets **641.3 (PDL double bottom)**. It still needs a 15-min close below about 646.5 after 9:45.\n  - 648.2–648.7 is now resistance.\n  - _The 643.68 low printed at 08:10 was a single-tick outlier. That bar closed at 648.82 and NQ shows no matching move, so it's ignored._\n- **IWM 271.85** sits inside its pre-market range of 271.65–272.53. It held the PML (low since 8:00 was 271.71). The plan is unchanged: above 272.5–273.1 targets 275.6, and below 271.65 targets 270.7–270.9.\n- **Updated game plan:** the gap is fading into the open. Tech/QQQ is the weak spot, and FOMC tomorrow plus CPI Thursday argue for smaller size.\n  - No trades inside the pre-market ranges or before 9:45.\n  - Favor a 15-min close below the PMLs (SPY 722.56 / QQQ 646.5 / IWM 271.65) for puts toward the PDLs. On ES/NQ that's about 7,245 / 26,585.\n  - Calls only on a reclaim of SPY 723.6 / QQQ 648.2, then a close above the PMH/PDH.\n\n## Positioning (GEX / flow)\n- **Not available.** At 8:55, v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** (Options Standard $74.99/mo). The header shows the box browser is signed in, but the account isn't entitled to Exposure/GEX. Nothing was entered or changed.\n- That means no flip, walls or magnet update, and no 9,000+ contract scan.\n- **The Quant Data subscription or account on the box browser needs checking.** It has been blocked since early December.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-08_postdata.md"
+}
