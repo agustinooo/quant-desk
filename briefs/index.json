@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07T17:08:56-05:00",
-  "count": 113,
+  "updated_at": "2026-12-08T07:54:24-05:00",
+  "count": 114,
   "briefs": [
+    {
+      "date": "2026-12-08",
+      "type": "premarket",
+      "path": "briefs/2026-12-08_premarket.json",
+      "md_path": "briefs/2026-12-08_premarket.md",
+      "generated_at": "2026-12-08T07:49:00-05:00",
+      "summary": "_As of ~7:49 AM ET. Source is CNBC 1-min bars and quotes, because Yahoo returned 429 errors this morning. EMAs and pivots can differ from yesterday's Yahoo-based values by a few cents. Pre-market high"
+    },
     {
       "date": "2026-12-07",
       "type": "afterhours",
