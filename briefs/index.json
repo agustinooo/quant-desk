@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-08T08:57:03-05:00",
-  "count": 115,
+  "updated_at": "2026-12-08T16:27:53-05:00",
+  "count": 116,
   "briefs": [
+    {
+      "date": "2026-12-08",
+      "type": "close",
+      "path": "briefs/2026-12-08_close.json",
+      "md_path": "briefs/2026-12-08_close.md",
+      "generated_at": "2026-12-08T16:00:00-05:00",
+      "summary": "_ETF and index closes are CNBC quotes. Futures are 4:00 PM ET prints from CNBC 1-min bars (Yahoo returned 429 errors), compared with Monday's settle. All times are ET._"
+    },
     {
       "date": "2026-12-08",
       "type": "postdata",
