@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-09T16:25:22-05:00",
-  "count": 120,
+  "updated_at": "2026-12-09T17:09:36-05:00",
+  "count": 121,
   "briefs": [
+    {
+      "date": "2026-12-09",
+      "type": "afterhours",
+      "path": "briefs/2026-12-09_afterhours.json",
+      "md_path": "briefs/2026-12-09_afterhours.md",
+      "generated_at": "2026-12-09T17:09:00-05:00",
+      "summary": "_As of ~5:09 PM ET. Prices are CNBC quotes: futures are the last print before the CME 5\u20136 PM break (~4:59 PM), ETF and stock extended quotes ~5:09 PM. Headlines are from the Financial Juice RSS. Quant"
+    },
     {
       "date": "2026-12-09",
       "type": "close",

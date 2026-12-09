@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "type": "close",
-  "generated_at": "2026-12-09T16:00:00-05:00",
+  "type": "afterhours",
+  "generated_at": "2026-12-09T17:09:00-05:00",
   "generated_at_source": "text",
-  "summary": "_ETF and index closes are CNBC quotes. Futures are 4:00 PM ET prints from CNBC 1-min bars, compared with Tuesday's settle. Times are ET. Headlines come from Financial Juice RSS and X (DeItaone, FirstSquawk, zerohedge, LiveSquawk, @Team2Trading)._",
+  "summary": "_As of ~5:09 PM ET. Prices are CNBC quotes: futures are the last print before the CME 5–6 PM break (~4:59 PM), ETF and stock extended quotes ~5:09 PM. Headlines are from the Financial Juice RSS. Quant Data is still blocked (lapsed subscription), so there are no implied expected moves or 9k+ flow. RTY quote unavailable from CNBC this run._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 724.98,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 653.81,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 272.36,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,18 +98,22 @@
   "macro": {
     "calendar": null,
     "earnings": null,
-    "headlines": null,
+    "headlines": [
+      "Trump on Iran strikes: \"Perhaps have another one to do,\" and he repeated the \"pickaxe mountain\" threat. Oil isn't reacting.",
+      "The House passed a bill banning Chinese cars from the US. Trump wants the \"lowest interest rate in world\" (Truth Social).",
+      "BoJ poll: all 70 economists see a hike to 1.5% this month."
+    ],
     "cross_asset": {
-      "vix": 20.73,
-      "us10y": 4.965,
-      "dxy": 104.61,
-      "wti": null,
+      "vix": null,
+      "us10y": 4.963,
+      "dxy": null,
+      "wti": 82.34,
       "brent": null,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Close Recap: Wed Dec 9, 2026 (FOMC hike day; CPI tomorrow 8:30)\n_ETF and index closes are CNBC quotes. Futures are 4:00 PM ET prints from CNBC 1-min bars, compared with Tuesday's settle. Times are ET. Headlines come from Financial Juice RSS and X (DeItaone, FirstSquawk, zerohedge, LiveSquawk, @Team2Trading)._\n\n**⚠️ Quant Data is still blocked (10th check in a row).** At ~4:25 PM, v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** (Standard Options $74.99/mo). The session looks signed in, but the subscription has lapsed. **Renew it under Settings → Billing in the box browser.** That means there's no EOD GEX, flip, walls or 9k+ prints today. Nothing was clicked or changed, and the contract-flow Session Date is still May 29.\n\n**In one line:** a round trip. There was a gap-and-go above the PDHs at the open (highs at 10:11). Then the Fed's 25bp hike plus a hawkish Warsh presser broke all three PDLs (lows at 14:36–15:21). Price **V'd back to close near the highs**: SPY was flat, QQQ +0.6%, IWM +0.7%. VIX fell 5%.\n\n## Closes\n| | Close | Chg | High | Low |\n|---|---|---|---|---|\n| SPY | 724.75 | +0.05% | 727.64 (10:11) | 714.55 (15:21) |\n| QQQ | 653.69 | **+0.61%** | 655.39 (10:11) | 641.40 (15:21) |\n| IWM | 272.44 | **+0.72%** | 273.32 (10:12) | 268.42 (14:36) |\n| ES | 7,265.00 | +0.05% | 7,295.25 (10:11); O/N 7,258.5 | 7,163.25 (15:21); O/N 7,212.0 |\n| NQ | 26,887.25 | +0.65% | 26,951.25 (10:11); O/N 26,692.75 | 26,370.50 (15:21); O/N 26,385.75 |\n| RTY | 2,739.2 | +0.73% | 2,747.1 (10:12) | 2,697.7 (14:36) |\n- **Index closes:**\n  - S&P 500: 7,258.07 (+0.01%)\n  - NDX: 26,852.44 (+0.60%)\n  - Nasdaq: 24,063.38 (+0.16%)\n  - Dow: 50,735.17 (-0.01%)\n  - R2K: 2,734.86 (+0.68%)\n- **After hours (~4:23 PM):** SPY 724.98, QQQ 653.81, IWM 272.36.\n\n## Morning levels: held or broke\n**SPY:** the bull plan triggered, the bear plan triggered, and then it reversed.\n- The 9:45 15-min bar closed at **726.08, above the PMH (723.5) and the PDH (725.82)**. SPY hit a high of 727.64, **1.6 points short of the untested 729.27–730.03**. The 10:30 close at 724.75 gave back the PDH.\n- Midday held 722–723.\n- After the FOMC, the 14:15 bar closed at **718.38, through the PDL/PML floor (719.36–719.66) and the untested 718.92**. That was the bear plan. The low of 714.55 came **about 1 point short of the 713.59 untested low**.\n- The final 30 minutes ripped back to 724.58, reclaiming everything.\n\n**QQQ:** the PDH broke, then the PDL broke, and the untested double bottom held.\n- The 9:45 bar closed at 652.12, through the 648.2–648.7 pivot. The 10:00 bar closed at **653.43, above the PDH (652.18)**. The high of 655.39 came **38c short of the untested 655.77**.\n- After the FOMC, the 14:15 bar closed at 647.05, back under the pivot. The 15:30 bar closed at **643.60, below the PDL (643.97)**.\n- The low of **641.40 was 2c above the untested 641.28–641.38 double bottom, so the level was tested and held**. QQQ closed at 653.77, near the highs.\n\n**IWM:** it opened through resistance, then broke the PDL by a hair, then V'd back.\n- The 9:45 bar closed at **272.17, through 270.5–270.9 and the PDH (272.08)**. The high of 273.32 **tagged both untested highs, 272.46 and 273.07**.\n- After the FOMC, the 14:15 bar closed at **268.90, 4c under the PDL (268.94) and through the untested 269.09**. The low of 268.42 came 55c short of the untested 267.87.\n- IWM closed at 272.44, near the highs.\n\n**Takeaway:** both directional plans paid, but the FOMC whipsaw wiped out the afternoon breakdown. @Team2Trading posted at 16:06: \"Target acquired on $SPY for +600% 🎯 What a fun afternoon session!\"\n\n## Drivers\n- **Fed (14:00):** a **25bp hike to 4.00–4.25%, unanimous**.\n  - IOR rose to 4.15%. The current median rate forecast is 4.125%, and the long-run median rose to 3.438% from 3.25%.\n  - The statement says inflation is \"elevated\" and activity is expanding at a \"strong pace\".\n  - Headlines said policymakers project another 50bp of hikes in 2027. Traders fully price two more hikes by April (FJ).\n- **Warsh presser (14:30):**\n  - He said \"inflation too high,\" the Fed is \"prepared to do what we have to,\" and \"today we removed a second dose of accommodation.\"\n  - He said it's wrong that the Fed is behind the curve. He didn't submit a dot.\n  - The S&P and NDX hit session lows at 15:21 (FirstSquawk). The 2y moved above the 5y for the first time since Jul 2025 (FJ). The close then reversed sharply.\n  - zerohedge's close headline: \"'Policy Error' Panic: Hawkish Fed Sparks Market Mayhem.\"\n- **Data:**\n  - Existing home sales were 3.49M vs 3.65M expected (-6.2%).\n  - EIA crude was +2.36M vs +1.5M expected; gasoline +4.42M, distillates +5.89M.\n  - GDPNow is 1.5% (from 1.6%).\n  - MBA mortgage apps -0.8%.\n- **Stocks:**\n  - Up: MU +11.1%, AMD +4.5%, CRWV +4.6%, NVDA +2.3%, ORCL +2.2%, PLTR +2.2%, AVGO +1.4%.\n  - Down: MSFT -4.0% (worst day since June), TSLA -4.3%, ADBE -5.7%, META -1.4%.\n- **Geopolitics:** Iran's Mehr reported a tanker hit a mine in eastern Hormuz (8:30). Oil faded anyway.\n- **After the close:**\n  - **AVGO beat:** adj EPS $3.91 vs $3.81, revenue $35.44B vs $34.88B, and AI semi revenue $22.3B (+245%). It guides Q1 revenue to about $38.7B vs $37.59B and Q1 AI revenue to $26B vs $24.67B. It also raised the dividend 11% and authorized a $20B buyback. The stock was up ~1.5% AH early.\n  - **ADBE:** Q4 beat and its Q1 guide is above estimates, but **2027 revenue guidance of $27.9–28.1B misses the $29.05B estimate**. The stock was ~-6.7% AH and tagged $190, its lowest since 2018.\n  - CRWV raised ~$2.96B net in its offering.\n\n## Macro\n- **VIX 20.73 (-5.0%).** The high was 23.33 at 15:21 and the low 20.47. VX front month is 20.55, so the curve is flat to slightly backwardated.\n- **10y 4.965%** (-4.3bp, range 4.923–5.018). **2y 4.801%** (-2.3bp).\n- **DXY 104.61** (-0.13%). It spiked to 105.25 at 14:25.\n- **WTI** settled $82.01 (-0.34%). **Brent** settled $89.70 (-1.16%).\n- **Gold** 3,862.5 (+1.7%), a V from 3,740 at 14:09. **BTC** ~$50.2K (+5.5%).\n\n## Positioning (GEX / flow)\n- **Not available, because the Quant Data subscription has lapsed.** There's no net GEX, flip, walls or 9,000+ contract prints.\n- **Price only (unconfirmed):** a 13-point SPY range that closed flat, with VIX down 5%, points to vol sellers stepping in after the event. That's consistent with dealers back in a long-gamma, mean-reverting regime into CPI, but it can't be verified without GEX.\n\n## Tomorrow: Thu Dec 10\n- **8:30 CPI** (consensus from ForexFactory/Nasdaq):\n  - Headline: -0.1% m/m (prior 0.4%), 3.7% y/y (prior 3.7%).\n  - **Core: 0.2% m/m (prior 0.3%), 2.9% y/y (prior 2.6%).**\n  - Jobless claims are expected at 192K (prior 181K).\n- **Rest of the day:**\n  - 13:00 30-yr bond auction (prior 5.441%).\n  - 14:00 federal budget (consensus -$264.7B).\n  - **Earnings:** CIEN and BIRK before the open. **COST** and RH after the close.\n- **Other:** the shutdown deadline is Sat Dec 12, and the clean CR to Mar 19 is pending.\n\n**New previous-day levels (Wed RTH):**\n| | PDH | PDL | Untested above | Untested below |\n|---|---|---|---|---|\n| SPY | **727.64** | **714.55** | 729.27 / 730.03, 732.79 | 713.59 |\n| QQQ | **655.39** | **641.40** | 655.77, 658.12, 660.66 | 641.28 (tested, held), 636.72 |\n| IWM | **273.32** | **268.42** | 276.59–277.92 | 267.87 |\n| ES | 7,295.25 | 7,163.25 | | |\n| NQ | 26,951.25 | 26,370.50 | | |\n| RTY | 2,747.1 | 2,697.7 | | |\n- All three closed in the upper part of a wide range. **Watch for a 15m close through the PDH (SPY 727.6 / QQQ 655.4 / IWM 273.3) for continuation, or failure back under the close.**\n- CPI at 8:30 will set the pre-market range. Treat the PMH/PML as the no-trade zone until 9:45.\n",
+  "markdown": "# After-Hours Check: Wed Dec 9, 2026 (FOMC hike day; CPI tomorrow 8:30, Huang Senate Intel testimony Thu)\n_As of ~5:09 PM ET. Prices are CNBC quotes: futures are the last print before the CME 5–6 PM break (~4:59 PM), ETF and stock extended quotes ~5:09 PM. Headlines are from the Financial Juice RSS. Quant Data is still blocked (lapsed subscription), so there are no implied expected moves or 9k+ flow. RTY quote unavailable from CNBC this run._\n\n**Verdict: big headline, muted tape.** NVDA filed its delayed 10-Q after the close (headlines 4:41–5:08 PM). It says its **FY25 annual report should no longer be relied upon**, disclosure controls were **not effective**, and SEC/DOJ/Commerce are probing Megaspeed matters (grand jury subpoena). NVDA is still **+1.1% after hours**, so the market reads it as relief that the filing landed. ES/NQ are only about +0.1% vs the 4:00 PM print, well under the 0.5% threshold.\n\n## Futures and ETFs vs the 4:00 PM close\n| | 4:00 PM | Now | Chg |\n|---|---|---|---|\n| ES | 7,265.00 | 7,272.75 | **+0.11%** |\n| NQ | 26,887.25 | 26,909.50 | **+0.08%** |\n| SPY | 724.75 | 726.00 | +0.17% |\n| QQQ | 653.69 | 655.35 | +0.25% |\n| IWM | 272.44 | 273.10 | +0.24% |\n- 10y 4.963%. WTI 82.34. VIX closed at 20.73 (-5.0%).\n- **Mega-caps after hours:** NVDA +1.1% (134.34), AVGO +1.9% (322.28), GOOGL +0.9%, TSLA +1.0%, AMZN +0.2%, META +0.1%, MSFT flat (458.00, after -4.0% today), AAPL -0.2%, MU -0.6% (after +11.1%).\n\n## NVDA 10-Q (Financial Juice, 4:41–5:08 PM)\n- The FY25 annual report shouldn't be relied upon, which points to a restatement. Disclosure controls were not effective. Hotline reports about former exec Ajay Puri weren't escalated properly.\n- SEC, DOJ and Commerce are probing matters tied to Megaspeed, including a grand jury subpoena from Dec 2025. NVDA will self-report if it violated export rules. It is getting broad information requests from regulators, including China.\n- Jensen Huang resigned as CEO on Nov 11 and has been reinstated, with a $1 salary and no new equity through FY2028. Colette Kress gets a $250K stipend and a $20M RSU grant for her interim CEO role. The White House said there's no evidence Huang broke laws.\n- Business items: $2.4B in Hopper exports to China. Neocloud partners face financing and build-out delays, and NVDA agreed to buy their capacity if it isn't sold to third parties. It also has longer payment schedules with some investment-grade clients and $11B of new investments since Q3 ended.\n\n## After-close earnings\n- **AVGO:** beat and raised (adj EPS $3.91 vs $3.81, revenue $35.44B vs $34.88B; Q1 revenue guide ~$38.7B vs $37.59B, Q1 AI revenue $26B). It's **+1.9% AH**, which looks well inside a typical earnings move. That's supportive for semis and NQ, but not a surprise move. (There's no implied-move check without Quant Data.)\n- **ADBE:** its 2027 revenue guide of $27.9–28.1B misses the $29.05B estimate. It's **-5.5% AH (196.55)** after -5.7% today. Software read, not an index mover.\n\n## Other headlines since the close\n- Trump on Iran strikes: \"Perhaps have another one to do,\" and he repeated the \"pickaxe mountain\" threat. Oil isn't reacting.\n- The House passed a bill banning Chinese cars from the US. Trump wants the \"lowest interest rate in world\" (Truth Social).\n- BoJ poll: all 70 economists see a hike to 1.5% this month.\n\n## What it means for tomorrow\n- The 4:00 PM levels are unchanged. Futures are in the upper part of today's range.\n  - **QQQ AH 655.35 is sitting on its PDH of 655.39** (untested 655.77 just above). SPY's PDH is 727.64, and IWM's is 273.32 (AH 273.10).\n  - ES PDH/PDL: 7,295.25 / 7,163.25. NQ PDH/PDL: 26,951.25 / 26,370.50.\n- **Catalysts:** NVDA restatement follow-through overnight and Huang's Senate Intel testimony (Thu) are NQ headline risk on top of **8:30 CPI** (core m/m consensus 0.2%). Treat PMH/PML as the no-trade zone until the 9:45 15m close.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-09_close.md"
+  "source_file": "2026-12-09_afterhours.md"
 }
