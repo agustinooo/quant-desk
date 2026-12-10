@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "type": "postdata",
-  "generated_at": "2026-12-09T08:50:00-05:00",
+  "generated_at": "2026-12-10T08:54:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Futures, VIX, 10y and ETF pre-market prices come from CNBC 1-min bars and quotes up to 8:47–8:49 ET. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._",
+  "summary": "_As of ~8:54 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars and quotes (to 08:53–08:54 ET). Data and headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._",
   "futures": {
     "NQ": {
       "last": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 644.0,
+      "spot": 641.4,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 270.9,
+      "spot": 269.1,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,33 +98,18 @@
   "macro": {
     "calendar": null,
     "earnings": null,
-    "headlines": [
-      "No US 8:30 data. Still to come:",
-      "09:45 Bank of Canada (2.75% hike expected).",
-      "10:00 existing home sales and wholesale inventories.",
-      "10:30 EIA crude.",
-      "11:30 GDPNow.",
-      "14:00 FOMC (25bp hike to 4.25% expected), with SEP/dots.",
-      "14:30 Powell.",
-      "After the close: AVGO and ADBE.",
-      "8:30 (FJ/DeItaone): Iran's Mehr says a tanker struck a mine in eastern Hormuz. Oil barely reacted, with WTI 82.57 (+0.34%).",
-      "8:36 (WSJ via FJ): the EU is proposing an emergency \"kill switch\" trade tool to cut off Chinese imports, and it could also be used against the US. EU leaders plan to meet Xi at the G20.",
-      "8:27 (zerohedge): \"Futures slide as Nvidia's filing deadline upstages Fed hike; yields drop.\" Even so, NVDA is +2.2% pre-market at 132.70, while MSFT is -2.9% and ADBE -1.0%.",
-      "Megaspeed says Shuwei Shao was never an employee and it's cooperating with the US government (NVDA-related). Oppenheimer cut its ORCL target to $225.",
-      "Afghanistan/Pakistan: heavy fire after an attack on a Barrick mine (zerohedge, 8:45).",
-      "@Team2Trading: no posts yet today."
-    ],
+    "headlines": null,
     "cross_asset": {
       "vix": null,
       "us10y": null,
-      "dxy": 104.58,
-      "wti": 82.57,
+      "dxy": 104.94,
+      "wti": 82.74,
       "brent": null,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Wed Dec 9, 2026 (FOMC day)\n_As of ~8:50 AM ET. Futures, VIX, 10y and ETF pre-market prices come from CNBC 1-min bars and quotes up to 8:47–8:49 ET. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._\n\n**Verdict: nothing drastic.** There was **no 8:30 US release today**. The only early data was MBA mortgage apps at 7:00 (-0.8%, 30-yr rate 7.35%). Since 8:00 futures have grinded **higher**: NQ +0.31%, ES +0.20%, both under the 0.5% threshold. VIX eased about 0.5 point to 21.8, and the 10y is flat at about 4.97%. SPY, QQQ and IWM all pushed a little above their 7:4x pre-market highs. That was a slow drift with no single headline behind it, so the **PMHs moved up** (new levels below). **Quant Data is still redirecting to /pricing?planType=OPTIONS (8th check in a row)**, so there's no GEX, flip, walls or 9k+ flow.\n\n## Data / headlines since 8:00\n- **No US 8:30 data.** Still to come:\n  - 09:45 Bank of Canada (2.75% hike expected).\n  - 10:00 existing home sales and wholesale inventories.\n  - 10:30 EIA crude.\n  - 11:30 GDPNow.\n  - **14:00 FOMC (25bp hike to 4.25% expected), with SEP/dots.**\n  - **14:30 Powell.**\n  - After the close: AVGO and ADBE.\n- **8:30 (FJ/DeItaone):** Iran's Mehr says a tanker struck a mine in eastern Hormuz. Oil barely reacted, with WTI 82.57 (+0.34%).\n- **8:36 (WSJ via FJ):** the EU is proposing an emergency \"kill switch\" trade tool to cut off Chinese imports, and it could also be used against the US. EU leaders plan to meet Xi at the G20.\n- **8:27 (zerohedge):** \"Futures slide as Nvidia's filing deadline upstages Fed hike; yields drop.\" Even so, NVDA is +2.2% pre-market at 132.70, while MSFT is -2.9% and ADBE -1.0%.\n- Megaspeed says Shuwei Shao was never an employee and it's cooperating with the US government (NVDA-related). Oppenheimer cut its ORCL target to $225.\n- **Afghanistan/Pakistan:** heavy fire after an attack on a Barrick mine (zerohedge, 8:45).\n- **@Team2Trading:** no posts yet today.\n\n## Market reaction (8:00 → ~8:47)\n| | 8:00 | Now | Since 8:00 | Range since 8:00 |\n|---|---|---|---|---|\n| NQ | 26,562.00 | 26,643.75 | **+0.31%** | 26,649.00 / 26,544.00 |\n| ES | 7,238.75 | 7,253.00 | **+0.20%** | 7,253.75 / 7,235.25 |\n| RTY | 2,714.2 | 2,718.4 | +0.15% | 2,719.1 / 2,713.1 |\n| VIX | 22.31 | 21.83 | -0.48 pt | 22.35 / 21.83 |\n| 10y | 4.975% | 4.971% | -0.4 bp | 4.981 / 4.971 |\n- 2y 4.784%, DXY 104.58 (-0.16%), VX front month 21.10. VIX is still slightly above VX1.\n- **ES is at its overnight (18:00) high of 7,253.5. NQ is still under its 26,692.75 O/N high.**\n\n## ETFs vs Team2Trading levels (pre-market)\n- **SPY 723.47:** above the old PMH of 722.49. The **new PMH is 723.52 (8:45)**, with the PDH/untested high at 725.82 overhead. The PML (719.66) and PDL (719.36) floor is untouched.\n- **QQQ ~648.0:** above the old PMH of 647.12. The **new PMH is 648.04 (8:44)**, and price is now pressing into the **648.2–648.7 pivot/supply band**. _The 650.22 high at 08:09 is a one-bar outlier: NQ didn't confirm it, so it's ignored._\n- **IWM 270.43:** the **new PMH is 270.50 (8:44)**. That's just under the Tue close and old floor at 270.5–270.9, which is resistance.\n- **Updated game plan:**\n  - The pre-market range is now wider, and it's still the no-trade zone. Take nothing before 9:45.\n  - **Bull:** a 15-min close above SPY 723.5 / QQQ 648.7 / IWM 270.9 with a retest, targeting SPY 725.8 / QQQ 652.2 / IWM 272.1–272.5. That's about ES 7,277 / NQ 26,820.\n  - **Bear:** rejection at QQQ 648.2–648.7 / IWM 270.5–270.9, then lose the 2-min 200s. The puts plan back to the PDL/PML floors is unchanged (SPY 719.4–719.7, QQQ 644.0 then 642.4, IWM 268.9–269.4).\n  - **Size down into 2:00 FOMC.** The decision can override the morning levels, and CPI is tomorrow at 8:30.\n\n## Positioning (GEX / flow)\n- **Not available.** At ~8:49, v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** (Standard Options $74.99/mo). The header still shows Built-In Pages and My Pages. Nothing was clicked or entered.\n- That means no flip, walls or magnet update, and no 9,000+ contract scan. **The Quant Data subscription on the box browser still needs renewing** (Options and Futures expired Nov 12, per Monday's billing check).\n",
+  "markdown": "# Post-Data Check: Thu Dec 10, 2026 (CPI day)\n_As of ~8:54 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars and quotes (to 08:53–08:54 ET). Data and headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._\n\n**Verdict: DRASTIC. CPI came in on consensus, but the market whipsawed in both directions.** The headline numbers matched, but **supercore was hot at +0.45% m/m (3.79% y/y)**, and zerohedge described core as the \"hottest in 14 months.\" Futures popped at 8:30, then reversed hard. **SPY, QQQ and IWM all broke their pre-market high and then their pre-market low on the news.** NQ is -0.47% since 8:00 (-0.55% at the low) and -1.1% off its 8:30 spike high. VIX rebounded from 20.56 to about 21.9.\n\n## Data (8:30)\n| Release | Actual | Consensus | Prior |\n|---|---|---|---|\n| CPI m/m | -0.1% | -0.1% | 0.4% |\n| CPI y/y | 3.7% | 3.7% | 3.7% |\n| Core CPI m/m | 0.2% | 0.2% | 0.3% |\n| Core CPI y/y | 2.9% | 2.9% | 2.6% |\n| Supercore m/m (FJ) | **0.45%** | n/a | 0.4% |\n| Initial claims | 193K | ~193.5K | 181K |\n| Continuing claims | 1.661M | 1.71M | 1.712M (rev) |\n- FJ, 8:31: \"US short-term interest-rate futures drop after inflation data.\" That's hawkish, coming the day after a 25bp hike with hawkish dots.\n- zerohedge, 8:41: \"Stocks & Bonds Dip After Core Consumer Price Inflation Prints Hottest In 14 Months.\"\n- 8:43: the 10y reversed and pared gains to about +1.4bp at 4.95%.\n- Other headlines: China's MOFCOM threatened countermeasures against the US tech bills and criticized the EU package. Jensen Huang testifies in a SCIF today.\n- Still ahead: 10:30 nat gas, **1:00 PM 30-yr auction**, 2:00 PM budget. COST, RH and PL report after the close. The shutdown deadline is Saturday.\n- **@Team2Trading:** no posts yet today.\n\n## Market reaction\n| | 8:00 | 8:29 | 8:30 spike | Low (time) | Now (8:53) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ | 26,659.00 | 26,729.00 | 26,840.00 | 26,511.50 (8:50) | 26,534.00 | **-0.47%** |\n| ES | 7,223.25 | 7,235.50 | 7,259.00 | 7,187.00 (8:51) | 7,193.25 | **-0.42%** (-0.50% at the low) |\n| RTY | 2,721.2 | 2,726.4 | 2,745.0 | 2,704.0 (8:33) | 2,710.9 | -0.38% |\n| VIX | 21.27 | 21.06 | 20.56 (low) | 21.99 (high) | 21.90 | +0.63 pt |\n| 10y | 4.955% | 4.955% | 4.975% (8:33) | n/a | 4.947% | -0.8bp |\n| 2y | 4.805% | 4.803% | 4.834% (8:33) | n/a | 4.811% | +0.6bp |\n- DXY 104.94 (+0.31% on the day). VX front month 21.05, so **VIX is above VX1 and the curve is still backwardated.** WTI 82.74 (+0.9%).\n- ADBE -6.3% and MSFT -1.1% pre-market. AVGO +1.6%. NVDA -0.7%.\n- ES sits about 18 points above the overnight low of 7,169. NQ sits about 210 points above its overnight low of 26,323.75.\n\n## ETFs vs Team2Trading levels (both sides of the PM range taken out)\n| | 8:30 high (old PMH) | Low since 8:30 (old PML) | Now | PDL / untested low |\n|---|---|---|---|---|\n| SPY | **724.00** (722.25) | **717.03** (718.45) | 717.59 | 714.55 / 713.59 |\n| QQQ | **652.37** (651.07) | **644.82** (644.90) | 645.39 | 641.40 / 641.28 dbl bottom |\n| IWM | **272.73** (271.22; near untested 272.67) | **269.11** (269.81) | 269.76 | 268.59 / 268.42 |\n- **New pre-market ranges:** SPY 717.03–724.00, QQQ 644.82–652.37, IWM 269.11–272.73. The 8:30 spike was a failed breakout above the PMH (a bull trap), and price is now sitting at the new pre-market lows.\n- QQQ broke its old PML by only 0.08, which makes it a marginal break. SPY and IWM broke theirs cleanly.\n\n## Updated game plan\n- The bias leans **bearish** after the failed spike and the hot supercore. Still, don't chase the gap: wait for the 9:30 open and a **15m close** to confirm.\n- **Bear:** a 15m close below SPY 717.0 / QQQ 644.8 / IWM 269.1, with a failed retest, targets the PDLs: **SPY 714.55–713.59 (ES ~7,155–7,165, where ES has defended twice)**, **QQQ 641.4 (NQ ~26,370)**, and **IWM 268.4–268.6**.\n- **Bull reversal:** a reclaim and 15m close back above the old PMLs (SPY 718.45 / QQQ 644.9 / IWM 269.8), then the 8:29 levels (SPY ~721.6 / QQQ ~650.2), turns it into a range day back toward the middle.\n- **Key confluence:** SPY PDL 714.55 ≈ untested 713.59 lines up with the ES 7,163/7,169 double defense. If that breaks, look for trend continuation. If it holds, look for a long. The 1:00 PM 30-yr auction is an afternoon risk.\n\n## Positioning (GEX / flow)\n- **Not available.** At about 8:54 ET, v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** again. Nothing was clicked. That means no flip, walls or magnets, and no 9,000+ contract scan. **The Quant Data Options subscription still needs renewing.**\n",
   "macro_markdown": null,
-  "source_file": "2026-12-09_postdata.md"
+  "source_file": "2026-12-10_postdata.md"
 }

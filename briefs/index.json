@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-10T07:45:45-05:00",
-  "count": 122,
+  "updated_at": "2026-12-10T08:55:12-05:00",
+  "count": 123,
   "briefs": [
+    {
+      "date": "2026-12-10",
+      "type": "postdata",
+      "path": "briefs/2026-12-10_postdata.json",
+      "md_path": "briefs/2026-12-10_postdata.md",
+      "generated_at": "2026-12-10T08:54:00-05:00",
+      "summary": "_As of ~8:54 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars and quotes (to 08:53\u201308:54 ET). Data and headlines come from Financial Juice and X squawk (DeItaone, FirstS"
+    },
     {
       "date": "2026-12-10",
       "type": "premarket",
