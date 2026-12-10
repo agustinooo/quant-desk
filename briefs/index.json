@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-09T17:09:36-05:00",
-  "count": 121,
+  "updated_at": "2026-12-10T07:45:45-05:00",
+  "count": 122,
   "briefs": [
+    {
+      "date": "2026-12-10",
+      "type": "premarket",
+      "path": "briefs/2026-12-10_premarket.json",
+      "md_path": "briefs/2026-12-10_premarket.md",
+      "generated_at": "2026-12-10T07:40:00-05:00",
+      "summary": "_As of ~7:40 AM ET. Source is CNBC 1-min bars and quotes (Yahoo not used; it returned 429 errors earlier). CNBC's futures quotes are stamped ~10 minutes behind the 1-min bars, so the futures figures h"
+    },
     {
       "date": "2026-12-09",
       "type": "afterhours",
