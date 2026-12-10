@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-10T08:55:12-05:00",
-  "count": 123,
+  "updated_at": "2026-12-10T16:19:42-05:00",
+  "count": 124,
   "briefs": [
+    {
+      "date": "2026-12-10",
+      "type": "close",
+      "path": "briefs/2026-12-10_close.json",
+      "md_path": "briefs/2026-12-10_close.md",
+      "generated_at": "2026-12-10T16:20:00-05:00",
+      "summary": "_As of ~4:20 PM ET. Prices are from CNBC quotes and 1-min bars. Headlines are from FirstSquawk, DeItaone, zerohedge, LiveSquawk and Financial Juice. Earnings are from the Nasdaq calendar._"
+    },
     {
       "date": "2026-12-10",
       "type": "postdata",
