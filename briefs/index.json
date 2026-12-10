@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-10T16:19:42-05:00",
-  "count": 124,
+  "updated_at": "2026-12-10T17:05:27-05:00",
+  "count": 125,
   "briefs": [
+    {
+      "date": "2026-12-10",
+      "type": "afterhours",
+      "path": "briefs/2026-12-10_afterhours.json",
+      "md_path": "briefs/2026-12-10_afterhours.md",
+      "generated_at": "2026-12-10T17:00:00-05:00",
+      "summary": "_Sources: InsiderFinance CME futures quotes (4:50 PM ET), Costco IR / X earnings posts, Financial Juice, FirstSquawk and LiveSquawk on X (4:00\u20135:04 PM ET), Tickzen expected moves._"
+    },
     {
       "date": "2026-12-10",
       "type": "close",
