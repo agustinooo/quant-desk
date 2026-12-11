@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-11T16:25:29-05:00",
-  "count": 128,
+  "updated_at": "2026-12-11T17:06:13-05:00",
+  "count": 129,
   "briefs": [
+    {
+      "date": "2026-12-11",
+      "type": "afterhours",
+      "path": "briefs/2026-12-11_afterhours.json",
+      "md_path": "briefs/2026-12-11_afterhours.md",
+      "generated_at": "2026-12-11T17:00:00-05:00",
+      "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:55\u20135:05 PM ET), FirstSquawk / LiveSquawk / DeItaone / Financial Juice on X (4:00\u20135:05 PM ET), Senate funding-bill coverage on X (~5:00 PM "
+    },
     {
       "date": "2026-12-11",
       "type": "close",

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "type": "afterhours",
+  "generated_at": "2026-12-11T17:00:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:55–5:05 PM ET), FirstSquawk / LiveSquawk / DeItaone / Financial Juice on X (4:00–5:05 PM ET), Senate funding-bill coverage on X (~5:00 PM ET)._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 706.96,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 641.09,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 263.71,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": [
+      "No confirmed index-relevant after-close reports tonight. Next up is ORCL, Mon Dec 14, after the close."
+    ],
+    "headlines": [
+      "Shutdown risk is fading: the Senate voted 85–14 to advance the House-passed stopgap, which funds the government through Mar 19. Final passage is expected late tonight, ahead of the midnight deadline. This takes a weekend tail risk off the table.",
+      "Cuba: a military action plan is awaiting Rubio and Trump approval (The Atlantic, via squawk, 4:58 PM). This is a geopolitical headline to watch over the weekend. No market reaction so far.",
+      "MSFT released patches for two critical vulnerabilities that are being actively exploited. The White House issued an AI/cybersecurity memo.",
+      "Other: NVDA is giving newer hires extra stock (Business Insider). The SEC proposed short-sale rule changes. Zelenskyy backs Trump's holiday ceasefire."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# After-Hours Check: Fri Dec 11, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:55–5:05 PM ET), FirstSquawk / LiveSquawk / DeItaone / Financial Juice on X (4:00–5:05 PM ET), Senate funding-bill coverage on X (~5:00 PM ET)._\n\n**Verdict: nothing big after the close, so no alert went out.** Futures were flat into the 5:00 PM Friday CME halt. Globex reopens Sun 6:00 PM ET.\n\n## Futures vs the 4:00 PM recap (4:14 PM quotes)\n| | Recap (4:14 PM) | Last (4:55 PM) | Chg |\n|---|---|---|---|\n| ES | 7,082.00 | 7,084.25 | +2.25 (+0.03%) |\n| NQ | 26,366.50 | 26,344.75 | −21.75 (−0.08%) |\n| RTY | 2,650.30 | 2,650.00 | −0.30 (−0.01%) |\n\nAfter hours vs the cash close: SPY 706.96 (+0.24% vs 705.29), QQQ 641.09 (+0.08% vs 640.57), IWM 263.71 (+0.17% vs 263.25). All three are still inside Friday's ranges and haven't tested any of Monday's PDH/PDL levels.\n\n## Earnings after the close\n- No confirmed index-relevant after-close reports tonight. Next up is **ORCL, Mon Dec 14, after the close**.\n\n## Headlines (4:00–5:05 PM ET)\n- **Shutdown risk is fading:** the Senate voted **85–14** to advance the House-passed stopgap, which funds the government through **Mar 19**. Final passage is expected late tonight, ahead of the midnight deadline. This takes a weekend tail risk off the table.\n- **Cuba:** a military action plan is awaiting Rubio and Trump approval (The Atlantic, via squawk, 4:58 PM). This is a geopolitical headline to watch over the weekend. No market reaction so far.\n- **MSFT** released patches for two critical vulnerabilities that are being actively exploited. The White House issued an AI/cybersecurity memo.\n- **Other:** NVDA is giving newer hires extra stock (Business Insider). The SEC proposed short-sale rule changes. Zelenskyy backs Trump's holiday ceasefire.\n\n## Monday's levels (unchanged from the 4:00 PM recap)\n- **QQQ:** PDH 645.28 / PDL 631.67. 641.1–641.4 is overhead.\n- **SPY:** PDH 711.43 / PDL 701.79. Supply at 711.6–714.6.\n- **IWM:** PDH 266.40 / PDL 262.33. 263.85–263.90 is now resistance.\n- **Futures:** NQ RTH 26,520.75 / 25,961.00. ES 7,128.75 / 7,031.75. RTY 2,676.30 / 2,635.60.\n\n**Takeaway (information, not advice):** it's a quiet weekend handoff. Watch for final passage of the funding bill, Cuba and Iran/Hormuz headlines, and the oil reaction at the Sunday 6:00 PM globex open. Quant Data is still signed out, so there are no GEX walls yet.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-11_afterhours.md"
+}
