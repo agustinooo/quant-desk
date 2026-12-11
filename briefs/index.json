@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-11T08:50:42-05:00",
-  "count": 127,
+  "updated_at": "2026-12-11T16:25:29-05:00",
+  "count": 128,
   "briefs": [
+    {
+      "date": "2026-12-11",
+      "type": "close",
+      "path": "briefs/2026-12-11_close.json",
+      "md_path": "briefs/2026-12-11_close.md",
+      "generated_at": "2026-12-11T16:00:00-05:00",
+      "summary": "Quant Data is still signed out/blocked, so there's no EOD GEX, flip, walls, or 9,000+ contract flow tonight. v3.quantdata.us redirects to the Options pricing page ($74.99/mo), and app.quantdata.us sho"
+    },
     {
       "date": "2026-12-11",
       "type": "postdata",

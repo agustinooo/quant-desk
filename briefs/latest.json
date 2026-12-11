@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "type": "postdata",
-  "generated_at": "2026-12-11T08:50:00-05:00",
+  "type": "close",
+  "generated_at": "2026-12-11T16:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars (to 08:48 ET). Calendar data comes from ForexFactory and Nasdaq. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._",
+  "summary": "Quant Data is still signed out/blocked, so there's no EOD GEX, flip, walls, or 9,000+ contract flow tonight. v3.quantdata.us redirects to the Options pricing page ($74.99/mo), and app.quantdata.us shows a sign-in page. Please sign in or renew in the box browser. Nothing was changed, and the contract flow page wasn't opened, so its Session Date is untouched (May 29).",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 697.95,
+      "spot": 707.28,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 624.72,
+      "spot": 641.42,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 267.8,
+      "spot": 264.04,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -96,37 +96,20 @@
   },
   "big_flow": [],
   "macro": {
-    "calendar": [
-      "No US 8:30 releases today. The only 8:30 print was Canadian building permits at +9.0% vs +1.0% expected, with the prior month revised to -7.6%.",
-      "Ahead (ET):",
-      "9:40 Barkin and Goolsbee",
-      "2:00 PM Waller (medium impact)",
-      "2:15 PM Cook",
-      "It's weekly opex. The funding deadline is Sat Dec 12."
-    ],
+    "calendar": null,
     "earnings": null,
-    "headlines": [
-      "Houthis (8:04): called for evacuating the towers in Riyadh's financial district and said it will be targeted. At 7:28 they named Jeddah port a \"legitimate target.\" Oil didn't react: WTI was 77.7, -0.4% since 8:00 and about -5.3% on the day.",
-      "IEA (9:00 GMT): cut its 2027 supply forecast by 1.3M bpd. Members will release another 50M barrels of emergency stocks through February.",
-      "NY Fed: got no bids at the overnight repo operation (8:33).",
-      "Goldman: \"policy error\" note saying the Fed is acting off backward-looking data.",
-      "UBS: now sees Fed hikes in January and March.",
-      "Ukraine: claims a strike on Novatek's Ust-Luga plant.",
-      "Other: Principal Financial's cyber incident is locking millions out of their 401(k)s. BBG says NVDA accounts for more than 40% of the S&P 500's drawdown from its record.",
-      "Pre-market movers: META +1.2%, MU +2.2%, AVGO +1.1%, GOOGL -2.2%, RH -6.9%, PL -14.4%.",
-      "@Team2Trading: no posts yet today."
-    ],
+    "headlines": null,
     "cross_asset": {
       "vix": null,
       "us10y": null,
-      "dxy": 105.26,
-      "wti": null,
-      "brent": null,
+      "dxy": 105.49,
+      "wti": 77.06,
+      "brent": 84.65,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Fri Dec 11, 2026\n_As of ~8:50 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars (to 08:48 ET). Calendar data comes from ForexFactory and Nasdaq. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._\n\n**Verdict: QUIET. Nothing drastic, so no message was sent.** There was no US data at 8:30. Futures are flat since 8:00 (NQ -0.01%, ES +0.02%) and VIX is unchanged. All three ETFs are still inside their pre-market ranges and sitting on the PDL pivot.\n\n## Data / calendar\n- **No US 8:30 releases today.** The only 8:30 print was Canadian building permits at +9.0% vs +1.0% expected, with the prior month revised to -7.6%.\n- **Ahead (ET):**\n  - 9:40 Barkin and Goolsbee\n  - **2:00 PM Waller** (medium impact)\n  - 2:15 PM Cook\n- It's weekly opex. The funding deadline is Sat Dec 12.\n\n## Headlines since 8:00\n- **Houthis (8:04):** called for evacuating the towers in Riyadh's financial district and said it will be targeted. At 7:28 they named Jeddah port a \"legitimate target.\" Oil didn't react: WTI was 77.7, -0.4% since 8:00 and about -5.3% on the day.\n- **IEA (9:00 GMT):** cut its 2027 supply forecast by 1.3M bpd. Members will release another 50M barrels of emergency stocks through February.\n- **NY Fed:** got no bids at the overnight repo operation (8:33).\n- **Goldman:** \"policy error\" note saying the Fed is acting off backward-looking data.\n- **UBS:** now sees Fed hikes in January and March.\n- **Ukraine:** claims a strike on Novatek's Ust-Luga plant.\n- **Other:** Principal Financial's cyber incident is locking millions out of their 401(k)s. BBG says NVDA accounts for more than 40% of the S&P 500's drawdown from its record.\n- **Pre-market movers:** META +1.2%, MU +2.2%, AVGO +1.1%, GOOGL -2.2%, RH -6.9%, PL -14.4%.\n- **@Team2Trading:** no posts yet today.\n\n## Market reaction\n| | 8:00 | 8:29 | High since 8:00 | Low since 8:00 | Now (8:48) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ | 26,042.25 | 26,103.00 | 26,129.25 (8:20) | 26,013.25 (8:47) | 26,040.25 | -0.01% |\n| ES | 7,047.75 | 7,057.00 | 7,062.25 (8:20) | 7,044.50 (8:47) | 7,049.50 | +0.02% |\n| RTY | 2,651.3 | 2,654.0 | 2,657.2 (8:20) | 2,649.8 (8:03) | 2,653.8 | +0.09% |\n| VIX | 26.00 | 25.77 | 26.23 | 25.75 | 26.08 | +0.08 pt |\n| 10y | 4.899% | 4.905% | 4.909% | 4.891% | 4.895% | -0.4bp |\n| 2y | 4.732% | 4.736% | 4.738% | 4.721% | 4.725% | -0.7bp |\n- VX front month is 23.37, so **VIX (26.1) is still above VX1 and the curve is backwardated (stress).**\n- DXY 105.26.\n- Overseas indexes: Nikkei -3.8%, KOSPI -5.4%, DAX -1.6%.\n\n## ETFs vs Team2Trading levels (no breaks)\n| | PMH | PML | Range since 8:00 | Now | PDL (pivot) |\n|---|---|---|---|---|---|\n| SPY | 706.84 | 697.95 | 703.05–704.82 | 703.57 | 702.75 (200 EMA 702.86) |\n| QQQ | 637.39 | 624.72 | 632.13–635.72 | 633.55 | 631.66 (Nov 24 low 631.15) |\n| IWM | 264.95 | 261.98 | 263.75–264.45 | 264.15 | 263.90 |\n- All three are still pinned just above the PDL. Nothing moved toward the PDH, and the pre-market ranges are unchanged from the 8:00 brief.\n\n## Game plan (unchanged from the 8:00 brief)\n- **PDL is the pivot.** Wait for a 15m close after 9:45.\n- **Long:** hold the PDL and break the PMH or untested level (SPY 706.84–707.74 / QQQ 637.39 / IWM 264.95–265.45). Targets are SPY 711.6–714.6, QQQ 641.1–641.4, IWM 267.80.\n- **Short:** a 15m close back under SPY 702.75 / QQQ 631.2 / IWM 263.85. Targets are the PMLs at SPY 697.95, QQQ 624.72, IWM 261.98, then the Nov 25 lows.\n- Afternoon risk: Waller at 2:00 PM.\n\n## Positioning (GEX / flow)\n- **Not available.** At ~8:50 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** again. The session is logged in, but the Options plan isn't active. Nothing was clicked.\n- That means no flip, walls, magnets, or 9,000+ contract scan. **The Quant Data Options subscription still needs renewing.**\n",
+  "markdown": "# Close recap: Fri Dec 11, 2026 (4:00 PM ET)\n\n**Quant Data is still signed out/blocked**, so there's no EOD GEX, flip, walls, or 9,000+ contract flow tonight. v3.quantdata.us redirects to the Options pricing page ($74.99/mo), and app.quantdata.us shows a sign-in page. Please sign in or renew in the box browser. Nothing was changed, and the contract flow page wasn't opened, so its Session Date is untouched (May 29).\n\n**The day: a reclaim day that faded into the close.** All three ETFs flushed into a **10:00 AM low** right at or just under Thursday's lows, then reclaimed and broke their pre-market highs into an **11:30 AM high**. They bled for the rest of the session, with a **−$2.08B S&P MOC sell imbalance**. QQQ held most of its gains, SPY gave back about two-thirds of the rally, and IWM closed red, under its PDL.\n\n## Closes (CNBC; RTH high/low times from Yahoo 5-min bars, ET)\n| | Close | Chg | High | Low |\n|---|---|---|---|---|\n| SPY | 705.29 | +0.25% | 711.43 (11:30) | 701.79 (10:00) |\n| QQQ | 640.57 | +1.26% | 645.28 (11:30) | 631.68 (10:00) |\n| IWM | 263.25 | −0.33% | 266.40 (11:30) | 262.33 (10:00) |\n| ES | 7,082.00 | +0.41% | RTH 7,128.75 | RTH 7,031.75 (ON 6,990.50) |\n| NQ | 26,366.50 | +1.35% | RTH 26,520.75 | RTH 25,961.00 (ON 25,638.25) |\n| RTY | 2,650.30 | −0.18% | RTH 2,676.30 | RTH 2,635.60 (ON 2,631.40) |\n\nFutures are as of 4:14 PM ET. Index closes: SPX 7,066.17 (+0.28%), NDX 26,312.85 (+1.28%), RUT 2,646.16 (−0.26%), Dow 48,993.88 (−0.31%). After hours: SPY 707.28, QQQ 641.42, IWM 264.04.\n\n## Morning levels: held or broke\n- **QQQ:** the PDL at 631.66 **held to the penny** (low 631.68). It broke the PMH at **637.39** and ran through the 641.1–641.4 target to 645.28, then closed back under it at 640.57. That's the textbook play: Casey's +250% QQQ trade was a \"break and retest of PMH… we held the previous day low support.\"\n- **SPY:** it wicked about 1 point under the PDL of 702.75 (low 701.79), well above the PML of 697.95, then reclaimed. It broke 706.84–707.74 and stalled at 711.43, just under the 711.6–714.6 supply zone. It closed back inside the no-trade zone at 705.29.\n- **IWM:** it wicked under the PDL of 263.90 (low 262.33), above the PML of 261.98. It broke the PMH and untested 264.95–265.45 to 266.40, short of 267.80. It faded to close **under the PDL at 263.25**, the weakest of the three.\n\n## Drivers\n- **Oil collapse:** WTI 77.06 (−5.9%), and Brent settled at $84.77 (−6%, FJ), on de-escalation hopes even after the Hormuz mine reports. Airlines rallied, and Energy was the weakest sector at −4.8% (Reuters, Nexqual).\n- **AI/chip rebound:** AVGO and MU were up more than 6%, SOX +3.5%, and META +5%. GOOGL fell 1.7%, and NVDA was roughly flat to +1.6% (Reuters, Nexqual).\n- **Fed hawks:** Cook said \"at least two or three more hikes are in order\" and that the hikes so far haven't been \"enough\" (~2:00 PM, Financial Juice). Waller backed the quarter-point hike and said he \"read and deleted\" a White House email asking for cuts (Reuters). The NY Fed plans $10B of reserve-management bill buys from Dec 14 to Jan 14.\n- **Other headlines:** Zelenskiy backs Trump's holiday ceasefire, the White House is weighing an AI safety group (Politico via FJ), and the SEC proposed changes to the short-sale rules. RH fell 22.6% and JOUT 27.8% (Nexqual).\n\n## Cross-asset (CNBC, ~4:20 PM)\nVIX **23.25 (−11.4%)**, with a high of 27.95. The 10-year is 4.899% (−3 bp) and the 2-year 4.763% (−0.8 bp). DXY 105.49 (−0.17%). WTI 77.06 (−5.9%), Brent 84.65 (−6.1%). Gold 3,749 (+0.1%).\n\n## Tonight and next week\n- **After-close earnings tonight:** none confirmed (EarningsQuant). **Mon Dec 14:** ORCL after the close (Nexqual), plus 13- and 26-week bill auctions at 11:30.\n- **Tue:** PPI at 8:30. **Wed:** retail sales at 8:30 and S&P PMIs at 9:45 (helious.io). **Fri Dec 18:** monthly OPEX. The government funding deadline is **Sat Dec 12**, so watch weekend headlines.\n\n## Monday's previous-day levels\n- **QQQ:** PDH **645.28** / PDL **631.67** (NQ RTH 26,520.75 / 25,961.00). Close 640.57. The 641.1–641.4 zone is now overhead.\n- **SPY:** PDH **711.43** / PDL **701.79** (ES RTH 7,128.75 / 7,031.75). Close 705.29. Supply above at 711.6–714.6.\n- **IWM:** PDH **266.40** / PDL **262.33** (RTY RTH 2,676.30 / 2,635.60). Close 263.25. Thursday's 263.85–263.90 is now resistance, with 261.98 and 260.84 below.\n- **Futures overnight extremes:** NQ 25,638.25, ES 6,990.50, RTY 2,631.40.\n\n**Takeaway (information, not advice):** Thursday's lows held as support and the PMH breaks paid, but the 11:30 high was the day's high and the close faded with a heavy MOC sell. QQQ is the strongest, closing near the midpoint of its range. IWM is the weakest, closing under its broken PDL. There are no GEX walls to confirm magnets until Quant Data is back.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-11_postdata.md"
+  "source_file": "2026-12-11_close.md"
 }
