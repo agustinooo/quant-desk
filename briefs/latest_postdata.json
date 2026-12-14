@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "type": "postdata",
-  "generated_at": "2026-12-11T08:50:00-05:00",
+  "generated_at": "2026-12-14T08:50:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars (to 08:48 ET). Calendar data comes from ForexFactory and Nasdaq. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._",
+  "summary": "_As of ~8:50 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:50 ET). Calendar data comes from ForexFactory. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, LiveSquawk)._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 697.95,
+      "spot": 706.13,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 624.72,
+      "spot": 648.66,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 267.8,
+      "spot": 265.3,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -97,36 +97,32 @@
   "big_flow": [],
   "macro": {
     "calendar": [
-      "No US 8:30 releases today. The only 8:30 print was Canadian building permits at +9.0% vs +1.0% expected, with the prior month revised to -7.6%.",
-      "Ahead (ET):",
-      "9:40 Barkin and Goolsbee",
-      "2:00 PM Waller (medium impact)",
-      "2:15 PM Cook",
-      "It's weekly opex. The funding deadline is Sat Dec 12."
+      "No US 8:30 releases.",
+      "Canada CPI (8:30) came in soft: -0.6% m/m vs -0.4% expected, and 2.4% y/y vs 2.6% expected (prior 3.1%). Trim was 1.7% vs 1.9% and median 2.0% vs 2.1%. Manufacturing sales were 2.0%, in line.",
+      "Fed's Musalem (8:20–8:30) was hawkish. He said the Fed needs \"a few\" more rate increases \"through the spring\" to get inflation to 2% by 1H 2028. He also said financial conditions are not restrictive, policy is still somewhat accommodative, and the economy is strong and can support higher rates. The 2y barely moved: 4.757% → 4.755%. The 10y rose 4.873% → 4.879%, with a high of 4.893% at 8:26.",
+      "Ahead this week: Tue PPI and Empire. Wed retail sales and flash PMIs. Thu BoE, ECB and Philly Fed. Fri quad witching. ORCL reports after today's close."
     ],
     "earnings": null,
     "headlines": [
-      "Houthis (8:04): called for evacuating the towers in Riyadh's financial district and said it will be targeted. At 7:28 they named Jeddah port a \"legitimate target.\" Oil didn't react: WTI was 77.7, -0.4% since 8:00 and about -5.3% on the day.",
-      "IEA (9:00 GMT): cut its 2027 supply forecast by 1.3M bpd. Members will release another 50M barrels of emergency stocks through February.",
-      "NY Fed: got no bids at the overnight repo operation (8:33).",
-      "Goldman: \"policy error\" note saying the Fed is acting off backward-looking data.",
-      "UBS: now sees Fed hikes in January and March.",
-      "Ukraine: claims a strike on Novatek's Ust-Luga plant.",
-      "Other: Principal Financial's cyber incident is locking millions out of their 401(k)s. BBG says NVDA accounts for more than 40% of the S&P 500's drawdown from its record.",
-      "Pre-market movers: META +1.2%, MU +2.2%, AVGO +1.1%, GOOGL -2.2%, RH -6.9%, PL -14.4%.",
-      "@Team2Trading: no posts yet today."
+      "BIS (8:46, FJ): \"implements global licensing requirements on some chip tech.\" Earlier, China's commerce ministry said it will assess the impact of the new US export-control rules on quantum and semiconductor items, and urged the US to \"correct\" them. NVDA is flat pre-market (+0.03%), so there's been no market reaction so far. Watch semis at the open.",
+      "OPEC: cut its 2026 demand-growth forecast to 120k bpd from 180k bpd. Saudi output reportedly fell to 9.30M bpd from 10.56M. WTI is 77.84, +0.3% since 8:00.",
+      "LME: made a third intervention in the aluminum squeeze.",
+      "Russia: declared a Dec 24–26 ceasefire in Ukraine. Ukraine said it hit a Russian synthetic rubber plant.",
+      "Single names: CoreWeave closed a $4.3B investment-grade facility. MSTR bought 500 BTC and sold $365M in stock. Goldman initiated Anthropic at Buy.",
+      "Pre-market movers: ORCL +2.1%, TSLA +1.8%, MU +1.3%, AVGO +0.6%, AMZN +0.6%, META -0.4%.",
+      "@Team2Trading: no posts so far today."
     ],
     "cross_asset": {
       "vix": null,
       "us10y": null,
-      "dxy": 105.26,
+      "dxy": 105.81,
       "wti": null,
       "brent": null,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Fri Dec 11, 2026\n_As of ~8:50 AM ET. Futures, VIX, yields and ETF pre-market prices come from CNBC 1-min bars (to 08:48 ET). Calendar data comes from ForexFactory and Nasdaq. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, zerohedge, financialjuice)._\n\n**Verdict: QUIET. Nothing drastic, so no message was sent.** There was no US data at 8:30. Futures are flat since 8:00 (NQ -0.01%, ES +0.02%) and VIX is unchanged. All three ETFs are still inside their pre-market ranges and sitting on the PDL pivot.\n\n## Data / calendar\n- **No US 8:30 releases today.** The only 8:30 print was Canadian building permits at +9.0% vs +1.0% expected, with the prior month revised to -7.6%.\n- **Ahead (ET):**\n  - 9:40 Barkin and Goolsbee\n  - **2:00 PM Waller** (medium impact)\n  - 2:15 PM Cook\n- It's weekly opex. The funding deadline is Sat Dec 12.\n\n## Headlines since 8:00\n- **Houthis (8:04):** called for evacuating the towers in Riyadh's financial district and said it will be targeted. At 7:28 they named Jeddah port a \"legitimate target.\" Oil didn't react: WTI was 77.7, -0.4% since 8:00 and about -5.3% on the day.\n- **IEA (9:00 GMT):** cut its 2027 supply forecast by 1.3M bpd. Members will release another 50M barrels of emergency stocks through February.\n- **NY Fed:** got no bids at the overnight repo operation (8:33).\n- **Goldman:** \"policy error\" note saying the Fed is acting off backward-looking data.\n- **UBS:** now sees Fed hikes in January and March.\n- **Ukraine:** claims a strike on Novatek's Ust-Luga plant.\n- **Other:** Principal Financial's cyber incident is locking millions out of their 401(k)s. BBG says NVDA accounts for more than 40% of the S&P 500's drawdown from its record.\n- **Pre-market movers:** META +1.2%, MU +2.2%, AVGO +1.1%, GOOGL -2.2%, RH -6.9%, PL -14.4%.\n- **@Team2Trading:** no posts yet today.\n\n## Market reaction\n| | 8:00 | 8:29 | High since 8:00 | Low since 8:00 | Now (8:48) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ | 26,042.25 | 26,103.00 | 26,129.25 (8:20) | 26,013.25 (8:47) | 26,040.25 | -0.01% |\n| ES | 7,047.75 | 7,057.00 | 7,062.25 (8:20) | 7,044.50 (8:47) | 7,049.50 | +0.02% |\n| RTY | 2,651.3 | 2,654.0 | 2,657.2 (8:20) | 2,649.8 (8:03) | 2,653.8 | +0.09% |\n| VIX | 26.00 | 25.77 | 26.23 | 25.75 | 26.08 | +0.08 pt |\n| 10y | 4.899% | 4.905% | 4.909% | 4.891% | 4.895% | -0.4bp |\n| 2y | 4.732% | 4.736% | 4.738% | 4.721% | 4.725% | -0.7bp |\n- VX front month is 23.37, so **VIX (26.1) is still above VX1 and the curve is backwardated (stress).**\n- DXY 105.26.\n- Overseas indexes: Nikkei -3.8%, KOSPI -5.4%, DAX -1.6%.\n\n## ETFs vs Team2Trading levels (no breaks)\n| | PMH | PML | Range since 8:00 | Now | PDL (pivot) |\n|---|---|---|---|---|---|\n| SPY | 706.84 | 697.95 | 703.05–704.82 | 703.57 | 702.75 (200 EMA 702.86) |\n| QQQ | 637.39 | 624.72 | 632.13–635.72 | 633.55 | 631.66 (Nov 24 low 631.15) |\n| IWM | 264.95 | 261.98 | 263.75–264.45 | 264.15 | 263.90 |\n- All three are still pinned just above the PDL. Nothing moved toward the PDH, and the pre-market ranges are unchanged from the 8:00 brief.\n\n## Game plan (unchanged from the 8:00 brief)\n- **PDL is the pivot.** Wait for a 15m close after 9:45.\n- **Long:** hold the PDL and break the PMH or untested level (SPY 706.84–707.74 / QQQ 637.39 / IWM 264.95–265.45). Targets are SPY 711.6–714.6, QQQ 641.1–641.4, IWM 267.80.\n- **Short:** a 15m close back under SPY 702.75 / QQQ 631.2 / IWM 263.85. Targets are the PMLs at SPY 697.95, QQQ 624.72, IWM 261.98, then the Nov 25 lows.\n- Afternoon risk: Waller at 2:00 PM.\n\n## Positioning (GEX / flow)\n- **Not available.** At ~8:50 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** again. The session is logged in, but the Options plan isn't active. Nothing was clicked.\n- That means no flip, walls, magnets, or 9,000+ contract scan. **The Quant Data Options subscription still needs renewing.**\n",
+  "markdown": "# Post-Data Check: Mon Dec 14, 2026\n_As of ~8:50 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:50 ET). Calendar data comes from ForexFactory. Headlines come from Financial Juice and X squawk (DeItaone, FirstSquawk, LiveSquawk)._\n\n**Verdict: QUIET. Nothing drastic, so no message was sent.** There was no US data at 8:30. Musalem was hawkish and Canada CPI came in soft, but futures are up only slightly since 8:00 (NQ +0.17%, ES +0.16%) and VIX is down. All three ETFs are still inside their pre-market ranges. They're grinding toward the upper half but haven't broken out.\n\n## Data / calendar\n- **No US 8:30 releases.**\n- **Canada CPI (8:30) came in soft:** -0.6% m/m vs -0.4% expected, and 2.4% y/y vs 2.6% expected (prior 3.1%). Trim was 1.7% vs 1.9% and median 2.0% vs 2.1%. Manufacturing sales were 2.0%, in line.\n- **Fed's Musalem (8:20–8:30) was hawkish.** He said the Fed needs \"a few\" more rate increases \"through the spring\" to get inflation to 2% by 1H 2028. He also said financial conditions are not restrictive, policy is still somewhat accommodative, and the economy is strong and can support higher rates. The 2y barely moved: 4.757% → 4.755%. The 10y rose 4.873% → 4.879%, with a high of 4.893% at 8:26.\n- **Ahead this week:** Tue PPI and Empire. Wed retail sales and flash PMIs. Thu BoE, ECB and Philly Fed. **Fri quad witching.** ORCL reports after today's close.\n\n## Headlines since 8:00\n- **BIS (8:46, FJ):** \"implements global licensing requirements on some chip tech.\" Earlier, China's commerce ministry said it will assess the impact of the new US export-control rules on quantum and semiconductor items, and urged the US to \"correct\" them. NVDA is flat pre-market (+0.03%), so there's been no market reaction so far. Watch semis at the open.\n- **OPEC:** cut its 2026 demand-growth forecast to 120k bpd from 180k bpd. Saudi output reportedly fell to 9.30M bpd from 10.56M. WTI is 77.84, +0.3% since 8:00.\n- **LME:** made a third intervention in the aluminum squeeze.\n- **Russia:** declared a Dec 24–26 ceasefire in Ukraine. Ukraine said it hit a Russian synthetic rubber plant.\n- **Single names:** CoreWeave closed a $4.3B investment-grade facility. MSTR bought 500 BTC and sold $365M in stock. Goldman initiated Anthropic at Buy.\n- **Pre-market movers:** ORCL +2.1%, TSLA +1.8%, MU +1.3%, AVGO +0.6%, AMZN +0.6%, META -0.4%.\n- **@Team2Trading:** no posts so far today.\n\n## Market reaction\n| | 8:00 | 8:29 | High since 8:00 | Low since 8:00 | Now (8:50) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ | 26,642.00 | 26,591.25 | 26,691.00 (8:50) | 26,572.75 (8:20) | 26,687.75 | +0.17% |\n| ES | 7,149.25 | 7,142.25 | 7,160.50 (8:50) | 7,138.50 (8:20) | 7,160.50 | +0.16% |\n| RTY | 2,675.6 | 2,674.5 | 2,681.8 (8:50) | 2,674.0 (8:05) | 2,681.8 | +0.23% |\n| VIX | 23.57 | 23.71 | 23.82 | 23.32 | 23.32 | -0.25 pt |\n| 10y | 4.873% | 4.891% | 4.893% | 4.871% | 4.879% | +0.6bp |\n| 2y | 4.757% | 4.761% | 4.765% | 4.751% | 4.755% | -0.2bp |\n- VX front month is 22.35, so **VIX (23.3) is still above VX1 and the curve is backwardated (stress).** The gap is narrowing.\n- **Path:** a dip into 8:20 during Musalem's remarks held the overnight low area (ES 7,138), then futures grinded back to the session highs at 8:50.\n- DXY 105.81.\n\n## ETFs vs Team2Trading levels (no breaks)\n| | PMH | PML | Range since 8:00 | Now | PDH / PDL |\n|---|---|---|---|---|---|\n| SPY | 710.38 | 706.08 | 706.13–708.29 | 708.29 | 711.43 / 701.79 |\n| QQQ | 644.30 | 638.76 | 639.85–642.45 | 642.37 | 645.28 / 631.67 |\n| IWM | 265.30 | 264.11 | 264.27–264.97 | 264.97 | 266.39 / 262.33 |\n- The 8:21 dip held just above the PMLs: SPY 706.13 vs 706.08. Price is now back at about the SPY 2-min 200 EMA (708.46) and the QQQ 200 (642.12). The pre-market ranges haven't changed since the 8:00 brief.\n\n## Game plan (unchanged from the 8:00 brief)\n- **The pre-market range is a no-trade zone.** Wait for a 15m close after 9:45.\n- **Long:** a 15m close through SPY 710.4–711.4 / QQQ 644.3–645.3 / IWM 265.30. Targets: SPY 714.55, then 718.9–719.4. QQQ 648.66, then 652.18. IWM 266.39, then 267.80.\n- **Short:** a 15m close under SPY 706.08 / QQQ 638.76 / IWM 264.11. Targets: SPY 703.65, then 701.79. QQQ toward the 631.7 double bottom. IWM 263.25, then 262.33.\n- **Risks:** headlines on the BIS chip licensing rules hitting semis, and ORCL after the close.\n\n## Positioning (GEX / flow)\n- **Not available.** At ~8:50 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** again. This time the header showed **no signed-in state**. Nothing was clicked.\n- That means no flip, walls, magnets, or 9,000+ contract scan. **Quant Data needs the Options plan renewed and/or a sign-in in the box browser.**\n",
   "macro_markdown": null,
-  "source_file": "2026-12-11_postdata.md"
+  "source_file": "2026-12-14_postdata.md"
 }
