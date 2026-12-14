@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-11T17:06:13-05:00",
-  "count": 129,
+  "updated_at": "2026-12-14T07:43:46-05:00",
+  "count": 130,
   "briefs": [
+    {
+      "date": "2026-12-14",
+      "type": "premarket",
+      "path": "briefs/2026-12-14_premarket.json",
+      "md_path": "briefs/2026-12-14_premarket.md",
+      "generated_at": "2026-12-14T07:40:00-05:00",
+      "summary": "_As of ~7:40 AM ET. Prices come from CNBC 1-min bars and quotes. EMAs are computed from CNBC 2-min bars, extended hours included. ES/NQ/RTY equivalents are approximate, using 07:40 ratios (ES/SPY 10.1"
+    },
     {
       "date": "2026-12-11",
       "type": "afterhours",
