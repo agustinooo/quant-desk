@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "type": "close",
-  "generated_at": "2026-12-14T16:20:00-05:00",
+  "type": "afterhours",
+  "generated_at": "2026-12-14T17:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~4:20 PM ET. Prices come from CNBC quotes and 5-min bars. Headlines come from X squawk (DeItaone, FirstSquawk, LiveSquawk), Reuters, Investopedia, MetaCap and Yahoo Finance. The calendar comes from Helious and EDGE, and earnings from pretickt._",
+  "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:54–5:04 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00–5:04 PM ET); ORCL figures from the 4:00 PM close recap._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 701.79,
+      "spot": 699.96,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": null,
+      "spot": 635.03,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 262.33,
+      "spot": 261.76,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -97,8 +97,17 @@
   "big_flow": [],
   "macro": {
     "calendar": null,
-    "earnings": null,
-    "headlines": null,
+    "earnings": [
+      "ORCL (beat on revenue and EPS, capex $30.8B vs ~$20.2B expected, FCF −$24.4B): it spiked to ~$102.7 (+4%) at 4:05 and faded to ~$100.40 (+1.8%) by 5:04 PM. I didn't pull an options-implied expected move, but the fade means it's not a beyond-expected-move shock for NQ.",
+      "Cloudflare announced an AI infrastructure deal worth $8.6B+ (including a $7.9B CPU contract) and \"Cloudflare Everywhere.\""
+    ],
+    "headlines": [
+      "Trade: a US–Vietnam deal cuts tariffs on US goods (BBG). Trump says the India deal will be signed \"very soon,\" with India buying $500B+ of US goods over 5 years (energy, aircraft, GPUs). India says it takes effect only after signing and legal steps. Trump on extending the China deal: \"good relationship with Xi.\"",
+      "Geopolitics: Israel struck Hezbollah infrastructure in the Bekaa Valley. North Korea says it will step up its nuclear buildup plans. No oil or futures reaction.",
+      "AI/semis: Google and Broadcom approached Nscale last month (sources). SK Hynix will build its first Japan fab (Nikkei).",
+      "Other: US states are suing to block the new federal prediction-market rules.",
+      "No Fed, Iran/Hormuz or credit shock headlines in the window."
+    ],
     "cross_asset": {
       "vix": null,
       "us10y": null,
@@ -108,8 +117,8 @@
       "gold": null
     }
   },
-  "takeaway": "The morning's upside test failed: SPY rejected at the PDH, and QQQ's breakout through the PDH reversed. Then the tape trended down into a close on the lows. **QQQ and NQ are sitting exactly on a triple and double bottom (631.7 / 26,236.75)** going into PPI, and ORCL is giving a small after-hours lift. A 15-min close under 631.7 opens a breakdown. A hold-and-reclaim of SPY 701.79 and IWM 262.33 would make today a trap. VIX is backwardated, and there are no GEX walls to confirm magnets until Quant Data is back.",
-  "markdown": "# Close Recap: Mon Dec 14, 2026\n_As of ~4:20 PM ET. Prices come from CNBC quotes and 5-min bars. Headlines come from X squawk (DeItaone, FirstSquawk, LiveSquawk), Reuters, Investopedia, MetaCap and Yahoo Finance. The calendar comes from Helious and EDGE, and earnings from pretickt._\n\n**Quant Data is still signed out, so this recap has no end-of-day GEX, flip, walls, or 9,000+ contract prints.** v3.quantdata.us redirects to the Options pricing page (`/pricing?planType=OPTIONS`, $74.99/mo), and app.quantdata.us shows a sign-in page. Please sign in, or renew the plan, in the box browser. Nothing was changed, and contract flow is still on May 29.\n\n## Summary: the PDH rejected and the day closed on its lows\nAll three ETFs opened inside Friday's range and pushed through their pre-market highs into a **9:45–9:50 high**. SPY tagged its previous-day high and was rejected. QQQ broke its previous-day high and then failed. IWM never reached its previous-day high. From there they bled all day. There was one bounce from 1:00 to 2:00 PM, then they sold into the close. **SPY and IWM closed under Friday's lows. QQQ held its 631.7 triple bottom by 7 cents.**\n\n## Closes\n| | Close | Chg | RTH High | RTH Low | After hours |\n|---|---|---|---|---|---|\n| **SPY** | 697.43 | −1.11% | 711.64 (9:45) | 697.33 (close) | 699.00 |\n| **QQQ** | 631.80 | −1.37% | 650.16 (9:45) | 631.74 (close) | 633.74 |\n| **IWM** | 260.92 | −0.89% | 266.02 (9:50) | 260.86 (close) | 261.72 |\n| **NQ** (Mar) | 26,292.75 (4:08) | −1.15% | 26,999.50 (9:45) | 26,236.75 (3:55) | |\n| **ES** (Mar) | 7,064.25 (4:08) | −0.96% | 7,194.25 (9:45) | 7,049.00 (3:55) | |\n| **RTY** (Mar) | 2,646.60 (4:08) | −0.75% | 2,692.00 (9:50) | 2,640.90 (3:55) | |\n\n- **Indexes:** S&P 500 6,984.58 (−1.15%), NDX 25,951.63 (−1.37%), Russell 2000 2,620.58 (−0.97%), Dow 48,499.55 (−1.01%). Breadth was about 2 to 1 negative, per MetaCap.\n- **NQ's regular-hours low of 26,236.75 matched Friday's regular-hours low exactly.**\n\n## This morning's levels\n- **SPY:** it broke the PMH at 710.38 and tagged the **PDH at 711.43** (high 711.64), then **rejected**. That was the morning brief's \"another rejection keeps the range\" case. It lost the PML at 706.08 around 11:30 and the **PDL at 701.79** around 12:30, and **closed under it** at the low. Casey (12:11 PM): \"$SPY with a big rejection at the PDH resistance today!… I was in $QQQ calls this morning. So it's a red day.\"\n- **QQQ:** it broke the PMH at 644.30 and the PDH at 645.28 at the open, ran to 650.16, and was **back under the PDH by about 11:00**. That's a failed breakout. It lost the PML at 638.76 around noon. **The PDL at 631.67 held** (low 631.74, close 631.80): Thursday 631.66, Friday 631.68, today 631.74.\n- **IWM:** the PMH at 265.30 broke, but the high of 266.02 stalled under the PDH at 266.39. The PML at 264.11, the gap fill at 263.23, and the **PDL at 262.33** all broke by about 12:30. It **closed 260.92, under the PDL**, at Friday's overnight-area 260.84.\n\n## Drivers\n- **AI and chip selling, with NVDA leading.** NVDA fell about 3.1% and was the most active stock, with 202.8M shares (MetaCap). Doubts over its export controls persist (Reuters). Late in the day (3:52 PM), AG Blanche declined to rule out that Alice Huang is a spy and said the probe of Nvidia will continue with Commerce. Trump said chip export controls are \"difficult to legislate.\" Midday, INTC and QCOM were down about 3.7–3.9% (Reuters). Investopedia had TSLA up about 5% and Anthropic at a record, against META down about 3%.\n- **Fed:** this morning Musalem said \"a few\" more hikes are needed \"through the spring.\" Fed Vice Chair for Supervision Bowman testified after the close on regulation and AI supervision. Today's 13-week bill auction came in at 4.28%.\n- **Other:** BMY fell about 10% on stroke-drug trial data. The KBW regional bank index was on track for its 11th straight decline, a record (Reuters). Trump announced a US–Vietnam trade deal and said an India deal will be signed \"very soon.\" Hormuz is still a risk: oil edged up, and the US says it has aircraft patrolling the strait 24/7.\n\n## Cross-asset\n- **VIX was 24.61 (+5.9%)**, in a range of 21.97–25.30. The VX front month is 23.15, so the VIX curve is still backwardated.\n- The 10-year is 4.851% (−3.2 bp) and the 2-year 4.723% (−3.4 bp). The dollar index is 105.92 (+0.40%).\n- WTI settled at $77.52 (+0.41%) and Brent at $84.78 (+0.01%). Gold is $3,685 (−1.6%).\n\n## After the close\n- **ORCL beat** (it's tonight's only notable report). Revenue was $22.09B vs $21.31B expected, and adjusted EPS $2.04 vs $1.89. Cloud infrastructure was $10.04B, up 146%. Capex was **$30.8B vs about $20.2B expected**, and free cash flow **−$24.4B**. Q3 EPS guidance is $2.03–2.11 (vs $2.03). The CFO removed some bookings because of the new China rules. **ORCL is up about 4% after hours ($102.70)**, and QQQ is +0.3% after hours.\n- Also after the close: Cloudflare announced an $8.6B+ AI deal.\n\n## Tomorrow (Tue Dec 15)\n- **8:15 AM:** ADP 4-week average.\n- **8:30 AM:** **PPI**, headline expected −0.2% m/m (prior 0.3%) and core 0.2% (prior 0.3%). Y/y is expected at 5.9% (prior 6.5%) and core y/y at 5.1% (prior 5.0%). Empire State is also out, expected 9.5 (prior 7.8).\n- **4:30 PM:** API crude.\n- Later this week: retail sales and flash PMIs on Wednesday. BoE, ECB, Philly Fed, ACN (before the open) and **MU (after the close)** on Thursday. **Quad witching** on Friday.\n\n## Tuesday's previous-day levels (PDH / PDL)\n| | PDH | PDL | Notes |\n|---|---|---|---|\n| **SPY** | 711.64 | 697.33 | Friday's PDL of 701.79 is now resistance. Friday's overnight-area 697.95 / 695.45 sits just below. |\n| **QQQ** | 650.16 | 631.74 | The 631.7 triple bottom is the line. 638.76 and 645.28 are overhead. |\n| **IWM** | 266.02 | 260.86 | 262.33 and 263.23 are overhead now. |\n| **ES** | 7,194.25 | 7,049.00 | RTH, March contract |\n| **NQ** | 26,999.50 | 26,236.75 | The RTH low is a double bottom with Friday. |\n| **RTY** | 2,692.00 | 2,640.90 | |\n\n## Takeaway (information, not advice)\nThe morning's upside test failed: SPY rejected at the PDH, and QQQ's breakout through the PDH reversed. Then the tape trended down into a close on the lows. **QQQ and NQ are sitting exactly on a triple and double bottom (631.7 / 26,236.75)** going into PPI, and ORCL is giving a small after-hours lift. A 15-min close under 631.7 opens a breakdown. A hold-and-reclaim of SPY 701.79 and IWM 262.33 would make today a trap. VIX is backwardated, and there are no GEX walls to confirm magnets until Quant Data is back.\n",
+  "takeaway": null,
+  "markdown": "# After-Hours Check: Mon Dec 14, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:54–5:04 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00–5:04 PM ET); ORCL figures from the 4:00 PM close recap._\n\n**Verdict: nothing big after the close, so no alert went out.** Futures got a modest ORCL bounce off the lows, well under the 0.5% threshold.\n\n## Futures vs the 4:00 PM recap\n| | Recap (4:08 PM) | 4:00 PM bar | Last (4:54 PM) | Chg vs recap | Chg vs 4:00 |\n|---|---|---|---|---|---|\n| ES | 7,064.25 | 7,055.25 | 7,076.75 | +12.50 (+0.18%) | +0.31% |\n| NQ | 26,292.75 | 26,258.25 | 26,363.50 | +70.75 (+0.27%) | +0.40% |\n| RTY | 2,646.60 | 2,643.60 | 2,650.60 | +4.00 (+0.15%) | +0.26% |\n\nAfter hours vs the cash close: SPY 699.96 (+0.36% vs 697.43), QQQ 635.03 (+0.51% vs 631.80), IWM 261.76 (+0.32% vs 260.92). All three are still inside today's ranges and under the broken levels (SPY 701.79, IWM 262.33). QQQ is holding above the 631.7 triple bottom.\n\n## Earnings after the close\n- **ORCL** (beat on revenue and EPS, capex $30.8B vs ~$20.2B expected, FCF −$24.4B): it spiked to ~$102.7 (+4%) at 4:05 and **faded to ~$100.40 (+1.8%) by 5:04 PM**. I didn't pull an options-implied expected move, but the fade means it's not a beyond-expected-move shock for NQ.\n- Cloudflare announced an AI infrastructure deal worth $8.6B+ (including a $7.9B CPU contract) and \"Cloudflare Everywhere.\"\n\n## Headlines (4:00–5:04 PM ET)\n- **Trade:** a US–Vietnam deal cuts tariffs on US goods (BBG). Trump says the India deal will be signed \"very soon,\" with India buying $500B+ of US goods over 5 years (energy, aircraft, GPUs). India says it takes effect only after signing and legal steps. Trump on extending the China deal: \"good relationship with Xi.\"\n- **Geopolitics:** Israel struck Hezbollah infrastructure in the Bekaa Valley. North Korea says it will step up its nuclear buildup plans. No oil or futures reaction.\n- **AI/semis:** Google and Broadcom approached Nscale last month (sources). SK Hynix will build its first Japan fab (Nikkei).\n- **Other:** US states are suing to block the new federal prediction-market rules.\n- No Fed, Iran/Hormuz or credit shock headlines in the window.\n\n## Tomorrow's levels (unchanged from the 4:00 PM recap)\n- **SPY:** PDH 711.64 / PDL 697.33. 701.79 is resistance overhead.\n- **QQQ:** PDH 650.16 / PDL 631.74. The 631.7 triple bottom is the line, and 638.76 is next overhead.\n- **IWM:** PDH 266.02 / PDL 260.86. 262.33 / 263.23 are overhead.\n- **ES** 7,194.25 / 7,049.00 · **NQ** 26,999.50 / 26,236.75 (double bottom) · **RTY** 2,692.00 / 2,640.90.\n- Catalyst: **PPI at 8:30 AM** (headline expected −0.2% m/m, core 0.2%). Quant Data is still signed out, so there's no GEX confirmation.\n\n_Information, not advice._\n",
   "macro_markdown": null,
-  "source_file": "2026-12-14_close.md"
+  "source_file": "2026-12-14_afterhours.md"
 }

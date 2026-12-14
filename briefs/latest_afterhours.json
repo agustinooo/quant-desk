@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "type": "afterhours",
-  "generated_at": "2026-12-11T17:00:00-05:00",
+  "generated_at": "2026-12-14T17:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:55–5:05 PM ET), FirstSquawk / LiveSquawk / DeItaone / Financial Juice on X (4:00–5:05 PM ET), Senate funding-bill coverage on X (~5:00 PM ET)._",
+  "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:54–5:04 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00–5:04 PM ET); ORCL figures from the 4:00 PM close recap._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 706.96,
+      "spot": 699.96,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 641.09,
+      "spot": 635.03,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 263.71,
+      "spot": 261.76,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,13 +98,15 @@
   "macro": {
     "calendar": null,
     "earnings": [
-      "No confirmed index-relevant after-close reports tonight. Next up is ORCL, Mon Dec 14, after the close."
+      "ORCL (beat on revenue and EPS, capex $30.8B vs ~$20.2B expected, FCF −$24.4B): it spiked to ~$102.7 (+4%) at 4:05 and faded to ~$100.40 (+1.8%) by 5:04 PM. I didn't pull an options-implied expected move, but the fade means it's not a beyond-expected-move shock for NQ.",
+      "Cloudflare announced an AI infrastructure deal worth $8.6B+ (including a $7.9B CPU contract) and \"Cloudflare Everywhere.\""
     ],
     "headlines": [
-      "Shutdown risk is fading: the Senate voted 85–14 to advance the House-passed stopgap, which funds the government through Mar 19. Final passage is expected late tonight, ahead of the midnight deadline. This takes a weekend tail risk off the table.",
-      "Cuba: a military action plan is awaiting Rubio and Trump approval (The Atlantic, via squawk, 4:58 PM). This is a geopolitical headline to watch over the weekend. No market reaction so far.",
-      "MSFT released patches for two critical vulnerabilities that are being actively exploited. The White House issued an AI/cybersecurity memo.",
-      "Other: NVDA is giving newer hires extra stock (Business Insider). The SEC proposed short-sale rule changes. Zelenskyy backs Trump's holiday ceasefire."
+      "Trade: a US–Vietnam deal cuts tariffs on US goods (BBG). Trump says the India deal will be signed \"very soon,\" with India buying $500B+ of US goods over 5 years (energy, aircraft, GPUs). India says it takes effect only after signing and legal steps. Trump on extending the China deal: \"good relationship with Xi.\"",
+      "Geopolitics: Israel struck Hezbollah infrastructure in the Bekaa Valley. North Korea says it will step up its nuclear buildup plans. No oil or futures reaction.",
+      "AI/semis: Google and Broadcom approached Nscale last month (sources). SK Hynix will build its first Japan fab (Nikkei).",
+      "Other: US states are suing to block the new federal prediction-market rules.",
+      "No Fed, Iran/Hormuz or credit shock headlines in the window."
     ],
     "cross_asset": {
       "vix": null,
@@ -116,7 +118,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# After-Hours Check: Fri Dec 11, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:55–5:05 PM ET), FirstSquawk / LiveSquawk / DeItaone / Financial Juice on X (4:00–5:05 PM ET), Senate funding-bill coverage on X (~5:00 PM ET)._\n\n**Verdict: nothing big after the close, so no alert went out.** Futures were flat into the 5:00 PM Friday CME halt. Globex reopens Sun 6:00 PM ET.\n\n## Futures vs the 4:00 PM recap (4:14 PM quotes)\n| | Recap (4:14 PM) | Last (4:55 PM) | Chg |\n|---|---|---|---|\n| ES | 7,082.00 | 7,084.25 | +2.25 (+0.03%) |\n| NQ | 26,366.50 | 26,344.75 | −21.75 (−0.08%) |\n| RTY | 2,650.30 | 2,650.00 | −0.30 (−0.01%) |\n\nAfter hours vs the cash close: SPY 706.96 (+0.24% vs 705.29), QQQ 641.09 (+0.08% vs 640.57), IWM 263.71 (+0.17% vs 263.25). All three are still inside Friday's ranges and haven't tested any of Monday's PDH/PDL levels.\n\n## Earnings after the close\n- No confirmed index-relevant after-close reports tonight. Next up is **ORCL, Mon Dec 14, after the close**.\n\n## Headlines (4:00–5:05 PM ET)\n- **Shutdown risk is fading:** the Senate voted **85–14** to advance the House-passed stopgap, which funds the government through **Mar 19**. Final passage is expected late tonight, ahead of the midnight deadline. This takes a weekend tail risk off the table.\n- **Cuba:** a military action plan is awaiting Rubio and Trump approval (The Atlantic, via squawk, 4:58 PM). This is a geopolitical headline to watch over the weekend. No market reaction so far.\n- **MSFT** released patches for two critical vulnerabilities that are being actively exploited. The White House issued an AI/cybersecurity memo.\n- **Other:** NVDA is giving newer hires extra stock (Business Insider). The SEC proposed short-sale rule changes. Zelenskyy backs Trump's holiday ceasefire.\n\n## Monday's levels (unchanged from the 4:00 PM recap)\n- **QQQ:** PDH 645.28 / PDL 631.67. 641.1–641.4 is overhead.\n- **SPY:** PDH 711.43 / PDL 701.79. Supply at 711.6–714.6.\n- **IWM:** PDH 266.40 / PDL 262.33. 263.85–263.90 is now resistance.\n- **Futures:** NQ RTH 26,520.75 / 25,961.00. ES 7,128.75 / 7,031.75. RTY 2,676.30 / 2,635.60.\n\n**Takeaway (information, not advice):** it's a quiet weekend handoff. Watch for final passage of the funding bill, Cuba and Iran/Hormuz headlines, and the oil reaction at the Sunday 6:00 PM globex open. Quant Data is still signed out, so there are no GEX walls yet.\n",
+  "markdown": "# After-Hours Check: Mon Dec 14, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:54–5:04 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00–5:04 PM ET); ORCL figures from the 4:00 PM close recap._\n\n**Verdict: nothing big after the close, so no alert went out.** Futures got a modest ORCL bounce off the lows, well under the 0.5% threshold.\n\n## Futures vs the 4:00 PM recap\n| | Recap (4:08 PM) | 4:00 PM bar | Last (4:54 PM) | Chg vs recap | Chg vs 4:00 |\n|---|---|---|---|---|---|\n| ES | 7,064.25 | 7,055.25 | 7,076.75 | +12.50 (+0.18%) | +0.31% |\n| NQ | 26,292.75 | 26,258.25 | 26,363.50 | +70.75 (+0.27%) | +0.40% |\n| RTY | 2,646.60 | 2,643.60 | 2,650.60 | +4.00 (+0.15%) | +0.26% |\n\nAfter hours vs the cash close: SPY 699.96 (+0.36% vs 697.43), QQQ 635.03 (+0.51% vs 631.80), IWM 261.76 (+0.32% vs 260.92). All three are still inside today's ranges and under the broken levels (SPY 701.79, IWM 262.33). QQQ is holding above the 631.7 triple bottom.\n\n## Earnings after the close\n- **ORCL** (beat on revenue and EPS, capex $30.8B vs ~$20.2B expected, FCF −$24.4B): it spiked to ~$102.7 (+4%) at 4:05 and **faded to ~$100.40 (+1.8%) by 5:04 PM**. I didn't pull an options-implied expected move, but the fade means it's not a beyond-expected-move shock for NQ.\n- Cloudflare announced an AI infrastructure deal worth $8.6B+ (including a $7.9B CPU contract) and \"Cloudflare Everywhere.\"\n\n## Headlines (4:00–5:04 PM ET)\n- **Trade:** a US–Vietnam deal cuts tariffs on US goods (BBG). Trump says the India deal will be signed \"very soon,\" with India buying $500B+ of US goods over 5 years (energy, aircraft, GPUs). India says it takes effect only after signing and legal steps. Trump on extending the China deal: \"good relationship with Xi.\"\n- **Geopolitics:** Israel struck Hezbollah infrastructure in the Bekaa Valley. North Korea says it will step up its nuclear buildup plans. No oil or futures reaction.\n- **AI/semis:** Google and Broadcom approached Nscale last month (sources). SK Hynix will build its first Japan fab (Nikkei).\n- **Other:** US states are suing to block the new federal prediction-market rules.\n- No Fed, Iran/Hormuz or credit shock headlines in the window.\n\n## Tomorrow's levels (unchanged from the 4:00 PM recap)\n- **SPY:** PDH 711.64 / PDL 697.33. 701.79 is resistance overhead.\n- **QQQ:** PDH 650.16 / PDL 631.74. The 631.7 triple bottom is the line, and 638.76 is next overhead.\n- **IWM:** PDH 266.02 / PDL 260.86. 262.33 / 263.23 are overhead.\n- **ES** 7,194.25 / 7,049.00 · **NQ** 26,999.50 / 26,236.75 (double bottom) · **RTY** 2,692.00 / 2,640.90.\n- Catalyst: **PPI at 8:30 AM** (headline expected −0.2% m/m, core 0.2%). Quant Data is still signed out, so there's no GEX confirmation.\n\n_Information, not advice._\n",
   "macro_markdown": null,
-  "source_file": "2026-12-11_afterhours.md"
+  "source_file": "2026-12-14_afterhours.md"
 }
