@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-14T08:52:00-05:00",
-  "count": 131,
+  "updated_at": "2026-12-14T16:20:42-05:00",
+  "count": 132,
   "briefs": [
+    {
+      "date": "2026-12-14",
+      "type": "close",
+      "path": "briefs/2026-12-14_close.json",
+      "md_path": "briefs/2026-12-14_close.md",
+      "generated_at": "2026-12-14T16:20:00-05:00",
+      "summary": "_As of ~4:20 PM ET. Prices come from CNBC quotes and 5-min bars. Headlines come from X squawk (DeItaone, FirstSquawk, LiveSquawk), Reuters, Investopedia, MetaCap and Yahoo Finance. The calendar comes "
+    },
     {
       "date": "2026-12-14",
       "type": "postdata",
