@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-15T08:52:09-05:00",
-  "count": 135,
+  "updated_at": "2026-12-15T16:24:36-05:00",
+  "count": 136,
   "briefs": [
+    {
+      "date": "2026-12-15",
+      "type": "close",
+      "path": "briefs/2026-12-15_close.json",
+      "md_path": "briefs/2026-12-15_close.md",
+      "generated_at": "2026-12-15T16:25:00-05:00",
+      "summary": "_As of ~4:25 PM ET. Prices: CNBC quotes and 1-min bars. Headlines: X squawk (DeItaone, FirstSquawk), Financial Juice, X News. Calendar: Forex Factory and Nasdaq; earnings: Nasdaq._"
+    },
     {
       "date": "2026-12-15",
       "type": "postdata",

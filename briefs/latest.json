@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "type": "postdata",
-  "generated_at": "2026-12-15T08:50:00-05:00",
+  "type": "close",
+  "generated_at": "2026-12-15T16:25:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:50 ET). Data and headlines come from Financial Juice and the ForexFactory calendar._",
+  "summary": "_As of ~4:25 PM ET. Prices: CNBC quotes and 1-min bars. Headlines: X squawk (DeItaone, FirstSquawk), Financial Juice, X News. Calendar: Forex Factory and Nasdaq; earnings: Nasdaq._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 703.95,
+      "spot": 688.45,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 639.69,
+      "spot": 626.34,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 262.0,
+      "spot": 256.4,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,24 +98,18 @@
   "macro": {
     "calendar": null,
     "earnings": null,
-    "headlines": [
-      "USTR Greer (Bloomberg TV): US–Canada talks are \"on the five yard line.\" He doesn't expect the China truce to be extended at the G20, and he prefers shorter extensions.",
-      "Carney: \"Trump shares my view there's a landing zone on trade.\"",
-      "EU: approved Tesla's assisted driving system. TSLA is +2.5% pre-market.",
-      "Earlier: the IRGC claimed two tankers hit mines in Hormuz. JPM cut its 2027 S&P target to 7,700 from 8,200. WTI is 76.94, -0.4% since 8:00.",
-      "Pre-market movers: ORCL +5.3%, TSLA +2.5%, MU +2.1%, META +2.0%, AMZN +1.7%, AVGO +1.7%, MSFT +1.3%, NVDA +0.2%, AAPL -0.3%."
-    ],
+    "headlines": null,
     "cross_asset": {
-      "vix": null,
+      "vix": 25.4,
       "us10y": null,
-      "dxy": null,
+      "dxy": 105.74,
       "wti": null,
-      "brent": null,
+      "brent": 83.17,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Tue Dec 15, 2026\n_As of ~8:50 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:50 ET). Data and headlines come from Financial Juice and the ForexFactory calendar._\n\n**Verdict: QUIET. Nothing drastic, so no message was sent.** Core PPI came in hot (0.4% m/m vs 0.2%) and Empire beat (15.9 vs 10.8). Futures faded the pre-data pop: NQ fell -0.60% and ES -0.43% from the 8:13 high to the 8:38 low. Since 8:00, though, they're only NQ -0.22% and ES -0.24%. VIX is up just +0.19 pt, and yields barely moved. All three ETFs are still inside their pre-market ranges.\n\n## Data (8:30)\n- **Core PPI m/m: 0.4%** vs 0.2% expected (prior 0.3%, revised to 0.0%). **This is hot.**\n- **Core PPI y/y:** 4.9% vs 5.0% expected (prior 5.0%, revised to 4.7%).\n- **Headline PPI:** -0.1% m/m, in line (prior revised to 0.1%). It was 5.7% y/y vs 5.9% expected, which is soft.\n- **Empire (NY Fed Mfg): 15.9** vs 10.8 expected (prior 7.8). That's a beat.\n- **ADP weekly (8:15):** 1.25k (prior 9k).\n- **Still to come today:** Bowman at 10:00, Williams at 1:15 PM, and TIC at 4:00 PM. Retail sales and flash PMIs are tomorrow, and quad witching is Friday.\n\n## Headlines since 8:00 (Financial Juice)\n- **USTR Greer (Bloomberg TV):** US–Canada talks are \"on the five yard line.\" He doesn't expect the China truce to be extended at the G20, and he prefers shorter extensions.\n- **Carney:** \"Trump shares my view there's a landing zone on trade.\"\n- **EU:** approved Tesla's assisted driving system. TSLA is +2.5% pre-market.\n- **Earlier:** the IRGC claimed two tankers hit mines in Hormuz. JPM cut its 2027 S&P target to 7,700 from 8,200. WTI is 76.94, -0.4% since 8:00.\n- **Pre-market movers:** ORCL +5.3%, TSLA +2.5%, MU +2.1%, META +2.0%, AMZN +1.7%, AVGO +1.7%, MSFT +1.3%, NVDA +0.2%, AAPL -0.3%.\n\n## Market reaction\n| | 8:00 | 8:29 | High since 8:00 | Low since 8:00 | Now (8:50) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ | 26,507.50 | 26,554.25 | 26,579.00 (8:13) | 26,419.50 (8:38) | 26,448.75 | -0.22% |\n| ES | 7,108.25 | 7,112.25 | 7,118.50 (8:13) | 7,087.75 (8:38) | 7,091.50 | -0.24% |\n| RTY | 2,658.6 | 2,659.6 | 2,661.5 (8:13) | 2,651.6 (8:37) | 2,651.8 | -0.26% |\n| VIX | 23.37 | 23.19 | 23.68 (8:38) | 22.82 (8:30) | 23.56 | +0.19 pt |\n| 10y | 4.867% | 4.871% | 4.877% | 4.861% | 4.871% | +0.4bp |\n| 2y | 4.734% | 4.734% | 4.742% | 4.725% | 4.740% | +0.6bp |\n- **Path:** the hot core print hit right away. NQ fell from 26,554 to 26,461 by 8:32, then slid to its 8:38 low, and it's holding near the lows.\n- VX1 is 22.66, so **VIX is still above VX1 and the curve is mildly backwardated.**\n- DXY is flat at 106.02.\n\n## ETFs vs Team2Trading levels (no breaks of PML)\n| | PMH (now) | PML | Range since 8:00 | Now | PDH / PDL |\n|---|---|---|---|---|---|\n| SPY | **704.37** (8:13) | 700.29 | 701.30–704.37 | 701.67 | 711.64 / 698.10 (close 697.43) |\n| QQQ | **640.03** (8:13/8:30) | 634.40 | 636.29–640.03 | 637.04 | 650.16 / 632.42 (close 631.80) |\n| IWM | **261.98** (8:13) | 260.71 | 260.94–261.98 | 260.94 | 266.02 / 261.14 |\n- **The PMHs rose before the data.** SPY pushed through the 703.64 PMH and Monday's 703.95 untested 15m high, and QQQ pushed above 639.19/639.69. Both then got rejected after the print.\n- **Untested 15m highs:** SPY 703.95 is now tested. QQQ 639.69 is tested too.\n- **Bad tick:** CNBC's QQQ feed shows a 631.33 print at 8:28. It's a single bad tick, since that bar closed at 639.35, so I ignored it.\n- **IWM** is sitting on its 8:00-session low, 0.23 above its PML (260.71) and under Monday's PDL bar (261.14).\n\n## Game plan (8:00 levels, PMH updated)\n- **No-trade zone:** SPY 700.29–704.37, QQQ 634.40–640.03, IWM 260.71–261.98. Wait for a 15m close after 9:45.\n- **Long:** a 15m close over SPY 704.4 / QQQ 640.0 / IWM 262.0. Targets: SPY 711.4–711.6 (the double-top PDH). QQQ 645.3, then 648.7–650.2. IWM 262.33, then 263.51.\n- **Short:** a 15m close under SPY 700.29 / QQQ 634.40 / IWM 260.71. Targets: SPY 698.1/697.4 (the gap fill). QQQ 632.4–631.7 (the triple-bottom shelf). IWM 259.87.\n- **Lean:** the hot core PPI faded the ORCL-led gap. Watch whether the PMLs hold into the open. IWM is closest to breaking down.\n- **Risks:** Bowman at 10:00 with hot core inflation behind her, Hormuz headlines, and China truce talk.\n\n## Positioning (GEX / flow)\n- **Not available, for the 12th check in a row.** At ~8:52 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS**. The header suggests a session exists, but the Options plan isn't active. Nothing was clicked.\n- That means there's no flip, walls, magnets, or 9,000+ contract scan. **Quant Data needs the Options plan renewed and/or a sign-in to the subscribed account in the box browser.**\n",
+  "markdown": "# Close Recap: Tue Dec 15, 2026\n_As of ~4:25 PM ET. Prices: CNBC quotes and 1-min bars. Headlines: X squawk (DeItaone, FirstSquawk), Financial Juice, X News. Calendar: Forex Factory and Nasdaq; earnings: Nasdaq._\n\n**Quant Data is still blocked, so this recap has no end-of-day GEX, flip, walls, or 9,000+ contract prints.** At ~4:23 PM, v3.quantdata.us/page/built-in/exposure redirected to /pricing?planType=OPTIONS (Standard, $74.99/mo). The Quant Data API also returned 403 \"An active API subscription is required.\" **Please renew the Options plan, or sign in to the subscribed account in the box browser.** Nothing was clicked or changed, and contract flow is still on May 29.\n\n## Summary: the ORCL gap failed and the day closed on its lows again\nAll three opened inside the morning's no-trade zones on the ORCL gap, after hot core PPI. They **rejected at or under the PMH in the first 3 minutes** and lost their PMLs on the first 15-min close. From there they bled all day. A 1:00 PM bounce failed, and a **final 15-minute flush (3:45–4:00)** put SPY, QQQ, IWM, ES, NQ and RTY all at their lows of the day. NQ held 26,000 by 1 point (low 26,001).\n\n## Closes\n| | Close | Chg | RTH High | RTH Low | After hours |\n|---|---|---|---|---|---|\n| **SPY** | 688.57 | −1.27% | 701.89 (9:30) | 688.45 (close) | 689.43 |\n| **QQQ** | 626.53 | −0.83% | 639.23 (9:31) | 626.34 (close) | 627.75 |\n| **IWM** | 256.57 | −1.27% | 261.59 (9:33) | 256.40 (close) | 256.90 |\n| **ES** (Mar) | 6,965.75 (4:12) | −1.25% | 7,094.50 (9:30) | 6,957.50 (3:59) | O/N H 7,126.00 |\n| **NQ** (Mar) | 26,042.75 (4:12) | −0.83% | 26,544.00 (9:31) | 26,001.00 (3:59) | O/N H 26,579.00 |\n| **RTY** (Mar) | 2,609.80 (4:12) | −1.26% | 2,658.20 (9:33) | 2,605.40 (3:59) | O/N H 2,663.20 |\n- **Indexes (DeItaone, 4:03 PM):** S&P 500 6,896.94 (−1.25%), Nasdaq Comp 23,137.51 (−0.74%), Dow 47,736.42 (−1.57%). The Dow has erased its 2026 gains (DeItaone, 2:32 PM).\n- This is the **second day in a row of closing at the lows**, and SPY and IWM closed well under Monday's lows.\n\n## This morning's levels\n- **SPY:** it opened 701.14, inside the 700.29–703.64 no-trade zone. The high of 701.89 (9:30) **never reached the PMH at 703.64 or the untested 703.95**. Fri's PDL at 701.79 capped it. The **PML at 700.29 broke on the first 15-min close** (9:45, 697.82). That also took out the PDL/close at 698.10/697.43, so the put target from the game plan hit in 15 minutes. It closed 688.57, about 9 points under it.\n- **QQQ:** it **tagged the PMH at 639.19 to the cent (639.23, 9:31) and rejected**, and the untested 639.69 held. The PML at 634.40 broke on the 9:45 close (633.71). The **631.66–632.42 triple bottom broke** on the 10:00 close (631.49), bounced to 634.6 by 11:15, then broke for good at 1:30 PM (630.05) and flushed to 626.34.\n- **IWM:** the high of 261.59 stalled under the PMH at 261.76. The PDL at 261.14 and the **PML at 260.71 broke by the 9:45/10:00 closes**, then the 259.87 close target. It closed 256.57. Casey (1:35 PM): \"100%+ on $IWM puts this morning! And we just hit round 2\", which was a bear-flag second leg after the PDL break. He noted 11/25's low plus the PDL as \"a nice double level of support to play on the break.\"\n\n## Drivers\n- **Hot core PPI, then the ORCL gap faded.** Core PPI was 0.4% m/m vs 0.2% expected; headline was −0.1%, in line (8:30). ORCL closed **+9.9%** on its beat, but the S&P went from +0.5% at the open (DeItaone 9:32) to −1.25%. X News: $500–800B in market value was erased within an hour of the open.\n- **NVDA −3.6%, down 50% from its record ($2.9T erased)** (DeItaone, 4:05 PM).\n  - Semafor: Nvidia provided Oracle's **$15.7B vendor financing** (2:37 PM), and Nvidia gave Amazon up to 364 days and Meta 90 days to pay for chips. Nvidia's receivables doubled to $81B, per the FT via X News.\n  - Its delayed 10-Q showed three customers at 14%, 11% and 11% of revenue.\n  - Also lower: ADBE −3.3%, COST −2.4%, TSM −1.8%, AAPL −1.5%, GOOGL −1.5%, MSFT −1.4%. Higher: AMD +1.8%, PLTR +1.2%, TSLA +1.0%. COIN fell 4.6% and MSTR 3.9%, with BTC at 45.2K (−2.9%).\n- **BoC's Macklem (2:24 PM):** AI-financing risks could trigger a broader selloff beyond tech.\n- **Fed:** Williams (~3:00 PM) said the data behind last week's hike was \"crystal clear\" and the Fed isn't behind the curve. The 3-month bill auction came in at 4.280%.\n- **Geopolitics and trade:**\n  - Trump will decide the \"path forward on Iran\" after meeting Israel's Eisenkot (10:37 AM).\n  - Iran's Rezaei said \"concrete steps\" are being taken to break the US blockade (2:41 PM).\n  - USTR Greer said a US–China truce extension is possible before Jan 10.\n- **Global:** KOSPI −2.4%, FTSE −1.4%, Euro Stoxx 50 −1.1%, DAX −0.9%.\n- **The close:** a MOC imbalance (FJ, 3:50 PM) came before the 3:45–4:00 flush, with SPY going from 692.4 to 688.9. TIC long-term flows came in at −13.7B (prior 155.3B).\n\n## Macro (~4:20 PM)\n- **VIX** 25.40 (+0.79, +3.2%). VIX futures 23.85.\n- **10Y** 4.833% (−2.6 bp), **2Y** 4.677% (−5.9 bp). Bonds rallied as stocks fell.\n- **DXY** 105.74 (−0.17%).\n- **WTI** settled $76.08 (−1.9%), and Brent $83.17 (−1.9%).\n- **Gold** $3,727 (+1.0%).\n\n## Positioning (GEX / flow)\n- **Not available** (see above): no net GEX, flip, walls, or 9,000+ contract prints. Read price only until Quant Data access is restored.\n\n## Tonight and tomorrow (Wed Dec 16)\n- **After the close tonight:** HEI (EPS est. $1.62), NDSN ($3.46), WOR ($0.70), GNSS. API crude is at 4:30 PM.\n- **Wed pre-market earnings:** JBL ($3.54), TTC ($0.97), ABM ($1.24). **After the close:** LEN ($1.44), MLKN ($0.45).\n- **Wed data:**\n  - **8:30 retail sales** (fcst 0.0%, prior 0.2%) and **core** (−0.1%, prior 0.6%)\n  - Industrial production\n  - **Flash PMIs** at 9:45\n  - UK CPI overnight\n- **Rest of the week:** Thu BoE, ECB, Philly Fed and claims, then BoJ that night. Fri is **quad witching**.\n\n## Tomorrow's levels (today's RTH = previous day)\n| | PDH | PDL | Close | Overhead resistance |\n|---|---|---|---|---|\n| **SPY** | **701.89** | **688.45** | 688.57 | 692.4 (late range), 697.4–698.1 (Mon close/low), 700.29 |\n| **QQQ** | **639.23** | **626.34** | 626.53 | 630.0–631.7 (broken triple bottom), 634.4 |\n| **IWM** | **261.59** | **256.40** | 256.57 | 257.4–258.7 (afternoon range), 259.87 |\n| **ES** | **7,094.50** | **6,957.50** | 6,965.75 | ~7,000 (round number, broken), 7,049 (Mon low) |\n| **NQ** | **26,544.00** | **26,001.00** | 26,042.75 | 26,160–26,240, 26,237 (Mon low) |\n| **RTY** | **2,658.20** | **2,605.40** | 2,609.80 | 2,626–2,635 |\n- **Setup:** two straight closes at the lows, with VIX at 25.\n  - A 15-min close under the PDL (SPY 688.45, QQQ 626.34, IWM 256.40) continues the trend.\n  - The key bull test is reclaiming the broken shelves: QQQ 630–631.7 and SPY 697.4–698.\n  - NQ 26,000 is the line in the sand. It held by 1 point at the close.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-15_postdata.md"
+  "source_file": "2026-12-15_close.md"
 }
