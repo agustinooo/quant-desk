@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-15T17:14:37-05:00",
-  "count": 137,
+  "updated_at": "2026-12-16T07:53:48-05:00",
+  "count": 138,
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "type": "premarket",
+      "path": "briefs/2026-12-16_premarket.json",
+      "md_path": "briefs/2026-12-16_premarket.md",
+      "generated_at": "2026-12-16T07:52:00-05:00",
+      "summary": "_As of ~7:52 AM ET. ETF pre-market data is Yahoo 1-min (Massive returned NOT_AUTHORIZED for today's bars). Prior-day data is Massive 1-min. Futures are Yahoo (~10 min delayed) and Databento settles. E"
+    },
     {
       "date": "2026-12-15",
       "type": "afterhours",
