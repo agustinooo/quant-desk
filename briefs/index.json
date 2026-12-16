@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-16T16:29:54-05:00",
-  "count": 140,
+  "updated_at": "2026-12-16T17:10:59-05:00",
+  "count": 141,
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "type": "afterhours",
+      "path": "briefs/2026-12-16_afterhours.json",
+      "md_path": "briefs/2026-12-16_afterhours.md",
+      "generated_at": "2026-12-16T17:00:00-05:00",
+      "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:59\u20135:10 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00\u20135:10 PM ET); LEN earnings posts on X (CNBC-cited AH price"
+    },
     {
       "date": "2026-12-16",
       "type": "close",
