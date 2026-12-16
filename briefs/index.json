@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-16T08:54:53-05:00",
-  "count": 139,
+  "updated_at": "2026-12-16T16:29:42-05:00",
+  "count": 140,
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "type": "close",
+      "path": "briefs/2026-12-16_close.json",
+      "md_path": "briefs/2026-12-16_close.md",
+      "generated_at": "2026-12-16T16:30:00-05:00",
+      "summary": "_As of ~4:30 PM ET. ETF closes and indexes: CNBC quotes (official closes), with Yahoo 1-min bars for RTH highs/lows, 15-min closes and 2-min EMAs. Futures (Mar H7): Yahoo 1-min (ES=F/NQ=F/RTY=F checke"
+    },
     {
       "date": "2026-12-16",
       "type": "postdata",
