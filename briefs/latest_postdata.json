@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "type": "postdata",
-  "generated_at": "2026-12-15T08:50:00-05:00",
+  "generated_at": "2026-12-16T08:52:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:50 ET). Data and headlines come from Financial Juice and the ForexFactory calendar._",
+  "summary": "_As of ~8:52 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:52 ET). Data and headlines come from Financial Juice._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 703.95,
+      "spot": 696.1,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 639.69,
+      "spot": 626.3,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 262.0,
+      "spot": 258.05,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -99,11 +99,12 @@
     "calendar": null,
     "earnings": null,
     "headlines": [
-      "USTR Greer (Bloomberg TV): US–Canada talks are \"on the five yard line.\" He doesn't expect the China truce to be extended at the G20, and he prefers shorter extensions.",
-      "Carney: \"Trump shares my view there's a landing zone on trade.\"",
-      "EU: approved Tesla's assisted driving system. TSLA is +2.5% pre-market.",
-      "Earlier: the IRGC claimed two tankers hit mines in Hormuz. JPM cut its 2027 S&P target to 7,700 from 8,200. WTI is 76.94, -0.4% since 8:00.",
-      "Pre-market movers: ORCL +5.3%, TSLA +2.5%, MU +2.1%, META +2.0%, AMZN +1.7%, AVGO +1.7%, MSFT +1.3%, NVDA +0.2%, AAPL -0.3%."
+      "Iraq (8:48–8:50): unidentified drones hit tankers contracted by SOMO, including one carrying Iraqi crude. Baghdad calls it an attempt to disrupt exports. Earlier, Chevron and Exxon signed term sheets with Iraq. WTI is 78.11, +0.6% since 8:00 (78.32 high at 8:16).",
+      "AI lawsuit (8:01): five US states sued OpenAI, Google, Meta and others over AI safety risks, seeking a halt on high-risk AI releases.",
+      "Brazil (8:15): Lula is said to be considering restricting rare-earth exports to US tech (CNN Brasil).",
+      "META (8:36): it has met its 2026 data-center capacity and is building 2027 capacity.",
+      "Lutnick (8:52): asked for a retraction of a report on Samsung Electronics.",
+      "Bessent: met the UK's Reeves on European bond markets and raised the digital services tax with Macron."
     ],
     "cross_asset": {
       "vix": null,
@@ -115,7 +116,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Tue Dec 15, 2026\n_As of ~8:50 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:50 ET). Data and headlines come from Financial Juice and the ForexFactory calendar._\n\n**Verdict: QUIET. Nothing drastic, so no message was sent.** Core PPI came in hot (0.4% m/m vs 0.2%) and Empire beat (15.9 vs 10.8). Futures faded the pre-data pop: NQ fell -0.60% and ES -0.43% from the 8:13 high to the 8:38 low. Since 8:00, though, they're only NQ -0.22% and ES -0.24%. VIX is up just +0.19 pt, and yields barely moved. All three ETFs are still inside their pre-market ranges.\n\n## Data (8:30)\n- **Core PPI m/m: 0.4%** vs 0.2% expected (prior 0.3%, revised to 0.0%). **This is hot.**\n- **Core PPI y/y:** 4.9% vs 5.0% expected (prior 5.0%, revised to 4.7%).\n- **Headline PPI:** -0.1% m/m, in line (prior revised to 0.1%). It was 5.7% y/y vs 5.9% expected, which is soft.\n- **Empire (NY Fed Mfg): 15.9** vs 10.8 expected (prior 7.8). That's a beat.\n- **ADP weekly (8:15):** 1.25k (prior 9k).\n- **Still to come today:** Bowman at 10:00, Williams at 1:15 PM, and TIC at 4:00 PM. Retail sales and flash PMIs are tomorrow, and quad witching is Friday.\n\n## Headlines since 8:00 (Financial Juice)\n- **USTR Greer (Bloomberg TV):** US–Canada talks are \"on the five yard line.\" He doesn't expect the China truce to be extended at the G20, and he prefers shorter extensions.\n- **Carney:** \"Trump shares my view there's a landing zone on trade.\"\n- **EU:** approved Tesla's assisted driving system. TSLA is +2.5% pre-market.\n- **Earlier:** the IRGC claimed two tankers hit mines in Hormuz. JPM cut its 2027 S&P target to 7,700 from 8,200. WTI is 76.94, -0.4% since 8:00.\n- **Pre-market movers:** ORCL +5.3%, TSLA +2.5%, MU +2.1%, META +2.0%, AMZN +1.7%, AVGO +1.7%, MSFT +1.3%, NVDA +0.2%, AAPL -0.3%.\n\n## Market reaction\n| | 8:00 | 8:29 | High since 8:00 | Low since 8:00 | Now (8:50) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ | 26,507.50 | 26,554.25 | 26,579.00 (8:13) | 26,419.50 (8:38) | 26,448.75 | -0.22% |\n| ES | 7,108.25 | 7,112.25 | 7,118.50 (8:13) | 7,087.75 (8:38) | 7,091.50 | -0.24% |\n| RTY | 2,658.6 | 2,659.6 | 2,661.5 (8:13) | 2,651.6 (8:37) | 2,651.8 | -0.26% |\n| VIX | 23.37 | 23.19 | 23.68 (8:38) | 22.82 (8:30) | 23.56 | +0.19 pt |\n| 10y | 4.867% | 4.871% | 4.877% | 4.861% | 4.871% | +0.4bp |\n| 2y | 4.734% | 4.734% | 4.742% | 4.725% | 4.740% | +0.6bp |\n- **Path:** the hot core print hit right away. NQ fell from 26,554 to 26,461 by 8:32, then slid to its 8:38 low, and it's holding near the lows.\n- VX1 is 22.66, so **VIX is still above VX1 and the curve is mildly backwardated.**\n- DXY is flat at 106.02.\n\n## ETFs vs Team2Trading levels (no breaks of PML)\n| | PMH (now) | PML | Range since 8:00 | Now | PDH / PDL |\n|---|---|---|---|---|---|\n| SPY | **704.37** (8:13) | 700.29 | 701.30–704.37 | 701.67 | 711.64 / 698.10 (close 697.43) |\n| QQQ | **640.03** (8:13/8:30) | 634.40 | 636.29–640.03 | 637.04 | 650.16 / 632.42 (close 631.80) |\n| IWM | **261.98** (8:13) | 260.71 | 260.94–261.98 | 260.94 | 266.02 / 261.14 |\n- **The PMHs rose before the data.** SPY pushed through the 703.64 PMH and Monday's 703.95 untested 15m high, and QQQ pushed above 639.19/639.69. Both then got rejected after the print.\n- **Untested 15m highs:** SPY 703.95 is now tested. QQQ 639.69 is tested too.\n- **Bad tick:** CNBC's QQQ feed shows a 631.33 print at 8:28. It's a single bad tick, since that bar closed at 639.35, so I ignored it.\n- **IWM** is sitting on its 8:00-session low, 0.23 above its PML (260.71) and under Monday's PDL bar (261.14).\n\n## Game plan (8:00 levels, PMH updated)\n- **No-trade zone:** SPY 700.29–704.37, QQQ 634.40–640.03, IWM 260.71–261.98. Wait for a 15m close after 9:45.\n- **Long:** a 15m close over SPY 704.4 / QQQ 640.0 / IWM 262.0. Targets: SPY 711.4–711.6 (the double-top PDH). QQQ 645.3, then 648.7–650.2. IWM 262.33, then 263.51.\n- **Short:** a 15m close under SPY 700.29 / QQQ 634.40 / IWM 260.71. Targets: SPY 698.1/697.4 (the gap fill). QQQ 632.4–631.7 (the triple-bottom shelf). IWM 259.87.\n- **Lean:** the hot core PPI faded the ORCL-led gap. Watch whether the PMLs hold into the open. IWM is closest to breaking down.\n- **Risks:** Bowman at 10:00 with hot core inflation behind her, Hormuz headlines, and China truce talk.\n\n## Positioning (GEX / flow)\n- **Not available, for the 12th check in a row.** At ~8:52 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS**. The header suggests a session exists, but the Options plan isn't active. Nothing was clicked.\n- That means there's no flip, walls, magnets, or 9,000+ contract scan. **Quant Data needs the Options plan renewed and/or a sign-in to the subscribed account in the box browser.**\n",
+  "markdown": "# Post-Data Check: Wed Dec 16, 2026\n_As of ~8:52 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:52 ET). Data and headlines come from Financial Juice._\n\n**Verdict: QUIET. Nothing drastic, so no message was sent.** Retail Sales came in **in line** (0.0% vs 0.0%), with ex-autos a touch better (0.0% vs -0.1%). Futures dipped modestly: since 8:00, NQ is -0.14% and ES -0.14%. VIX is up +0.16 pt, and yields barely moved. All three ETFs are still inside their pre-market ranges.\n\n## Data (8:30)\n- **Retail Sales m/m: 0.0%** vs 0.0% expected (prior 0.2%). In line.\n- **Core / ex-autos m/m: 0.0%** vs -0.1% expected (prior 0.6%). A slight beat.\n- **Retail Sales y/y:** 6.2% (prior 6.82%).\n- **Control group:** not on the Financial Juice feed (consensus was 0.4%). I didn't verify it.\n- **Still to come:** Bowman at 9:00, IP/capacity utilization at 9:15, flash PMIs at 9:45 (the first allowed entry time), and business inventories and NAHB at 10:00. Quad witching is Friday.\n\n## Headlines since 8:00 (Financial Juice)\n- **Iraq (8:48–8:50):** unidentified drones hit tankers contracted by SOMO, including one carrying Iraqi crude. Baghdad calls it an attempt to disrupt exports. Earlier, Chevron and Exxon signed term sheets with Iraq. **WTI is 78.11, +0.6% since 8:00** (78.32 high at 8:16).\n- **AI lawsuit (8:01):** five US states sued OpenAI, Google, Meta and others over AI safety risks, seeking a halt on high-risk AI releases.\n- **Brazil (8:15):** Lula is said to be considering restricting rare-earth exports to US tech (CNN Brasil).\n- **META (8:36):** it has met its 2026 data-center capacity and is building 2027 capacity.\n- **Lutnick (8:52):** asked for a retraction of a report on Samsung Electronics.\n- **Bessent:** met the UK's Reeves on European bond markets and raised the digital services tax with Macron.\n\n## Market reaction\n| | 8:00 | 8:29 | High since 8:00 | Low since 8:00 | Now (8:52) | Since 8:00 |\n|---|---|---|---|---|---|---|\n| NQ (H7) | 26,391.75 | 26,395.00 | 26,401.50 (8:30) | 26,311.25 (8:41) | 26,354.75 | -0.14% |\n| ES (H7) | 7,008.25 | 7,004.50 | 7,009.25 (8:01) | 6,990.75 (8:41) | 6,998.75 | -0.14% |\n| RTY (H7) | 2,619.0 | 2,617.5 | 2,619.7 (8:01) | 2,611.7 (8:41) | 2,614.8 | -0.16% |\n| VIX | 24.23 | 24.29 | 24.54 (8:19) | 24.22 | 24.39 | +0.16 pt |\n| VX1 | 23.35 | 23.39 | 23.55 | 23.30 | 23.45 | +0.10 |\n| 10y | 4.863% | 4.873% | 4.879% | 4.863% | 4.873% | +1.0bp |\n| 2y | 4.694% | 4.698% | 4.706% | 4.687% | 4.689% | -0.5bp |\n- **Path:** NQ tagged 26,401.50 on the print, just under its 26,402.50 overnight high, and was rejected. It slid to the 8:41 low and has bounced partway back.\n- VIX is still above VX1, so **the curve is mildly backwardated.**\n- DXY is flat at 106.30.\n\n## ETFs vs Team2Trading levels (no breaks)\n| | PMH | PML | Range since 8:00 | Now | PDH / PDL |\n|---|---|---|---|---|---|\n| SPY | 694.47 | 691.56 | 691.83–693.68 | 692.65 | 701.89 / 688.45 |\n| QQQ | 635.96 | 631.39 (clean) | 633.86–635.90 | 634.82 | 639.23 / 626.34 |\n| IWM | 258.05 | 256.84 | 257.15–257.85 | 257.43 | 261.59 / 256.40 |\n- **QQQ tested its PMH:** it hit 635.90 at 8:29 and was rejected. The 635.96–636.08 confluence held.\n- **SPY** dipped to 691.83, 0.27 above its PML and right at the 2-min 200 EMA zone (~692.0). It held.\n- **Bad ticks:** CNBC's QQQ feed shows single-tick lows of 626.06 (7:56) and 626.53 (8:50). Both bars closed near 635, so I ignored them. The clean PML is 631.39 (the 8:00 brief had 631.47).\n\n## Game plan (8:00 levels hold)\n- **No-trade zone:** SPY 691.56–694.47, QQQ 631.4–636.0, IWM 256.84–258.05. Wait for a 15m close after 9:45, which is also when the PMIs hit.\n- **Long:** a 15m close over SPY 694.5–694.9 / QQQ 636.0–636.1 / IWM 258.05. Targets: SPY 696.1, then 701.9. QQQ 639.2–639.7. IWM 259.9, then 261.6.\n- **Short:** a 15m close under SPY 691.56 / QQQ 631.4 / IWM 256.4–256.8. Targets: the PDLs, which are the gap fills (SPY 688.45, QQQ 626.3, IWM 256.4).\n- **Lean:** the in-line data was a non-event. The PMH/overnight-high confluence rejected a second time, so watch for the \"textbook downside\" setup if the PMLs give way. A 15m close over 636 in QQQ flips that.\n- **Risks:** Iraq tanker attacks (oil bid), Bowman at 9:00, PMIs at 9:45.\n\n## Positioning (GEX / flow)\n- **Not available, for the 13th check in a row.** At ~8:55 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS**. Nothing was clicked or entered.\n- That means there's no flip, walls, magnets, or 9,000+ contract scan. **Quant Data needs a sign-in to the subscribed account in the box browser and/or the Options plan renewed.**\n",
   "macro_markdown": null,
-  "source_file": "2026-12-15_postdata.md"
+  "source_file": "2026-12-16_postdata.md"
 }

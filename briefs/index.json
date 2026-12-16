@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-16T07:53:48-05:00",
-  "count": 138,
+  "updated_at": "2026-12-16T08:54:46-05:00",
+  "count": 139,
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "type": "postdata",
+      "path": "briefs/2026-12-16_postdata.json",
+      "md_path": "briefs/2026-12-16_postdata.md",
+      "generated_at": "2026-12-16T08:52:00-05:00",
+      "summary": "_As of ~8:52 AM ET. Futures, VIX, yields, oil, DXY and ETF pre-market prices come from CNBC 1-min bars (to 08:52 ET). Data and headlines come from Financial Juice._"
+    },
     {
       "date": "2026-12-16",
       "type": "premarket",
