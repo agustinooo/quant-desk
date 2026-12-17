@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "type": "postdata",
+  "generated_at": "2026-12-17T08:53:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:53 AM ET. Futures, VIX, 10y, WTI, DXY and ETF prices: Yahoo 1-min (futures/VIX/10y ~10 min delayed; last futures bar 8:40). Data: DOL, Census, BLS, Philadelphia Fed, ECB, and the Financial Juice / DeItaone feeds on X._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 698.6,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 641.9,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 258.5,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "Memory-chip deals (8:28–8:32, The Information): China's AI giants (Alibaba, Tencent, ByteDance) are pushing to shrink memory-chip deals with Samsung and SK Hynix. That's negative for the memory trade ahead of MU after the close. NQ's slide from ~27,000 started around these headlines.",
+      "Goolsbee (8:40–8:48, CNBC): the job market is \"pretty stable,\" but \"inflation situation is not great.\" AI cost pressures are spreading, he's worried that inflation is shifting from supply shocks to demand overheating, and the steepness of the hike path depends on inflation. Hawkish.",
+      "Russia/Ukraine (8:34): the Kremlin says the temporary truce will extend to the Black Sea if Kyiv doesn't strike there.",
+      "Trump (8:20): he says he'll veto the Epstein bill again if it's resubmitted. No market impact.",
+      "MSFT (8:34): service functionality fully restored.",
+      "ECB presser is under way (from ~8:36); Lagarde repeated the decision.",
+      "@Team2Trading: no posts since 8:00."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Thu Dec 17, 2026\n_As of ~8:53 AM ET. Futures, VIX, 10y, WTI, DXY and ETF prices: Yahoo 1-min (futures/VIX/10y ~10 min delayed; last futures bar 8:40). Data: DOL, Census, BLS, Philadelphia Fed, ECB, and the Financial Juice / DeItaone feeds on X._\n\n**Verdict: NOT DRASTIC, so no message was sent.** The 8:30 batch was a big mixed bag: import prices came in hot, claims were strong, and Philly Fed plus housing badly missed. The reaction has been small. Since 8:00, NQ is -0.37% and ES -0.24%, both under the 0.5% trigger. VIX is +0.27 pt and the 10y is flat. No ETF has broken its pre-market high or low, but **SPY, QQQ and IWM are all sitting just above their PMLs**.\n\n## Data\n| Time | Release | Actual | Consensus | Prior | Read |\n|---|---|---|---|---|---|\n| 8:15 | ECB main refi rate | 2.90% (+25 bp; depo 2.75%) | 2.90% | 2.65% | As expected. Hawkish tone: the energy shock \"has proved more persistent.\" Traders now fully price another 25 bp hike. |\n| 8:30 | Initial jobless claims | **181K** | 195K | 195K (rev) | Strong labor market |\n| 8:30 | Continuing claims | 1.683M | 1.69M | 1.653M (rev) | In line |\n| 8:30 | **Import prices m/m** | **+0.8%** | -0.4% | 1.1% | **Hot.** Ex-petroleum +0.8% vs +0.2% expected; y/y 9.7% vs 8.6% expected |\n| 8:30 | Export prices m/m | -0.7% | -0.8% | 1.1% | In line |\n| 8:30 | **Philly Fed** | **2.3** | 12.3 | 6.3 | **Big miss**, 4th straight decline. New orders jumped 22 pts to 21.5 |\n| 8:30 | **Housing starts** | **1.191M** (-7.1%) | 1.26M | 1.282M (rev) | Miss |\n| 8:30 | **Building permits** | **1.191M** (-8.2%) | 1.31M | 1.297M | Big miss |\n- **Mix:** hot inflation (import prices) and a firm labor market (claims) against weak activity (Philly, housing). That's a hawkish/stagflationary tilt, consistent with Hammack's 7:33 comments and ~80% odds of a January hike. Yields haven't sold off on it, though.\n\n## Headlines since 8:00\n- **Memory-chip deals (8:28–8:32, The Information):** China's AI giants (Alibaba, Tencent, ByteDance) are pushing to shrink memory-chip deals with Samsung and SK Hynix. That's negative for the memory trade **ahead of MU after the close**. NQ's slide from ~27,000 started around these headlines.\n- **Goolsbee (8:40–8:48, CNBC):** the job market is \"pretty stable,\" but \"inflation situation is not great.\" AI cost pressures are spreading, he's worried that inflation is shifting from supply shocks to demand overheating, and the steepness of the hike path depends on inflation. Hawkish.\n- **Russia/Ukraine (8:34):** the Kremlin says the temporary truce will extend to the Black Sea if Kyiv doesn't strike there.\n- **Trump (8:20):** he says he'll veto the Epstein bill again if it's resubmitted. No market impact.\n- **MSFT (8:34):** service functionality fully restored.\n- **ECB presser** is under way (from ~8:36); Lagarde repeated the decision.\n- **@Team2Trading:** no posts since 8:00.\n\n## Market reaction (since 8:00)\n| | 8:00 | High | Low | Last | Change |\n|---|---|---|---|---|---|\n| NQ (H7) | 27,027.25 | 27,049.50 (8:07) | 26,904.50 (8:37) | 26,926.25 (8:40) | **-0.37%** |\n| ES (H7) | 7,123.50 | 7,129.25 (8:07) | 7,102.50 (8:37) | 7,106.75 (8:40) | -0.24% |\n| RTY (H7) | 2,645.3 | 2,647.7 (8:14) | 2,639.1 (8:36) | 2,640.9 (8:40) | -0.17% |\n| VIX | 21.91 | 22.18 | 21.83 | 22.18 (8:35) | +0.27 pt |\n| 10y | 4.947% | 4.951% | 4.943% | 4.943% (8:35) | -0.4 bp |\n| WTI | 80.19 | 80.57 | 80.12 | 80.38 | +0.2% |\n| DXY | 106.10 | 106.21 | 106.09 | 106.21 | +0.1% |\n- **Path:** NQ was rejected again just under its 27,064.50 overnight high (8:07). It slid through the data and the memory-chip headlines to 26,904.50 at 8:37, and that low hasn't been reclaimed. NQ is still well above its Globex low of 26,500.50 and its PDH of 26,646.25.\n\n## ETFs vs Team2Trading levels (no breaks yet)\n| | PMH | PML | Range since 8:00 | Now (~8:50) | Distance to PML | PDH / PDL |\n|---|---|---|---|---|---|---|\n| SPY | 705.73 | 702.34 | 703.06–705.70 | 703.06 | +0.72 | 698.62 / 687.76 |\n| QQQ | 652.00 | 647.91 | 648.23–651.52 | 648.43 | +0.52 | 641.92 / 627.83 |\n| IWM | 260.75 (new, 8:18) | 259.74 | 259.88–260.75 | 259.88 | **+0.14** | 259.41 / 255.45 |\n- **Bad tick:** QQQ shows a single-tick low of 638.46 at 8:13 (the bar closed at 651.12), so I ignored it.\n- **IWM** nudged a new PMH of 260.75 at 8:18 and has since faded right to its PML zone.\n- **All three are drifting toward the 8:00 brief's key support / stack-flip zones:** SPY 701.89–702.34, QQQ 647.13–647.91, IWM 259.39–259.74. Prices are now near the bottom of their pre-market ranges, and the 2-min 13 EMA has likely rolled under the 48 (I didn't recompute it).\n\n## Game plan (8:00 levels unchanged)\n- **No-trade zone:** inside the pre-market ranges until a 15m close after 9:45.\n- **Short:** a 15m close under SPY 701.9–702.3 / QQQ 647.1–647.9 / IWM 259.4–259.7 (the stack-flip lines). Targets are the PDH retests: SPY 698.6, QQQ 641.9, IWM 258.5, then 255.5. **This is the likelier test now**, given the hot import prices, hawkish Goolsbee and the memory-chip headlines.\n- **Long:** the break-and-retest. If those zones hold on a 15m close, look for a reclaim. Upside triggers: SPY 705.73 (target 711.6), QQQ 652 (no overhead structure), IWM 261.6 (target 266).\n- **Risks:** Lutnick at 9:00 on chip export controls, pending home sales at 10:00, MU after the close (implied ±5.7%), BoJ tonight, and quad witching tomorrow (pinning).\n\n## Positioning (GEX / flow)\n- **Not available, for the 14th check in a row.** At ~8:50 ET, https://v3.quantdata.us/page/built-in/exposure redirected to **/pricing?planType=OPTIONS** (the Options Standard plan page). There's no login form, so the browser may be signed in to an account without an active Options plan. Nothing was clicked or entered.\n- That means there's no flip, walls, magnets, or 9,000+ contract scan. **Quant Data needs a sign-in to the subscribed account in the box browser and/or the Options plan renewed.**\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-17_postdata.md"
+}
