@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-17T08:50:50-05:00",
-  "count": 143,
+  "updated_at": "2026-12-17T16:21:44-05:00",
+  "count": 144,
   "briefs": [
+    {
+      "date": "2026-12-17",
+      "type": "close",
+      "path": "briefs/2026-12-17_close.json",
+      "md_path": "briefs/2026-12-17_close.md",
+      "generated_at": "2026-12-17T16:20:00-05:00",
+      "summary": "_As of ~4:20 PM ET. Prices: Yahoo 1-min (futures ~10 min delayed; 10y/30y last print 2:59 PM). % changes for ETFs vs Wednesday's close; futures vs 4:00 PM Wed. News: Financial Juice, NBC News, Investi"
+    },
     {
       "date": "2026-12-17",
       "type": "postdata",
