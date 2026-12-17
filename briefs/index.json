@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-17T16:21:44-05:00",
-  "count": 144,
+  "updated_at": "2026-12-17T17:07:55-05:00",
+  "count": 145,
   "briefs": [
+    {
+      "date": "2026-12-17",
+      "type": "afterhours",
+      "path": "briefs/2026-12-17_afterhours.json",
+      "md_path": "briefs/2026-12-17_afterhours.md",
+      "generated_at": "2026-12-17T17:00:00-05:00",
+      "summary": "_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04\u20135:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00\u20135:08 PM ET); MU/NKE re"
+    },
     {
       "date": "2026-12-17",
       "type": "close",

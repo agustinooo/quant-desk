@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "type": "close",
-  "generated_at": "2026-12-17T16:20:00-05:00",
+  "type": "afterhours",
+  "generated_at": "2026-12-17T17:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~4:20 PM ET. Prices: Yahoo 1-min (futures ~10 min delayed; 10y/30y last print 2:59 PM). % changes for ETFs vs Wednesday's close; futures vs 4:00 PM Wed. News: Financial Juice, NBC News, Investing.com, company releases, NAR._",
+  "summary": "_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04–5:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00–5:08 PM ET); MU/NKE releases via X; levels from the 4:00 PM close recap._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 714.45,
+      "spot": 717.5,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 661.77,
+      "spot": 664.22,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 263.59,
+      "spot": 264.76,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -97,8 +97,20 @@
   "big_flow": [],
   "macro": {
     "calendar": null,
-    "earnings": null,
-    "headlines": null,
+    "earnings": [
+      "MU (Micron) — beat and raise, sell-the-news fade (−5.20% AH to $817.66):",
+      "Record FQ1 FY27: adj. EPS $39.93 vs $38.38–38.44 est, adj. revenue $63.61B vs $62.16B est, adj. GM 87.0% vs 86.4% est, RPO ~$172B.",
+      "FQ2 guide: $66.5–69.5B revenue (mid $68.0B vs ~$67.4B est), EPS $42.50–44.50 (vs $42.25 est), plus a +$36B buyback authorization.",
+      "Call highlights: 2027 HBM supply is fully sold out with pricing/volumes finalized; first custom HBM5 program announced; HBM TAM seen tripling YoY in CY27 toward $200B. Offsetting that: declining PC/consumer demand, export-control/financing risks, and heavy FY27 capex (~$24B in 1H, 2H higher).",
+      "vs implied move: at −5.20%, MU is inside its ~±6.8%–7.1% options-implied move (~$58–60 Dec 18 ATM straddle) after rallying +7.7% today (+16% in two days). Still, the semi sympathy drag pushed NQ past −0.5%.",
+      "NKE (Nike) — −2.19% AH to $33.31: Q2 FY27 rev $11.02B (−11% YoY, vs $11.11–11.12B est), EPS $0.37 (vs $0.36 est, $0.53 YoY), GM 40.8% (vs 40.6% YoY), inventory $7.5B (vs $7.43B est). Not index-moving."
+    ],
+    "headlines": [
+      "Middle East: Saudi civil defense warned of a possible threat in the Najran province (Financial Juice, 5:03 PM). No oil reaction so far.",
+      "Tech / AI: Reddit's data licensing agreement with Google entered its final 120-day period (DeItaone, 4:34 PM). FTC and DOJ moved to clarify reporting rules for \"significant technology and talent transfers\" (FJ, 4:46 PM).",
+      "Energy: US Energy Department proposed phasing out the ALARA radiation protection rule for nuclear workers (DeItaone, 5:03 PM).",
+      "Macro: NZ Nov trade deficit narrowed to −NZ$1.34B (prev −2.77B); food prices +0.5% m/m. No Fed or tariff shock headlines in the window."
+    ],
     "cross_asset": {
       "vix": null,
       "us10y": null,
@@ -109,7 +121,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# Close Recap: Thu Dec 17, 2026\n_As of ~4:20 PM ET. Prices: Yahoo 1-min (futures ~10 min delayed; 10y/30y last print 2:59 PM). % changes for ETFs vs Wednesday's close; futures vs 4:00 PM Wed. News: Financial Juice, NBC News, Investing.com, company releases, NAR._\n\n**⚠️ Quant Data is still signed out.** At ~4:20 PM, https://app.quantdata.us redirected to /login?redirectTo=%2F (3rd session in a row). **Please sign in to Quant Data in the box browser.** No GEX, flip, walls or 9,000+ contract prints today. The contract-flow page wasn't opened, so its Session Date is still May 29.\n\n**Headline: a full-on trend day. Chips ripped after Lutnick's testimony and all three ETFs closed at the high of day.** It was the best day for the big indexes and NVDA since Nov 23 (NBC).\n\n## Closes\n| | Close | Chg | High | Low |\n|---|---|---|---|---|\n| SPY | 719.05 | **+3.29%** | 719.23 (3:59) | 704.86 (9:30) |\n| QQQ | 667.39 | **+4.45%** | 667.67 (3:59) | 650.19 (9:30) |\n| IWM | 264.86 | **+2.44%** | 264.93 (3:59) | 260.26 (9:30) |\n| ES (H7) | 7,267.75 | +3.36% | 7,270.00 RTH / 7,270.00 Globex | 7,120.00 RTH / 7,029.25 Globex |\n| NQ (H7) | 27,697.50 | +4.47% | 27,712.00 RTH / 27,712.00 Globex | 26,985.00 RTH / 26,500.50 Globex |\n| RTY (H7) | 2,690.20 | +2.48% | 2,691.00 RTH / 2,691.00 Globex | 2,642.30 RTH / 2,624.40 Globex |\n- S&P 500 7,196.60 (+3.19%), Nasdaq Comp ~24,420 (~+4.2%), Dow ~48,974 (~+2.2%), Russell 2000 2,667.86.\n- Shape: gapped up, opened at the low, ground higher all day, and closed at the high. There was no real pullback to fade.\n- 2-min stacks were **bullish all session** in SPY/QQQ/IWM. The 13/48 only wobbled (2:12–2:44 and 3:46–3:56) and never went below the 200. This was a textbook stack-flip trend ride.\n\n## Morning levels: held or broke\n- **SPY:** the **PMH 705.73 broke on the first 15m close (708.32)**, which was the \"calls toward 711.6\" plan. **711.64 was hit in the 10:00 bar** (712.86), then price ran to 719.23. The PML/200-EMA support zone at 701.9–702.3 was never tested. The Dec 10 untested high at 725.58 is still above.\n- **QQQ:** the **652 trigger broke on the first 15m close (654.74)**. There was \"no overhead structure,\" and it ran +15 pts to 667.67. The 647.1–647.9 support was never tested.\n- **IWM:** the first 15m closed exactly at the Dec 15 high (261.59). **The 9:45 bar closed through it (262.58)**, which triggered the calls. The 266.0–266.4 target was **not reached** (the high was 264.93).\n- **The PDH retests (698.62 / 641.92 / 259.41) never came.** No longer-side setup failed; every short trigger stayed untriggered.\n\n## Drivers\n- **Lutnick at the Senate Banking Committee:** he said Commerce views it as \"unlikely\" that Nvidia's AI chips flowed \"directly\" to China, and said \"you can't let Nvidia and AMD off the hook.\" The NDX added ~$1.5T. **NVDA closed +12.1% (137.95)**, SOX was ~+8% intraday, and the DRAM ETF was +6% (NBC). After the close, Trump said Lutnick \"defended himself very well\" (FJ).\n- **US–China:** Trump said \"think we'll extend China trade pact... beyond January 10th\" and talked about AI guardrails with Xi (FJ, ~2:55 PM). That extends the morning's MofCom \"trade truce\" headline.\n- **Data:** claims came in strong (181K), import prices hot (+0.8%), and Philly Fed (2.3) and housing badly missed (see the 8:45 check). **Pending home sales fell 0.6% m/m to a record low** (NAR/Reuters). The tape ignored all of it.\n- **Rates/Fed:** the hawkish Fed talk (Hammack, Goolsbee) lifted yields, but stocks didn't care.\n- **Oil/geopolitics:** Iran (IRNA) says a vessel hit a mine and caught fire in eastern Hormuz (~1:07 PM). **WTI settled at $81.51 (+4.05%) and Brent at $89.66 (+4.04%)** (FJ).\n\n## Vol, rates, dollar, commodities\n| | Last | Chg |\n|---|---|---|\n| VIX | 20.27 | −3.48 (from 23.75; RTH low 20.10) |\n| VIX9D / VIX3M | 19.10 / 22.01 | Curve back in clear contango |\n| 10y | 4.97% | +~8 bp |\n| 30y | 5.36% | +~9 bp |\n| DXY | 106.05 | −0.5% |\n| WTI / Brent (settle) | 81.51 / 89.66 | +4.05% / +4.04% |\n| Gold | 3,720.6 | +1.3% |\n\n## After the close\n- **MU:** record FQ1. Adj. EPS **$39.93 vs $38.44**, revenue **$63.61B vs $62.16B**, adj. GM 87.0%. FQ2 guide is $66.5–69.5B (mid $68.0B vs $67.4B) with EPS $42.50–44.50 (vs $42.25). They also announced a +$36B buyback (company release / Investing.com). **Even so, MU traded 823.47 at 4:19 (−4.5% from the 862.47 close, after +7.7% today).** It's a sell-the-news reaction after the run-up. The call flagged \"declining PC/consumer demand\" and export-control/financing risks, while data-center DRAM demand for 2027–28 strengthened (FJ).\n- **NKE:** revenue $11.0B (−11%), EPS $0.37, operating income −18% (company release). NKE is ~−2.3% AH (33.26).\n- **Futures at 4:09:** NQ 27,610.75 (−87 from 4:00), ES 7,260.00. That's a small give-back on MU.\n\n## GEX / options flow\n- **Not available.** Quant Data is signed out, so there's no EOD net GEX, flip, call/put walls or 9,000+ contract prints.\n- Context: **tomorrow is quad witching / monthly opex.** After a +3–4% day into expiration, large OI strikes can pin price, and hedge unwinds can cause a pullback. Without Quant Data I can't name those strikes.\n\n## Tomorrow (Fri Dec 18)\n**Events (ET)**\n- **Tonight 10:30 PM: BoJ**, with a hike to 1.50% expected.\n- **9:30 AM: Quad witching / monthly opex.** @Team2Trading trades lightly on these days.\n- **10:00:** revised UMich sentiment (f 55.8, p 55.7) and inflation expectations (p 3.5%).\n- **Earnings:** DRI and WGO before the open. CCL reports with its session unconfirmed (call at 10:00) (EarningsQuant).\n- Overnight, watch for MU follow-through in chips, and for Hormuz/oil.\n\n**Levels (today becomes the previous day)**\n| | PDH | PDL | Close | Notes |\n|---|---|---|---|---|\n| SPY | **719.23** | **704.86** | 719.05 | 711.6–712.9 is the morning break/target zone. Dec 10 untested high 725.58. Old PMH 705.73 |\n| QQQ | **667.67** | **650.19** | 667.39 | 652–654.7 is the breakout zone |\n| IWM | **264.93** | **260.26** | 264.86 | 266.0–266.4 untested 15m highs (Dec 11/14). 261.6 is the Dec 15 high |\n| ES | 7,270.00 | 7,120.00 (RTH) | 7,267.75 | Globex low 7,029.25 |\n| NQ | 27,712.00 | 26,985.00 (RTH) | 27,697.50 | Globex low 26,500.50 |\n| RTY | 2,691.00 | 2,620.11 idx / 2,642.30 RTH fut | 2,690.20 | |\n- **Bias framing:** every close was at the PDH. A gap down on MU/opex would put the PDH back above price as the first test. Holding above the PDH on a 15m close keeps the trend-ride long active. **The 2-min 200 EMAs at the close** (SPY 714.45, QQQ 661.77, IWM 263.59) are the stack-flip lines to watch.\n",
+  "markdown": "# After-Hours Check: Thu Dec 17, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04–5:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00–5:08 PM ET); MU/NKE releases via X; levels from the 4:00 PM close recap._\n\n**Verdict: alert sent — NQ crossed the −0.5% after-hours threshold (−0.57%) on Micron sell-the-news semi drag.** MU beat and raised on a record quarter, but fell −5.2% after hours (still inside its ~±6.8%–7.1% implied move), pulling SMH (−1.6%) and NVDA (−1.2%) lower. ES (−0.25%) and RTY (−0.05%) are holding up much better.\n\n## Futures & ETFs vs the close\n| | 3:59 PM bar | Recap (4:09 PM) | Last (4:57–5:07 PM) | Chg vs 3:59 |\n|---|---|---|---|---|\n| **NQ (H7)** | 27,697.50 | 27,610.75 | **27,539.50** (4:57) | **−158.00 (−0.57%)** |\n| **ES (H7)** | 7,267.75 | 7,260.00 | **7,249.25** (4:57) | −18.50 (−0.25%) |\n| **RTY (H7)** | 2,690.20 | — | **2,688.90** (4:57) | −1.30 (−0.05%) |\n\n- **After hours vs cash close:** **QQQ** 664.22 (−0.47% vs 667.39 official close; −0.50% vs 667.55 3:59 bar), **SPY** 717.50 (−0.22% vs 719.05), **IWM** 264.76 (−0.04% vs 264.86).\n- **Semis / Oil:** **SMH** 460.50 (−1.62%), **NVDA** 136.29 (−1.20%), **WTI (CL=F)** $80.63 (+0.02% vs 3:59 PM $80.61; settled $81.51).\n\n## Earnings after the close\n- **MU (Micron) — beat and raise, sell-the-news fade (−5.20% AH to $817.66):**\n  - Record FQ1 FY27: adj. EPS **$39.93 vs $38.38–38.44 est**, adj. revenue **$63.61B vs $62.16B est**, adj. GM **87.0% vs 86.4% est**, RPO ~$172B.\n  - FQ2 guide: $66.5–69.5B revenue (mid $68.0B vs ~$67.4B est), EPS $42.50–44.50 (vs $42.25 est), plus a +$36B buyback authorization.\n  - Call highlights: 2027 HBM supply is fully sold out with pricing/volumes finalized; first custom HBM5 program announced; HBM TAM seen tripling YoY in CY27 toward $200B. Offsetting that: declining PC/consumer demand, export-control/financing risks, and heavy FY27 capex (~$24B in 1H, 2H higher).\n  - **vs implied move:** at −5.20%, MU is **inside** its ~±6.8%–7.1% options-implied move (~$58–60 Dec 18 ATM straddle) after rallying +7.7% today (+16% in two days). Still, the semi sympathy drag pushed NQ past −0.5%.\n- **NKE (Nike) — −2.19% AH to $33.31:** Q2 FY27 rev $11.02B (−11% YoY, vs $11.11–11.12B est), EPS $0.37 (vs $0.36 est, $0.53 YoY), GM 40.8% (vs 40.6% YoY), inventory $7.5B (vs $7.43B est). Not index-moving.\n\n## Headlines (4:00–5:08 PM ET)\n- **Middle East:** Saudi civil defense warned of a possible threat in the Najran province (Financial Juice, 5:03 PM). No oil reaction so far.\n- **Tech / AI:** Reddit's data licensing agreement with Google entered its final 120-day period (DeItaone, 4:34 PM). FTC and DOJ moved to clarify reporting rules for \"significant technology and talent transfers\" (FJ, 4:46 PM).\n- **Energy:** US Energy Department proposed phasing out the ALARA radiation protection rule for nuclear workers (DeItaone, 5:03 PM).\n- **Macro:** NZ Nov trade deficit narrowed to −NZ$1.34B (prev −2.77B); food prices +0.5% m/m. No Fed or tariff shock headlines in the window.\n\n## What this means for tomorrow's levels (Fri Dec 18 — Quad Witching / Opex)\n- Today's closes were right at the highs, so this pullback puts **new PDH back overhead as the first resistance test** if it holds into the open:\n  - **NQ / QQQ:** NQ 27,539.50 is 172.5 pts below new PDH (**27,712.00**); QQQ 664.22 is $3.45 below PDH (**667.67**) and still above its **2-min 200 EMA stack-flip line (661.77)**, with the 652–654.7 breakout zone below.\n  - **ES / SPY:** ES 7,249.25 (−20.75 vs PDH **7,270.00**); SPY 717.50 (−$1.73 vs PDH **719.23**), holding well above the **2-min 200 EMA (714.45)** and morning break zone (711.6–712.9).\n  - **RTY / IWM:** flat (2,688.90 / 264.76), still sitting right at PDH (**2,691.00 / 264.93**); 2-min 200 EMA at 263.59.\n- **Overnight watch:** **BoJ rate decision tonight at 10:30 PM ET** (hike to 1.50% expected), MU/semi follow-through, and **quad witching / monthly opex** tomorrow morning.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-17_close.md"
+  "source_file": "2026-12-17_afterhours.md"
 }

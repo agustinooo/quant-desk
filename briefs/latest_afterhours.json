@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "type": "afterhours",
-  "generated_at": "2026-12-16T17:00:00-05:00",
+  "generated_at": "2026-12-17T17:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:59–5:10 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00–5:10 PM ET); LEN earnings posts on X (CNBC-cited AH price); levels from the 4:00 PM close recap._",
+  "summary": "_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04–5:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00–5:08 PM ET); MU/NKE releases via X; levels from the 4:00 PM close recap._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 697.06,
+      "spot": 717.5,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 640.1,
+      "spot": 664.22,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 258.79,
+      "spot": 264.76,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,22 +98,18 @@
   "macro": {
     "calendar": null,
     "earnings": [
-      "LEN missed badly (Financial Juice 4:32, DeItaone 4:42, CNBC via X):",
-      "Adjusted EPS $0.79 vs ~$1.41–1.44 est (GAAP $0.06). Revenue $7.65B vs ~$8.7B.",
-      "New orders fell 20%, and deliveries fell 16%. Home gross margin was 12.2%, and Q1 margin is guided to ~11%.",
-      "Q1 guide: 15,500 deliveries (est 17,182) and 16,000 new orders (est 18,585).",
-      "Stock ~−9% AH (~$63.4–63.6) vs the ~±5.9% options-implied move. This is negative for homebuilders (XHB/ITB) and adds to the housing weakness (NAHB 24). It's not index-moving.",
-      "MLKN (−16.8% AH, guide cut) was covered in the 4:00 recap.",
-      "No mega-cap or semi reports tonight. MU reports Thursday after the close."
+      "MU (Micron) — beat and raise, sell-the-news fade (−5.20% AH to $817.66):",
+      "Record FQ1 FY27: adj. EPS $39.93 vs $38.38–38.44 est, adj. revenue $63.61B vs $62.16B est, adj. GM 87.0% vs 86.4% est, RPO ~$172B.",
+      "FQ2 guide: $66.5–69.5B revenue (mid $68.0B vs ~$67.4B est), EPS $42.50–44.50 (vs $42.25 est), plus a +$36B buyback authorization.",
+      "Call highlights: 2027 HBM supply is fully sold out with pricing/volumes finalized; first custom HBM5 program announced; HBM TAM seen tripling YoY in CY27 toward $200B. Offsetting that: declining PC/consumer demand, export-control/financing risks, and heavy FY27 capex (~$24B in 1H, 2H higher).",
+      "vs implied move: at −5.20%, MU is inside its ~±6.8%–7.1% options-implied move (~$58–60 Dec 18 ATM straddle) after rallying +7.7% today (+16% in two days). Still, the semi sympathy drag pushed NQ past −0.5%.",
+      "NKE (Nike) — −2.19% AH to $33.31: Q2 FY27 rev $11.02B (−11% YoY, vs $11.11–11.12B est), EPS $0.37 (vs $0.36 est, $0.53 YoY), GM 40.8% (vs 40.6% YoY), inventory $7.5B (vs $7.43B est). Not index-moving."
     ],
     "headlines": [
-      "Trump on China (4:06–4:11): the US is willing to cooperate with China on \"non-elite\" chips. He discussed AI guardrails and North Korea with Xi, and Xi is \"inclined to do something\" on AI guardrails.",
-      "AI: Meta will roll out AI token budgets in January to rein in costs (The Information). OpenAI's funding round is still unfilled (Fortune).",
-      "ECB: EU leaders approved Spain's Pablo Hernández de Cos to succeed Lagarde in February (DeItaone/BBG 4:50–4:59). The ECB decision is tomorrow at 8:15 AM.",
-      "Gulf: an attack hit a power plant in Saudi Arabia's Jazan. There were no casualties, and power is mostly restored (Saudi state news via Financial Juice, 5:04–5:07). There's no oil reaction so far.",
-      "NZ Q3 GDP was +0.3% q/q vs +0.5% est (1.7% y/y vs 2.1%). NZD dipped.",
-      "Also: the EU weighs EV-incentive rules excluding Japanese/Korean parts (Nikkei); BBG says the BoJ is set to cap the year with the most hikes in 37 years; money-market fund assets fell $57.6B (iMoneyNet).",
-      "No Fed or tariff shock headlines in the window."
+      "Middle East: Saudi civil defense warned of a possible threat in the Najran province (Financial Juice, 5:03 PM). No oil reaction so far.",
+      "Tech / AI: Reddit's data licensing agreement with Google entered its final 120-day period (DeItaone, 4:34 PM). FTC and DOJ moved to clarify reporting rules for \"significant technology and talent transfers\" (FJ, 4:46 PM).",
+      "Energy: US Energy Department proposed phasing out the ALARA radiation protection rule for nuclear workers (DeItaone, 5:03 PM).",
+      "Macro: NZ Nov trade deficit narrowed to −NZ$1.34B (prev −2.77B); food prices +0.5% m/m. No Fed or tariff shock headlines in the window."
     ],
     "cross_asset": {
       "vix": null,
@@ -125,7 +121,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# After-Hours Check: Wed Dec 16, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance futures/ETF 5-min bars (last prints 4:59–5:10 PM ET); DeItaone / FirstSquawk / LiveSquawk / Financial Juice on X (4:00–5:10 PM ET); LEN earnings posts on X (CNBC-cited AH price); levels from the 4:00 PM close recap._\n\n**Verdict: nothing big after the close, so no alert went out.** Futures are drifting a little higher, well under the 0.5% threshold. Lennar missed badly and is down about 9%, beyond its roughly ±5.9% implied move, but it isn't an index mover.\n\n## Futures vs the close\n| | 3:55 PM bar | Recap (4:12 PM) | Last (4:59 PM) | Chg vs 3:55 |\n|---|---|---|---|---|\n| ES (H7) | 7,031.25 | 7,036.75 | 7,041.00 | +9.75 (+0.14%) |\n| NQ (H7) | 26,513.50 | 26,533.00 | 26,564.00 | +50.50 (+0.19%) |\n| RTY (H7) | 2,625.20 | 2,627.70 | 2,626.80 | +1.60 (+0.06%) |\n\n- **After hours vs the cash close:** SPY 697.06 (+0.13% vs 696.15), QQQ 640.10 (+0.18% vs 638.94; **back above the 639.23 old PDH**), IWM 258.79 (+0.10% vs 258.54).\n- **NQ** is holding above the ~26,533 (QQQ 639.2) line. ES is still under its 7,058.50 PDH.\n- **WTI** is $78.72, flat vs 4 PM. MU is 811.02 AH (+1.2%) and NVDA 123.71 (+0.3%).\n\n## Earnings after the close\n- **LEN missed badly** (Financial Juice 4:32, DeItaone 4:42, CNBC via X):\n  - Adjusted EPS $0.79 vs ~$1.41–1.44 est (GAAP $0.06). Revenue $7.65B vs ~$8.7B.\n  - New orders fell 20%, and deliveries fell 16%. Home gross margin was 12.2%, and Q1 margin is guided to ~11%.\n  - Q1 guide: 15,500 deliveries (est 17,182) and 16,000 new orders (est 18,585).\n  - **Stock ~−9% AH (~$63.4–63.6)** vs the ~±5.9% options-implied move. This is negative for homebuilders (XHB/ITB) and adds to the housing weakness (NAHB 24). It's not index-moving.\n- **MLKN** (−16.8% AH, guide cut) was covered in the 4:00 recap.\n- No mega-cap or semi reports tonight. **MU reports Thursday after the close.**\n\n## Headlines (4:00–5:10 PM ET)\n- **Trump on China (4:06–4:11):** the US is willing to cooperate with China on \"non-elite\" chips. He discussed AI guardrails and North Korea with Xi, and Xi is \"inclined to do something\" on AI guardrails.\n- **AI:** Meta will roll out AI token budgets in January to rein in costs (The Information). OpenAI's funding round is still unfilled (Fortune).\n- **ECB:** EU leaders approved Spain's Pablo Hernández de Cos to succeed Lagarde in February (DeItaone/BBG 4:50–4:59). The ECB decision is tomorrow at 8:15 AM.\n- **Gulf:** an attack hit a power plant in Saudi Arabia's Jazan. There were no casualties, and power is mostly restored (Saudi state news via Financial Juice, 5:04–5:07). There's no oil reaction so far.\n- **NZ Q3 GDP** was +0.3% q/q vs +0.5% est (1.7% y/y vs 2.1%). NZD dipped.\n- Also: the EU weighs EV-incentive rules excluding Japanese/Korean parts (Nikkei); BBG says the BoJ is set to cap the year with the most hikes in 37 years; money-market fund assets fell $57.6B (iMoneyNet).\n- No Fed or tariff shock headlines in the window.\n\n## Tomorrow's levels (unchanged from the 4:00 PM recap)\n- **SPY:** PDH 698.62 / PDL 687.76. 694.5–694.9 is support; 701.89 is above.\n- **QQQ:** PDH 641.92 / PDL 627.83. **639.23** (it's back above in AH) is the first read; 636.0–636.5 is support.\n- **IWM:** PDH 259.41 / PDL 255.45. 258.05 is support; 259.92 is above.\n- **ES** 7,058.50 / 6,948.75 · **NQ** 26,646.25 / 26,062 · **RTY** 2,634.40 / 2,594.50.\n- **Catalysts:** BoE at 7:00, ECB at 8:15, then claims, Philly Fed and housing starts at 8:30. Lutnick testifies on chip export controls at 9:00. MU and NKE report after the close, and BoJ is overnight. Quant Data is still signed out, so there's no GEX confirmation.\n",
+  "markdown": "# After-Hours Check: Thu Dec 17, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04–5:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00–5:08 PM ET); MU/NKE releases via X; levels from the 4:00 PM close recap._\n\n**Verdict: alert sent — NQ crossed the −0.5% after-hours threshold (−0.57%) on Micron sell-the-news semi drag.** MU beat and raised on a record quarter, but fell −5.2% after hours (still inside its ~±6.8%–7.1% implied move), pulling SMH (−1.6%) and NVDA (−1.2%) lower. ES (−0.25%) and RTY (−0.05%) are holding up much better.\n\n## Futures & ETFs vs the close\n| | 3:59 PM bar | Recap (4:09 PM) | Last (4:57–5:07 PM) | Chg vs 3:59 |\n|---|---|---|---|---|\n| **NQ (H7)** | 27,697.50 | 27,610.75 | **27,539.50** (4:57) | **−158.00 (−0.57%)** |\n| **ES (H7)** | 7,267.75 | 7,260.00 | **7,249.25** (4:57) | −18.50 (−0.25%) |\n| **RTY (H7)** | 2,690.20 | — | **2,688.90** (4:57) | −1.30 (−0.05%) |\n\n- **After hours vs cash close:** **QQQ** 664.22 (−0.47% vs 667.39 official close; −0.50% vs 667.55 3:59 bar), **SPY** 717.50 (−0.22% vs 719.05), **IWM** 264.76 (−0.04% vs 264.86).\n- **Semis / Oil:** **SMH** 460.50 (−1.62%), **NVDA** 136.29 (−1.20%), **WTI (CL=F)** $80.63 (+0.02% vs 3:59 PM $80.61; settled $81.51).\n\n## Earnings after the close\n- **MU (Micron) — beat and raise, sell-the-news fade (−5.20% AH to $817.66):**\n  - Record FQ1 FY27: adj. EPS **$39.93 vs $38.38–38.44 est**, adj. revenue **$63.61B vs $62.16B est**, adj. GM **87.0% vs 86.4% est**, RPO ~$172B.\n  - FQ2 guide: $66.5–69.5B revenue (mid $68.0B vs ~$67.4B est), EPS $42.50–44.50 (vs $42.25 est), plus a +$36B buyback authorization.\n  - Call highlights: 2027 HBM supply is fully sold out with pricing/volumes finalized; first custom HBM5 program announced; HBM TAM seen tripling YoY in CY27 toward $200B. Offsetting that: declining PC/consumer demand, export-control/financing risks, and heavy FY27 capex (~$24B in 1H, 2H higher).\n  - **vs implied move:** at −5.20%, MU is **inside** its ~±6.8%–7.1% options-implied move (~$58–60 Dec 18 ATM straddle) after rallying +7.7% today (+16% in two days). Still, the semi sympathy drag pushed NQ past −0.5%.\n- **NKE (Nike) — −2.19% AH to $33.31:** Q2 FY27 rev $11.02B (−11% YoY, vs $11.11–11.12B est), EPS $0.37 (vs $0.36 est, $0.53 YoY), GM 40.8% (vs 40.6% YoY), inventory $7.5B (vs $7.43B est). Not index-moving.\n\n## Headlines (4:00–5:08 PM ET)\n- **Middle East:** Saudi civil defense warned of a possible threat in the Najran province (Financial Juice, 5:03 PM). No oil reaction so far.\n- **Tech / AI:** Reddit's data licensing agreement with Google entered its final 120-day period (DeItaone, 4:34 PM). FTC and DOJ moved to clarify reporting rules for \"significant technology and talent transfers\" (FJ, 4:46 PM).\n- **Energy:** US Energy Department proposed phasing out the ALARA radiation protection rule for nuclear workers (DeItaone, 5:03 PM).\n- **Macro:** NZ Nov trade deficit narrowed to −NZ$1.34B (prev −2.77B); food prices +0.5% m/m. No Fed or tariff shock headlines in the window.\n\n## What this means for tomorrow's levels (Fri Dec 18 — Quad Witching / Opex)\n- Today's closes were right at the highs, so this pullback puts **new PDH back overhead as the first resistance test** if it holds into the open:\n  - **NQ / QQQ:** NQ 27,539.50 is 172.5 pts below new PDH (**27,712.00**); QQQ 664.22 is $3.45 below PDH (**667.67**) and still above its **2-min 200 EMA stack-flip line (661.77)**, with the 652–654.7 breakout zone below.\n  - **ES / SPY:** ES 7,249.25 (−20.75 vs PDH **7,270.00**); SPY 717.50 (−$1.73 vs PDH **719.23**), holding well above the **2-min 200 EMA (714.45)** and morning break zone (711.6–712.9).\n  - **RTY / IWM:** flat (2,688.90 / 264.76), still sitting right at PDH (**2,691.00 / 264.93**); 2-min 200 EMA at 263.59.\n- **Overnight watch:** **BoJ rate decision tonight at 10:30 PM ET** (hike to 1.50% expected), MU/semi follow-through, and **quad witching / monthly opex** tomorrow morning.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-16_afterhours.md"
+  "source_file": "2026-12-17_afterhours.md"
 }
