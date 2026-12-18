@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-18T07:48:39-05:00",
-  "count": 146,
+  "updated_at": "2026-12-18T08:48:29-05:00",
+  "count": 147,
   "briefs": [
+    {
+      "date": "2026-12-18",
+      "type": "postdata",
+      "path": "briefs/2026-12-18_postdata.json",
+      "md_path": "briefs/2026-12-18_postdata.md",
+      "generated_at": "2026-12-18T08:48:00-05:00",
+      "summary": "_As of ~8:48 AM ET. ETF pre-market prices: Yahoo Finance 1-min (real-time through 8:47 AM ET). Futures, VIX, yields, and DXY: Yahoo Finance 1-min (~10\u201315 min delayed; last futures bars 8:37 AM, VIX/yi"
+    },
     {
       "date": "2026-12-18",
       "type": "premarket",

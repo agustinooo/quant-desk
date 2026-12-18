@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "type": "postdata",
+  "generated_at": "2026-12-18T08:48:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:48 AM ET. ETF pre-market prices: Yahoo Finance 1-min (real-time through 8:47 AM ET). Futures, VIX, yields, and DXY: Yahoo Finance 1-min (~10–15 min delayed; last futures bars 8:37 AM, VIX/yields 8:32 AM ET). Economic data & headlines: BEA, Statistics Canada, Financial Juice RSS (X shared reads temporarily rate-limited until 8:52 AM ET)._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "NY Fed President John Williams on CNBC (8:35–8:43 AM ET — Hawkish):",
+      "\"Current outlook does imply higher rates\"* (8:37 AM) and *\"Monetary policy needs to be more restrictive to balance activity\"* (8:38 AM).",
+      "\"We are seeing more demand factors hitting inflation; seeing a persistent demand shock\"* (8:35 AM), though *\"easing energy and tariff factors will help cool inflation.\"",
+      "\"AI to raise productivity and the neutral rate\"* (8:39 AM); *\"uncertainty around AI is creating market volatility\"*, still expects strong AI investment in 2027.",
+      "Expects US growth of ~2.5% next year; *\"do not think markets are signaling recession fears.\"",
+      "Semis / Tech (8:25 AM): CNBC reported Nvidia (NVDA) asked neoclouds to report export control violations. Semis drifted slightly heavier since 8:00 AM (MU $803.51, SMH $458.27, NVDA $135.69).",
+      "White House (8:19–8:23 AM): Sr. Adviser Kevin Hassett said the jobs market suggests the US is close to full employment and it is natural for growth to slow some."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Fri Dec 18, 2026 (Quad Witching / Monthly OpEx)\n_As of ~8:48 AM ET. ETF pre-market prices: Yahoo Finance 1-min (real-time through 8:47 AM ET). Futures, VIX, yields, and DXY: Yahoo Finance 1-min (~10–15 min delayed; last futures bars 8:37 AM, VIX/yields 8:32 AM ET). Economic data & headlines: BEA, Statistics Canada, Financial Juice RSS (X shared reads temporarily rate-limited until 8:52 AM ET)._\n\n**Verdict: NOT DRASTIC — no message was sent.** The 8:30 AM releases (wider-than-expected US Q3 Current Account deficit, slightly firmer Canada Retail Sales) and a hawkish CNBC interview from NY Fed President John Williams (8:35–8:43 AM ET) produced only a mild drift lower. Since 8:00 AM ET, **ES is −0.08%, NQ −0.13%, and RTY −0.10%** (real-time **SPY −0.06%, QQQ −0.14%, IWM −0.01%**), all well inside the 0.5% trigger. **No ETF has broken its pre-market high or low**, VIX is flat (+0.01 pt since 8:00 AM), and the 10Y yield ticked up ~1 bp to 4.981%.\n\n---\n\n## 1. 8:30 AM ET Economic Data\n| Time (ET) | Release | Actual | Consensus | Prior | Read |\n|---|---|---|---|---|---|\n| 8:30 AM | **US Q3 Current Account (BEA)** | **−$361.4B** | −$328B to −$339B | −$260.0B (rev from −$246.0B) | Wider deficit (+39.0% q/q, 4.4% of GDP vs 3.2% in Q2), driven by higher goods imports ($1.80T) and softer goods exports ($1.44T). Low intraday equity impact. |\n| 8:30 AM | **Canada Retail Sales m/m (Oct)** | **−1.0%** | −1.4% to −1.5% | +0.7% (rev from +0.8%) | Slightly less weak than feared. |\n| 8:30 AM | **Canada Core Retail Sales m/m (Oct)** | **−0.4%** | −1.1% | +0.9% (rev from +1.0%) | Modest beat vs consensus. |\n\n---\n\n## 2. Breaking Headlines Since 8:00 AM ET\n- **NY Fed President John Williams on CNBC (8:35–8:43 AM ET — Hawkish):**\n  - *\"Current outlook does imply higher rates\"* (8:37 AM) and *\"Monetary policy needs to be more restrictive to balance activity\"* (8:38 AM).\n  - *\"We are seeing more demand factors hitting inflation; seeing a persistent demand shock\"* (8:35 AM), though *\"easing energy and tariff factors will help cool inflation.\"*\n  - *\"AI to raise productivity and the neutral rate\"* (8:39 AM); *\"uncertainty around AI is creating market volatility\"*, still expects strong AI investment in 2027.\n  - Expects US growth of **~2.5%** next year; *\"do not think markets are signaling recession fears.\"*\n- **Semis / Tech (8:25 AM):** CNBC reported **Nvidia (NVDA)** asked neoclouds to report export control violations. Semis drifted slightly heavier since 8:00 AM (**MU** $803.51, **SMH** $458.27, **NVDA** $135.69).\n- **White House (8:19–8:23 AM):** Sr. Adviser Kevin Hassett said the jobs market suggests the US is close to full employment and it is natural for growth to slow some.\n\n---\n\n## 3. Market Reaction & Price-Action Levels\n\n### Futures, Volatility, Yields & FX\n| Instrument | 8:00 AM ET | Last | Chg vs 8:00 AM | Last Print (ET) | Notes |\n|---|---|---|---|---|---|\n| **ES (H7)** | 7,245.50 | **7,239.50** | **−0.08%** | 8:37 AM (delayed) | −0.14% vs 7:37 AM brief (7,249.75); inside Globex range 7,218.50–7,256.75 |\n| **NQ (H7)** | 27,533.25 | **27,498.75** | **−0.13%** | 8:37 AM (delayed) | −0.21% vs 7:37 AM brief (27,556.00); inside Globex range 27,371.00–27,608.75 |\n| **RTY (H7)** | 2,690.10 | **2,687.30** | **−0.10%** | 8:37 AM (delayed) | −0.17% vs 7:37 AM brief (2,691.80); inside Globex range 2,679.40–2,693.80 |\n| **VIX** | 20.74 | **20.75** | **+0.05%** | 8:32 AM (delayed) | Flat vs 8:00 AM (+0.09 pt vs 7:47 AM 20.66); still >20 |\n| **US 10Y (^TNX)** | ~4.971% | **4.981%** | **+1.0 bp** | 8:32 AM (delayed) | Knocking on 5.00% (5Y 4.815%, 30Y 5.377%) |\n| **DXY** | 106.16 | **106.21** | **+0.05%** | 8:37 AM (delayed) | Mildly firmer on Williams |\n\n### ETF Pre-Market Box & Team2Trading Levels (Real-Time as of 8:47 AM ET)\n| ETF | 8:00 AM | Last (8:47 AM) | Chg vs 8:00 | PMH | PML | PDH (Thu) | Status |\n|---|---|---|---|---|---|---|---|\n| **SPY** | 714.92 | **714.51** | **−0.06%** | 716.04 | 713.31 | 719.23 | Inside PM box (post-8:35 low 714.02; $1.20 above PML) |\n| **QQQ** | 663.60 | **662.64** | **−0.14%** | 665.36* | 662.02 | 667.67 | Inside PM box, **leaning near PML** (post-8:35 low 662.49; $0.62 above PML) |\n| **IWM** | 264.91 | **264.88** | **−0.01%** | 265.35 | 264.43 | 264.93 | Inside PM box, **testing Thu PDH (264.93)** as support |\n\n_*Note: Yahoo Finance shows a single zero-volume print at 666.89 at 7:57 AM ET on QQQ; regular traded pre-market high remains **665.36**._\n\n---\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Quant Data remains signed out** (`https://app.quantdata.us/login?redirectTo=%2F`, verified in the box browser at 8:45 AM ET).\n- No live GEX flip, call/put gamma walls, heatmap magnets, or 9,000+ contract options flow readings are available until signed back in.\n\n---\n\n## 5. Updated Game Plan (Information, Not Advice)\n- **Unchanged from the 8:00 AM brief**, with two extra nuances heading into the 9:30 AM open:\n  1. **QQQ is closest to its PML (662.02)** after semi drag + Williams's hawkish rate remarks — watch whether QQQ holds 662.02 or breaks it on a clean 15-minute close after 9:45 AM ET.\n  2. **IWM (264.88) is right on its Thursday PDH (264.93)** — holding PDH keeps small caps as the relative-strength leader; losing PML (264.43) invalidates the breakout.\n- **Upcoming catalysts today (ET):** **10:00 AM** Revised UoM Consumer Sentiment (est 55.8) & Inflation Expectations (prior 3.5%) + CB Leading Index; **11:00 AM** Fed Vice Chair Bowman (Supervision & Regulation panel).\n- **Risk framing:** Record **$7.6T Quad Witching OpEx**, VIX >20, 10Y near 5.00%, and hawkish Williams commentary argue for strict patience — stay out of the PMH–PML chop box, wait for a 15-minute candle close after 9:45 AM ET, and keep Friday/OpEx sizing light.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-18_postdata.md"
+}
