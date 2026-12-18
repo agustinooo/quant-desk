@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-17T17:07:55-05:00",
-  "count": 145,
+  "updated_at": "2026-12-18T07:48:39-05:00",
+  "count": 146,
   "briefs": [
+    {
+      "date": "2026-12-18",
+      "type": "premarket",
+      "path": "briefs/2026-12-18_premarket.json",
+      "md_path": "briefs/2026-12-18_premarket.md",
+      "generated_at": "2026-12-18T07:47:00-05:00",
+      "summary": "_As of ~7:47 AM ET. ETF pre-market and prior-day data: Yahoo Finance 1-min (last prints 7:43\u20137:46 AM ET). Futures: Yahoo Finance 1-min (~10 min delayed, last prints 7:36\u20137:37 AM ET). ES/NQ/RTY equival"
+    },
     {
       "date": "2026-12-17",
       "type": "afterhours",
