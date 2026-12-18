@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-18T16:27:45-05:00",
-  "count": 148,
+  "updated_at": "2026-12-18T17:16:28-05:00",
+  "count": 149,
   "briefs": [
+    {
+      "date": "2026-12-18",
+      "type": "afterhours",
+      "path": "briefs/2026-12-18_afterhours.json",
+      "md_path": "briefs/2026-12-18_afterhours.md",
+      "generated_at": "2026-12-18T17:00:00-05:00",
+      "summary": "_Sources: Yahoo Finance 1-min bars (CME futures final print 4:59 PM ET before weekend close; ETFs/equities 5:12\u20135:15 PM ET); Financial Juice, FirstSquawk, @DeItaone, @unusual_whales, and @zerohedge on"
+    },
     {
       "date": "2026-12-18",
       "type": "close",

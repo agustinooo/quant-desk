@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "type": "afterhours",
-  "generated_at": "2026-12-17T17:00:00-05:00",
+  "generated_at": "2026-12-18T17:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04–5:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00–5:08 PM ET); MU/NKE releases via X; levels from the 4:00 PM close recap._",
+  "summary": "_Sources: Yahoo Finance 1-min bars (CME futures final print 4:59 PM ET before weekend close; ETFs/equities 5:12–5:15 PM ET); Financial Juice, FirstSquawk, @DeItaone, @unusual_whales, and @zerohedge on X (4:00–5:15 PM ET); Monday levels from the 4:00 PM close recap._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 717.5,
+      "spot": 727.22,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 664.22,
+      "spot": 677.6,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 264.76,
+      "spot": 266.81,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,18 +98,16 @@
   "macro": {
     "calendar": null,
     "earnings": [
-      "MU (Micron) — beat and raise, sell-the-news fade (−5.20% AH to $817.66):",
-      "Record FQ1 FY27: adj. EPS $39.93 vs $38.38–38.44 est, adj. revenue $63.61B vs $62.16B est, adj. GM 87.0% vs 86.4% est, RPO ~$172B.",
-      "FQ2 guide: $66.5–69.5B revenue (mid $68.0B vs ~$67.4B est), EPS $42.50–44.50 (vs $42.25 est), plus a +$36B buyback authorization.",
-      "Call highlights: 2027 HBM supply is fully sold out with pricing/volumes finalized; first custom HBM5 program announced; HBM TAM seen tripling YoY in CY27 toward $200B. Offsetting that: declining PC/consumer demand, export-control/financing risks, and heavy FY27 capex (~$24B in 1H, 2H higher).",
-      "vs implied move: at −5.20%, MU is inside its ~±6.8%–7.1% options-implied move (~$58–60 Dec 18 ATM straddle) after rallying +7.7% today (+16% in two days). Still, the semi sympathy drag pushed NQ past −0.5%.",
-      "NKE (Nike) — −2.19% AH to $33.31: Q2 FY27 rev $11.02B (−11% YoY, vs $11.11–11.12B est), EPS $0.37 (vs $0.36 est, $0.53 YoY), GM 40.8% (vs 40.6% YoY), inventory $7.5B (vs $7.43B est). Not index-moving."
+      "None of index significance. Typical quiet Friday after-hours slate — no mega-cap or major semiconductor reports. Small-cap UROY (only name on the calendar) traded flat at $2.29 (4:22 PM ET, 0.00% vs close)."
     ],
     "headlines": [
-      "Middle East: Saudi civil defense warned of a possible threat in the Najran province (Financial Juice, 5:03 PM). No oil reaction so far.",
-      "Tech / AI: Reddit's data licensing agreement with Google entered its final 120-day period (DeItaone, 4:34 PM). FTC and DOJ moved to clarify reporting rules for \"significant technology and talent transfers\" (FJ, 4:46 PM).",
-      "Energy: US Energy Department proposed phasing out the ALARA radiation protection rule for nuclear workers (DeItaone, 5:03 PM).",
-      "Macro: NZ Nov trade deficit narrowed to −NZ$1.34B (prev −2.77B); food prices +0.5% m/m. No Fed or tariff shock headlines in the window."
+      "Trump–South Korea working visit (4:16–4:48 PM ET, Financial Juice / FirstSquawk / @DeItaone):",
+      "Iran / Oil: Trump said the US wants *\"to finish the Iran job\"* and claimed *\"in another two weeks Iran will have no oil\"* (4:29–4:39 PM). WTI ticked just +0.16% into the 5:00 PM futures close.",
+      "Trade / South Korea: Pressed on eliminating trade deficits and threatened to withdraw US troops from South Korea if trade issues remain unresolved (*\"If we can't work something out, we'll have to leave the ROK\"*); President Lee said Seoul aims to raise defense spending to 3.5% of GDP (4:24–4:46 PM).",
+      "China / Taiwan / AI: Ahead of the Jan. 10 China trade truce deadline, said the US is seeking concessions; remarked that *\"chips made in Taiwan, you know, they're made in China\"* (4:37 PM), noted he speaks with Nvidia CEO Jensen Huang *\"through representatives\"* (4:36–4:39 PM), and floated bipartisan US–China AI guardrails (4:23–4:25 PM).",
+      "Semis / NVDA oversight (4:32–4:36 PM ET, Financial Juice / FirstSquawk): Senate Banking Chair asked Justice, Treasury, State, and CIA to preserve Nvidia and Megaspeed records following today's Bloomberg AI-chip blacklist report. NVDA eased just −0.18% after hours.",
+      "Tech / AI & Autos: WSJ reported OpenAI is reversing its summer safety shake-up after researcher clashes (4:35 PM, Financial Juice). Bloomberg reported Stellantis plans to raise US vehicle prices as AI demand drives chip costs higher (5:08 PM, @zerohedge).",
+      "Fed / Credit: No Fed, credit, or macro shock headlines after the close."
     ],
     "cross_asset": {
       "vix": null,
@@ -121,7 +119,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# After-Hours Check: Thu Dec 17, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance 1-min bars (futures last print 4:57 PM ET, ~10m delayed; ETFs/equities 5:04–5:07 PM ET); Financial Juice / DeItaone / FirstSquawk / LiveSquawk on X (4:00–5:08 PM ET); MU/NKE releases via X; levels from the 4:00 PM close recap._\n\n**Verdict: alert sent — NQ crossed the −0.5% after-hours threshold (−0.57%) on Micron sell-the-news semi drag.** MU beat and raised on a record quarter, but fell −5.2% after hours (still inside its ~±6.8%–7.1% implied move), pulling SMH (−1.6%) and NVDA (−1.2%) lower. ES (−0.25%) and RTY (−0.05%) are holding up much better.\n\n## Futures & ETFs vs the close\n| | 3:59 PM bar | Recap (4:09 PM) | Last (4:57–5:07 PM) | Chg vs 3:59 |\n|---|---|---|---|---|\n| **NQ (H7)** | 27,697.50 | 27,610.75 | **27,539.50** (4:57) | **−158.00 (−0.57%)** |\n| **ES (H7)** | 7,267.75 | 7,260.00 | **7,249.25** (4:57) | −18.50 (−0.25%) |\n| **RTY (H7)** | 2,690.20 | — | **2,688.90** (4:57) | −1.30 (−0.05%) |\n\n- **After hours vs cash close:** **QQQ** 664.22 (−0.47% vs 667.39 official close; −0.50% vs 667.55 3:59 bar), **SPY** 717.50 (−0.22% vs 719.05), **IWM** 264.76 (−0.04% vs 264.86).\n- **Semis / Oil:** **SMH** 460.50 (−1.62%), **NVDA** 136.29 (−1.20%), **WTI (CL=F)** $80.63 (+0.02% vs 3:59 PM $80.61; settled $81.51).\n\n## Earnings after the close\n- **MU (Micron) — beat and raise, sell-the-news fade (−5.20% AH to $817.66):**\n  - Record FQ1 FY27: adj. EPS **$39.93 vs $38.38–38.44 est**, adj. revenue **$63.61B vs $62.16B est**, adj. GM **87.0% vs 86.4% est**, RPO ~$172B.\n  - FQ2 guide: $66.5–69.5B revenue (mid $68.0B vs ~$67.4B est), EPS $42.50–44.50 (vs $42.25 est), plus a +$36B buyback authorization.\n  - Call highlights: 2027 HBM supply is fully sold out with pricing/volumes finalized; first custom HBM5 program announced; HBM TAM seen tripling YoY in CY27 toward $200B. Offsetting that: declining PC/consumer demand, export-control/financing risks, and heavy FY27 capex (~$24B in 1H, 2H higher).\n  - **vs implied move:** at −5.20%, MU is **inside** its ~±6.8%–7.1% options-implied move (~$58–60 Dec 18 ATM straddle) after rallying +7.7% today (+16% in two days). Still, the semi sympathy drag pushed NQ past −0.5%.\n- **NKE (Nike) — −2.19% AH to $33.31:** Q2 FY27 rev $11.02B (−11% YoY, vs $11.11–11.12B est), EPS $0.37 (vs $0.36 est, $0.53 YoY), GM 40.8% (vs 40.6% YoY), inventory $7.5B (vs $7.43B est). Not index-moving.\n\n## Headlines (4:00–5:08 PM ET)\n- **Middle East:** Saudi civil defense warned of a possible threat in the Najran province (Financial Juice, 5:03 PM). No oil reaction so far.\n- **Tech / AI:** Reddit's data licensing agreement with Google entered its final 120-day period (DeItaone, 4:34 PM). FTC and DOJ moved to clarify reporting rules for \"significant technology and talent transfers\" (FJ, 4:46 PM).\n- **Energy:** US Energy Department proposed phasing out the ALARA radiation protection rule for nuclear workers (DeItaone, 5:03 PM).\n- **Macro:** NZ Nov trade deficit narrowed to −NZ$1.34B (prev −2.77B); food prices +0.5% m/m. No Fed or tariff shock headlines in the window.\n\n## What this means for tomorrow's levels (Fri Dec 18 — Quad Witching / Opex)\n- Today's closes were right at the highs, so this pullback puts **new PDH back overhead as the first resistance test** if it holds into the open:\n  - **NQ / QQQ:** NQ 27,539.50 is 172.5 pts below new PDH (**27,712.00**); QQQ 664.22 is $3.45 below PDH (**667.67**) and still above its **2-min 200 EMA stack-flip line (661.77)**, with the 652–654.7 breakout zone below.\n  - **ES / SPY:** ES 7,249.25 (−20.75 vs PDH **7,270.00**); SPY 717.50 (−$1.73 vs PDH **719.23**), holding well above the **2-min 200 EMA (714.45)** and morning break zone (711.6–712.9).\n  - **RTY / IWM:** flat (2,688.90 / 264.76), still sitting right at PDH (**2,691.00 / 264.93**); 2-min 200 EMA at 263.59.\n- **Overnight watch:** **BoJ rate decision tonight at 10:30 PM ET** (hike to 1.50% expected), MU/semi follow-through, and **quad witching / monthly opex** tomorrow morning.\n",
+  "markdown": "# After-Hours Check: Fri Dec 18, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance 1-min bars (CME futures final print 4:59 PM ET before weekend close; ETFs/equities 5:12–5:15 PM ET); Financial Juice, FirstSquawk, @DeItaone, @unusual_whales, and @zerohedge on X (4:00–5:15 PM ET); Monday levels from the 4:00 PM close recap._\n\n**Verdict: quiet — no alert sent.** CME futures closed virtually flat into the 5:00 PM ET Friday close (ES −0.03%, NQ −0.01%, RTY 0.00% vs 3:59 PM; SPY −0.02%, QQQ −0.04%, IWM 0.00% vs cash close). No index-moving after-close earnings, and post-close headlines from Trump's Florida remarks and a Senate Banking preservation request on Nvidia/Megaspeed drew minimal price reaction.\n\n## Futures & ETFs vs the close\n| | 3:59 PM bar | Recap (4:00 PM) | Last (4:59–5:15 PM) | Chg vs 3:59 | Chg vs 4:00 Recap |\n|---|---|---|---|---|---|\n| **ES (H7)** | 7,375.00 | 7,373.00 | **7,373.00** (4:59 PM) | −2.00 (−0.03%) | 0.00 (0.00%) |\n| **NQ (H7)** | 28,130.00 | 28,115.50 | **28,126.00** (4:59 PM) | −4.00 (−0.01%) | +10.50 (+0.04%) |\n| **RTY (H7)** | 2,709.00 | 2,708.30 | **2,709.10** (4:59 PM) | +0.10 (0.00%) | +0.80 (+0.03%) |\n\n- **After hours vs cash close:** **SPY** 727.22 (−0.02% vs 727.39 official close), **QQQ** 677.60 (−0.04% vs 677.90), **IWM** 266.81 (0.00% vs 266.81).\n- **Semis / Oil:** **SMH** 470.45 (−0.03% vs 470.61), **NVDA** 140.97 (−0.18% vs 141.22), **MU** 802.96 (−0.42% vs 806.37), **WTI (CL=F)** $81.05 at 4:59 PM (+$0.13 / +0.16% vs 3:59 PM $80.92).\n\n## Earnings after the close\n- **None of index significance.** Typical quiet Friday after-hours slate — no mega-cap or major semiconductor reports. Small-cap **UROY** (only name on the calendar) traded flat at **$2.29** (4:22 PM ET, 0.00% vs close).\n\n## Headlines (4:00–5:15 PM ET)\n- **Trump–South Korea working visit (4:16–4:48 PM ET, Financial Juice / FirstSquawk / @DeItaone):**\n  - **Iran / Oil:** Trump said the US wants *\"to finish the Iran job\"* and claimed *\"in another two weeks Iran will have no oil\"* (4:29–4:39 PM). WTI ticked just +0.16% into the 5:00 PM futures close.\n  - **Trade / South Korea:** Pressed on eliminating trade deficits and threatened to withdraw US troops from South Korea if trade issues remain unresolved (*\"If we can't work something out, we'll have to leave the ROK\"*); President Lee said Seoul aims to raise defense spending to 3.5% of GDP (4:24–4:46 PM).\n  - **China / Taiwan / AI:** Ahead of the **Jan. 10 China trade truce deadline**, said the US is seeking concessions; remarked that *\"chips made in Taiwan, you know, they're made in China\"* (4:37 PM), noted he speaks with Nvidia CEO Jensen Huang *\"through representatives\"* (4:36–4:39 PM), and floated bipartisan US–China AI guardrails (4:23–4:25 PM).\n- **Semis / NVDA oversight (4:32–4:36 PM ET, Financial Juice / FirstSquawk):** Senate Banking Chair asked Justice, Treasury, State, and CIA to preserve **Nvidia and Megaspeed** records following today's Bloomberg AI-chip blacklist report. **NVDA** eased just −0.18% after hours.\n- **Tech / AI & Autos:** WSJ reported **OpenAI** is reversing its summer safety shake-up after researcher clashes (4:35 PM, Financial Juice). Bloomberg reported **Stellantis** plans to raise US vehicle prices as AI demand drives chip costs higher (5:08 PM, @zerohedge).\n- **Fed / Credit:** No Fed, credit, or macro shock headlines after the close.\n\n## What this means for Monday's levels (Mon Dec 21 — Post-OpEx Reset)\nNothing after hours alters the levels from the 4:00 PM close recap; weekend headline risk centers on Iran/Strait of Hormuz shipping and any follow-through on US–China/South Korea trade comments ahead of Sunday 6:00 PM ET Globex open:\n- **SPY / ES:** **PDH 728.45 / 7,383.75** sits just above Friday's close (727.39 / 7,373.00), with the Dec 9 rejection at **727.64** as immediate overhead and **725.58** / **2m 200 EMA (724.16)** as first support; **PDL 714.70 / 7,242.25**.\n- **QQQ / NQ:** Closed right at **PDH 677.90** (NQ **28,153.25**); **675.47**, **672.80**, and the **2m 200 EMA (673.03)** flip to support on any pullback; **PDL 663.34 / 27,519.25**.\n- **IWM / RTY:** Closed at **266.80 / 2,708.30** — **267.80–268.25** (RTY **2,723.20**) overhead, **2m 200 EMA (266.44)** and **266.02–266.39** just below; **PDL 263.77 / 2,677.80**.\n- **Week-ahead note:** Christmas-shortened week (Thu Dec 24 early 1:00 PM ET equity close; Fri Dec 25 closed). Light Monday (**8:30 AM ET Chicago Fed National Activity Index**), with **Nov PCE / Core PCE, Durable Goods & Q3 Final GDP** on **Wed Dec 23 (8:30 AM ET)**. Quant Data remains signed out — signing back in before Monday morning will allow fresh post-$7.6T-OpEx GEX walls and flip levels to load.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-17_afterhours.md"
+  "source_file": "2026-12-18_afterhours.md"
 }
