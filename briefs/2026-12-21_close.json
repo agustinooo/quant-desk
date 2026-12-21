@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "type": "close",
+  "generated_at": "2026-12-21T16:17:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~4:17 PM ET. ETF RTH close & 1-min/15-min data: Yahoo Finance (official 4:00 PM ET closes). Futures: Yahoo Finance 5-min (~4:00–4:06 PM ET prints, % change vs Fri Dec 18 March-contract closes). Yields, VIX, DXY, WTI, Gold: CNBC / Yahoo Finance (~4:05–4:17 PM ET)._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Close Recap: Mon Dec 21, 2026 (Post-OpEx / Christmas Week)\n_As of ~4:17 PM ET. ETF RTH close & 1-min/15-min data: Yahoo Finance (official 4:00 PM ET closes). Futures: Yahoo Finance 5-min (~4:00–4:06 PM ET prints, % change vs Fri Dec 18 March-contract closes). Yields, VIX, DXY, WTI, Gold: CNBC / Yahoo Finance (~4:05–4:17 PM ET)._\n\n## 1. Session Close & Range\nFourth straight green session to kick off the holiday-shortened Christmas week (S&P 500 **7,349.16, +0.66%**; Nasdaq Composite **25,017.28, +0.52%**; Dow **49,799.83, +0.45%**; Russell 2000 **2,695.67, +0.32%**). **SPY** led while **QQQ** finished flat after an opening flush and late-day reclaim, weighed down by Nasdaq-100 debutant Anthropic (-11%) and a fade in NVDA.\n\n| Instrument | Close / 4:00 PM ET | % Chg vs Fri | RTH High (ET) | RTH Low (ET) | Full Session H / L |\n|---|---:|---:|---:|---:|---|\n| **SPY** | **731.48** | **+0.56%** | 733.45 (9:32 AM) | 728.35 (12:14 PM) | 733.45 / 728.35 |\n| **QQQ** | **677.99** | **+0.01%** | 681.60 (9:32 AM) | 672.93 (10:08 AM) | 681.60 / 672.93 |\n| **IWM** | **267.60** | **+0.30%** | 268.35 (9:33 AM) | 265.83 (10:10 AM) | 268.35 / 265.83 |\n| **ES=F** | **7,419.50** _(4:06 PM: 7,418.50)_ | **+0.63%** | 7,434.50 | 7,383.00 | 7,434.50 / 7,354.50 |\n| **NQ=F** | **28,179.00** _(4:06 PM: 28,176.75)_ | **+0.21%** | 28,332.50 | 27,972.50 | 28,342.25 / 27,972.50 |\n| **RTY=F** | **2,718.70** _(4:06 PM: 2,718.30)_ | **+0.40%** | 2,723.60 | 2,698.50 | 2,723.60 / 2,698.50 |\n\n---\n\n## 2. Morning Brief Levels Scorecard (@Team2Trading 15m Closes)\n- **SPY (Morning levels: PDH 728.45 | PML 729.75 | PMH 731.55 / 731.75):**\n  - **PDH (728.45) HELD to the dime:** Midday LOD tagged **728.35** (12:14 PM) with **zero 15m closes below 728.45** (lowest 15m close was 12:00 PM at **728.56**). All 26 RTH 15m candles closed above PDH.\n  - **PMH (731.55/731.75) rejected at the open, briefly cleared mid-morning, then capped the close:** Opening push hit **733.45** (9:32 AM) before reversing back into the PM range (9:30 close 730.34). Three mid-morning 15m closes above 731.55 (10:30–11:00 AM, peaking at 732.24) rolled back under PML (729.75) to test PDH before grinding back to close **731.48** right at PMH.\n  - **EOD 2m EMA stack:** **Bullish** — 13 (731.43) > 48 (731.01) > 200 (730.64).\n- **QQQ (Morning levels: PDH 677.88 | PML 678.51 | PMH 681.88 | Zone below: 673.62):**\n  - **Textbook level-to-level move:** Opened above PDH (679.91), rejected **681.60** (9:32 AM, just below PMH 681.88 / @Team2Trading's 681.70 resistance), and broke **below both PML (678.51) and PDH (677.88)** on the opening 15m close (**9:30 AM close 676.79**).\n  - That break ran straight to the morning brief's untested 15m zone at **673.62** (LOD **672.93** at 10:08 AM; midday flag-break retest printed a 12:00 PM 15m close at **673.72**). @Team2Trading highlighted catching that exact PDH-rejection → 673.62 move twice.\n  - **Late-day reclaim:** Spent 25 of 26 15m bars below PDH before squeezing on the final 3:45–4:00 PM bar to close at **677.99** (15m close 678.00), barely reclaiming PDH.\n  - **EOD 2m EMA stack:** **Turning bullish** — 13 (676.98) > 200 (676.55) ≈ 48 (676.52).\n- **IWM (Morning levels: PDH 268.25 | PMH 267.71 / 267.97 | PML 267.01 | Zone below: 266.39):**\n  - **PDH (268.25) rejected:** Brief 9:33 AM wick to **268.35** failed immediately — **zero 15m closes above PMH or PDH**.\n  - **PML (267.01) broke at 9:45 AM (close 266.80)** down into the **266.39** untested 15m zone (LOD **265.83** at 10:10 AM), then reclaimed 267.01 at 10:30 AM and chopped inside the pre-market range to close **267.60**.\n  - **EOD 2m EMA stack:** **Flat/pinned** — 13 (267.38) ≈ 48 (267.36) ≈ 200 (267.30).\n\n---\n\n## 3. Main Drivers (Sourced)\n- **Tech / AI Divergence (DeItaone, FirstSquawk, FinancialJuice, CNBC):**\n  - **Drag on QQQ:** **Anthropic (ANT)** plunged as much as **-11%** on its first day in the Nasdaq-100 (DeItaone). **NVDA** faded from an intraday high of $145.93 to barely green (~$141.35) after NYT reported CEO Jensen Huang told staff \"I let you down\" in an end-of-year note promising stricter oversight to protect AI tech, plus Michael Burry disclosing late afternoon he sold his NVDA call options and holds no position (FirstSquawk). The Information also flagged a DeepSeek model cybersecurity evaluation (3:06 PM).\n  - **Leaders lifting SPY/Dow:** **GOOGL** rallied on Google's Gemini Helium momentum (giving back part of its ~4% morning pop), **MSFT** rose ~1.5%, and **GM (+7.4%)** jumped on joining the Nasdaq-100. After the close, OpenAI announced two cyber-focused Daybreak models (GPT-6.2 Cyber) and a 190k sq ft Manhattan lease; Meta launched its Muse Network for AI agents (FirstSquawk).\n- **Economic Data & Treasury Auctions (FinancialJuice, FirstSquawk):**\n  - **8:30 AM US Chicago Fed National Activity Index (Nov):** **-0.15** vs -0.02 est. (prior revised to 0.00) — low-impact miss, muted reaction.\n  - **11:30 AM T-Bill Auctions:** 13-week ($95B) cleared at **4.345%** (2.82x BTC); 26-week ($82B) cleared at **4.500%** (2.69x BTC).\n  - **4:00 PM / 4:10 PM Post-Close Policy:** Treasury reported **$448.5B** in remaining borrowing capacity under the $41.1T debt limit as of Dec 18; the **Fed** announced it will maintain large banks' additional capital requirements at 2026 levels through 2027 (FirstSquawk).\n- **Geopolitics & Energy (Axios, FinancialJuice, FirstSquawk):**\n  - **Middle East:** US forces carried out a strike in Iraq targeting Iranian elements (Axios, 12:44 PM ET), alongside earlier reports of a tanker struck north of Oman and a security-related blast near Tehran. Israeli PM Eisenkot said Iran will be the main topic in his White House meeting with Trump tomorrow. Crude stayed bid over $81.75.\n\n---\n\n## 4. Macro Dashboard\n- **VIX:** **17.00** (-0.39 / -2.24% vs Fri 17.39; range 16.85–17.94) — steady post-OpEx vol compression.\n- **US Treasury Yields (CNBC ~4:17 PM ET):**\n  - **US 10Y:** **5.018%** (+3.9 bps vs Fri 4.979%; range 4.971%–5.032%) — **closed above the 5.00% threshold.**\n  - **US 2Y:** **4.862%** (+4.5 bps; range 4.805%–4.865%) | **US 30Y:** **5.402%** (+2.9 bps; high 5.420%).\n- **US Dollar (DXY):** **106.20** (-0.09% vs Fri 106.29; range 106.05–106.43) — flat.\n- **WTI Crude (CL=F):** **$81.76** (+1.33% vs Fri $80.69; range $80.19–$81.97; CNBC @CL.1 $82.02) — firm on Middle East escalation.\n- **Gold (GC=F):** **$3,635.90** (-1.14% vs Fri $3,677.90) | **BTC-USD:** **$44,875** (-3.30%).\n\n---\n\n## 5. Dealer Positioning & Options Flow (Quant Data)\n**⚠️ Quant Data is signed out.** Checking `https://app.quantdata.us` right after the close redirected straight to `https://app.quantdata.us/login?redirectTo=%2F` (5th straight session signed out).\n- **Action needed:** Please sign back in to Quant Data in the box browser so tomorrow's pre-market brief and close recaps can pull live GEX, gamma flip levels, call/put walls, and 9,000+ contract flow.\n- Because it is signed out, there is **no EOD net GEX, gamma flip, gamma walls, or 9,000+ contract order flow data** for today's session. The \"contract flow\" My Page was not touched (saved Session Date remains May 29, 2026).\n\n---\n\n## 6. Tonight & Next Session (Tue Dec 22, 2026)\n- **Tonight (Mon Dec 21 AMC) Earnings:** No index-moving names — only small-cap **RF Industries (RFIL, est. $0.18)**.\n- **Tomorrow (Tue Dec 22) Catalysts (ET):**\n  - **Earnings:** **Paychex (PAYX)** BMO; **KB Home (KBH)** AMC (the only two $2B+ companies reporting all week).\n  - **10:00 AM ET:** **CB Consumer Confidence** (Dec, est. 101.6 vs prior 103.3).\n  - **1:00 PM ET:** **$13B 20-Year Bond Auction** — key rate test with US 10Y now sitting above **5.00%**.\n  - **Geopolitics:** Trump–Eisenkot White House meeting on Iran and Gaza.\n  - **Ahead this week:** **Wed Dec 23 at 8:30 AM ET — US GDP + Core PCE** (main macro event of the week); early **1:00 PM ET** close Thu Dec 24; closed Fri Dec 25.\n\n### Tuesday Key Levels (Today's H/L Become Tomorrow's PDH/PDL)\n- **SPY:** **PDH 733.45** | **PDL 728.35** | Close 731.48 _(ES RTH H **7,434.50** / L **7,383.00**; Globex L 7,354.50)_\n- **QQQ:** **PDH 681.60** | **PDL 672.93** | Close 677.99 _(NQ RTH H **28,332.50** / L **27,972.50**; Globex H 28,342.25)_\n- **IWM:** **PDH 268.35** | **PDL 265.83** | Close 267.60 _(RTY H **2,723.60** / L **2,698.50**)_\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-21_close.md"
+}
