@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "type": "afterhours",
-  "generated_at": "2026-12-18T17:00:00-05:00",
+  "generated_at": "2026-12-21T17:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_Sources: Yahoo Finance 1-min bars (CME futures final print 4:59 PM ET before weekend close; ETFs/equities 5:12–5:15 PM ET); Financial Juice, FirstSquawk, @DeItaone, @unusual_whales, and @zerohedge on X (4:00–5:15 PM ET); Monday levels from the 4:00 PM close recap._",
+  "summary": "_Sources: Yahoo Finance 1-min bars (CME futures pre-halt prints 4:57 PM ET; ETFs/equities 5:02–5:08 PM ET); FirstSquawk, @DeItaone, @zerohedge, @SeekingAlpha, and @Benzinga on X (4:00–5:08 PM ET); AP News & newsfilter.io; Tuesday levels from the 4:00 PM close recap._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 727.22,
+      "spot": 731.68,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 677.6,
+      "spot": 677.52,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 266.81,
+      "spot": 267.67,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -97,18 +97,8 @@
   "big_flow": [],
   "macro": {
     "calendar": null,
-    "earnings": [
-      "None of index significance. Typical quiet Friday after-hours slate — no mega-cap or major semiconductor reports. Small-cap UROY (only name on the calendar) traded flat at $2.29 (4:22 PM ET, 0.00% vs close)."
-    ],
-    "headlines": [
-      "Trump–South Korea working visit (4:16–4:48 PM ET, Financial Juice / FirstSquawk / @DeItaone):",
-      "Iran / Oil: Trump said the US wants *\"to finish the Iran job\"* and claimed *\"in another two weeks Iran will have no oil\"* (4:29–4:39 PM). WTI ticked just +0.16% into the 5:00 PM futures close.",
-      "Trade / South Korea: Pressed on eliminating trade deficits and threatened to withdraw US troops from South Korea if trade issues remain unresolved (*\"If we can't work something out, we'll have to leave the ROK\"*); President Lee said Seoul aims to raise defense spending to 3.5% of GDP (4:24–4:46 PM).",
-      "China / Taiwan / AI: Ahead of the Jan. 10 China trade truce deadline, said the US is seeking concessions; remarked that *\"chips made in Taiwan, you know, they're made in China\"* (4:37 PM), noted he speaks with Nvidia CEO Jensen Huang *\"through representatives\"* (4:36–4:39 PM), and floated bipartisan US–China AI guardrails (4:23–4:25 PM).",
-      "Semis / NVDA oversight (4:32–4:36 PM ET, Financial Juice / FirstSquawk): Senate Banking Chair asked Justice, Treasury, State, and CIA to preserve Nvidia and Megaspeed records following today's Bloomberg AI-chip blacklist report. NVDA eased just −0.18% after hours.",
-      "Tech / AI & Autos: WSJ reported OpenAI is reversing its summer safety shake-up after researcher clashes (4:35 PM, Financial Juice). Bloomberg reported Stellantis plans to raise US vehicle prices as AI demand drives chip costs higher (5:08 PM, @zerohedge).",
-      "Fed / Credit: No Fed, credit, or macro shock headlines after the close."
-    ],
+    "earnings": null,
+    "headlines": null,
     "cross_asset": {
       "vix": null,
       "us10y": null,
@@ -119,7 +109,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# After-Hours Check: Fri Dec 18, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance 1-min bars (CME futures final print 4:59 PM ET before weekend close; ETFs/equities 5:12–5:15 PM ET); Financial Juice, FirstSquawk, @DeItaone, @unusual_whales, and @zerohedge on X (4:00–5:15 PM ET); Monday levels from the 4:00 PM close recap._\n\n**Verdict: quiet — no alert sent.** CME futures closed virtually flat into the 5:00 PM ET Friday close (ES −0.03%, NQ −0.01%, RTY 0.00% vs 3:59 PM; SPY −0.02%, QQQ −0.04%, IWM 0.00% vs cash close). No index-moving after-close earnings, and post-close headlines from Trump's Florida remarks and a Senate Banking preservation request on Nvidia/Megaspeed drew minimal price reaction.\n\n## Futures & ETFs vs the close\n| | 3:59 PM bar | Recap (4:00 PM) | Last (4:59–5:15 PM) | Chg vs 3:59 | Chg vs 4:00 Recap |\n|---|---|---|---|---|---|\n| **ES (H7)** | 7,375.00 | 7,373.00 | **7,373.00** (4:59 PM) | −2.00 (−0.03%) | 0.00 (0.00%) |\n| **NQ (H7)** | 28,130.00 | 28,115.50 | **28,126.00** (4:59 PM) | −4.00 (−0.01%) | +10.50 (+0.04%) |\n| **RTY (H7)** | 2,709.00 | 2,708.30 | **2,709.10** (4:59 PM) | +0.10 (0.00%) | +0.80 (+0.03%) |\n\n- **After hours vs cash close:** **SPY** 727.22 (−0.02% vs 727.39 official close), **QQQ** 677.60 (−0.04% vs 677.90), **IWM** 266.81 (0.00% vs 266.81).\n- **Semis / Oil:** **SMH** 470.45 (−0.03% vs 470.61), **NVDA** 140.97 (−0.18% vs 141.22), **MU** 802.96 (−0.42% vs 806.37), **WTI (CL=F)** $81.05 at 4:59 PM (+$0.13 / +0.16% vs 3:59 PM $80.92).\n\n## Earnings after the close\n- **None of index significance.** Typical quiet Friday after-hours slate — no mega-cap or major semiconductor reports. Small-cap **UROY** (only name on the calendar) traded flat at **$2.29** (4:22 PM ET, 0.00% vs close).\n\n## Headlines (4:00–5:15 PM ET)\n- **Trump–South Korea working visit (4:16–4:48 PM ET, Financial Juice / FirstSquawk / @DeItaone):**\n  - **Iran / Oil:** Trump said the US wants *\"to finish the Iran job\"* and claimed *\"in another two weeks Iran will have no oil\"* (4:29–4:39 PM). WTI ticked just +0.16% into the 5:00 PM futures close.\n  - **Trade / South Korea:** Pressed on eliminating trade deficits and threatened to withdraw US troops from South Korea if trade issues remain unresolved (*\"If we can't work something out, we'll have to leave the ROK\"*); President Lee said Seoul aims to raise defense spending to 3.5% of GDP (4:24–4:46 PM).\n  - **China / Taiwan / AI:** Ahead of the **Jan. 10 China trade truce deadline**, said the US is seeking concessions; remarked that *\"chips made in Taiwan, you know, they're made in China\"* (4:37 PM), noted he speaks with Nvidia CEO Jensen Huang *\"through representatives\"* (4:36–4:39 PM), and floated bipartisan US–China AI guardrails (4:23–4:25 PM).\n- **Semis / NVDA oversight (4:32–4:36 PM ET, Financial Juice / FirstSquawk):** Senate Banking Chair asked Justice, Treasury, State, and CIA to preserve **Nvidia and Megaspeed** records following today's Bloomberg AI-chip blacklist report. **NVDA** eased just −0.18% after hours.\n- **Tech / AI & Autos:** WSJ reported **OpenAI** is reversing its summer safety shake-up after researcher clashes (4:35 PM, Financial Juice). Bloomberg reported **Stellantis** plans to raise US vehicle prices as AI demand drives chip costs higher (5:08 PM, @zerohedge).\n- **Fed / Credit:** No Fed, credit, or macro shock headlines after the close.\n\n## What this means for Monday's levels (Mon Dec 21 — Post-OpEx Reset)\nNothing after hours alters the levels from the 4:00 PM close recap; weekend headline risk centers on Iran/Strait of Hormuz shipping and any follow-through on US–China/South Korea trade comments ahead of Sunday 6:00 PM ET Globex open:\n- **SPY / ES:** **PDH 728.45 / 7,383.75** sits just above Friday's close (727.39 / 7,373.00), with the Dec 9 rejection at **727.64** as immediate overhead and **725.58** / **2m 200 EMA (724.16)** as first support; **PDL 714.70 / 7,242.25**.\n- **QQQ / NQ:** Closed right at **PDH 677.90** (NQ **28,153.25**); **675.47**, **672.80**, and the **2m 200 EMA (673.03)** flip to support on any pullback; **PDL 663.34 / 27,519.25**.\n- **IWM / RTY:** Closed at **266.80 / 2,708.30** — **267.80–268.25** (RTY **2,723.20**) overhead, **2m 200 EMA (266.44)** and **266.02–266.39** just below; **PDL 263.77 / 2,677.80**.\n- **Week-ahead note:** Christmas-shortened week (Thu Dec 24 early 1:00 PM ET equity close; Fri Dec 25 closed). Light Monday (**8:30 AM ET Chicago Fed National Activity Index**), with **Nov PCE / Core PCE, Durable Goods & Q3 Final GDP** on **Wed Dec 23 (8:30 AM ET)**. Quant Data remains signed out — signing back in before Monday morning will allow fresh post-$7.6T-OpEx GEX walls and flip levels to load.\n",
+  "markdown": "# After-Hours Check: Mon Dec 21, 2026 (5:00 PM ET)\n_Sources: Yahoo Finance 1-min bars (CME futures pre-halt prints 4:57 PM ET; ETFs/equities 5:02–5:08 PM ET); FirstSquawk, @DeItaone, @zerohedge, @SeekingAlpha, and @Benzinga on X (4:00–5:08 PM ET); AP News & newsfilter.io; Tuesday levels from the 4:00 PM close recap._\n\n**Verdict: quiet — no alert sent.** Index futures and ETFs held essentially flat into the 5:00 PM ET CME halt (**ES +0.01%**, **NQ −0.07%**, **RTY +0.04%** vs 3:59 PM; **SPY +0.03%**, **QQQ −0.07%**, **IWM +0.03%** vs cash close). No index-moving earnings tonight (only small-cap **RFIL**). The main post-close headline — the **U.S. House passing the AI chip export controls bill 331–0** and sending it to President Trump — pulled select semis slightly lower (**AMD −0.97%**, **AVGO −0.82%**, **ASML −0.71%**, **SMH −0.65%**), while **NVDA** held flat (**−0.03%**) and **NQ** barely budged.\n\n## Futures & ETFs vs the close\n| | 3:59 PM bar | Recap (4:00 PM) | Last (4:57–5:08 PM ET) | Chg vs 3:59 | Chg vs 4:00 Recap |\n|---|---|---|---|---|---|\n| **ES (H7)** | 7,415.25 | 7,419.50 | **7,415.75** (4:57 PM) | +0.50 (+0.01%) | −3.75 (−0.05%) |\n| **NQ (H7)** | 28,184.50 | 28,179.00 | **28,163.75** (4:57 PM) | −20.75 (−0.07%) | −15.25 (−0.05%) |\n| **RTY (H7)** | 2,717.40 | 2,718.70 | **2,718.60** (4:57 PM) | +1.20 (+0.04%) | −0.10 (0.00%) |\n\n- **After hours vs cash close:** **SPY** 731.68 (+0.03% vs 731.48), **QQQ** 677.52 (−0.07% vs 677.99), **IWM** 267.67 (+0.03% vs 267.59/267.60).\n- **Commodities (4:57 PM ET):** **WTI Crude (CL=F)** $81.79 (+0.09% vs 3:59 PM $81.72); **Gold (GC=F)** $3,636.10 (+0.04% vs $3,634.70).\n\n## After-Close Earnings\n- **No mega-cap or index-moving reporters tonight.**\n- **RF Industries (RFIL):** Small-cap sole scheduled AMC reporter. FY26 net sales rose 10% YoY to a record $88.5M, GAAP EPS $0.65 (aided by a $3.7M non-cash tax benefit), non-GAAP EPS $0.59, but Q4 gross margin dipped sequentially to 33.1% vs 34.1% full-year (newsfilter.io, 4:08 PM ET). Shares traded down **−11.19%** to **$7.95** AH (vs $8.95 close). No broader market impact.\n\n## Breaking News (4:00–5:08 PM ET)\n- **AI Chip Export Controls Pass House 331–0 (4:39–4:52 PM ET, FirstSquawk / @DeItaone / AP News):** Following Sunday's unanimous Senate passage, the U.S. House passed sweeping AI chip export-control legislation (331–0) giving Congress greater oversight over advanced semiconductor exports to China and sent it to President Trump. The European Commission said it regrets Congress's adoption of the MATCH Act (4:51 PM ET, FirstSquawk).\n  - **Semi reaction (5:03–5:08 PM ET):** Modest, contained drift — **SMH** $462.92 (**−0.65%**), **AMD** $500.06 (**−0.97%**), **AVGO** $396.50 (**−0.82%**), **ASML** $1,398.52 (**−0.71%**), while **NVDA** held flat at **$141.40 (−0.03%)**. Watch for any Beijing retaliation headlines overnight into Tuesday's Globex session.\n- **Fed / Large Banks (4:10 PM ET, FirstSquawk / Federal Reserve):** The Federal Reserve announced it will maintain the additional capital requirement (G-SIB surcharge) for the largest and most complex U.S. banks at 2026 levels through Dec 31, 2027, until its final rule revising the requirement takes effect.\n- **Tariffs (4:41 PM ET, FirstSquawk):** White House announced President Trump will impose a **100% tariff on anthracite coal imports**, effective 12:01 AM ET on January 11, 2027. Niche commodity scope; no index reaction.\n- **Geopolitics / Middle East (4:21 PM ET, FirstSquawk):** Iraqi Armed Forces stated they will not allow Iraqi territory to be used to settle scores or undermine regional security. Oil (CL=F $81.79) stayed steady near session highs.\n- **Single-stock notes:** **Nike (NKE)** terminated its partnership with Kevin Durant effective immediately (ESPN / FirstSquawk, 4:50 PM ET; NKE −0.28% to $32.30). **SpaceX** COO Gwynne Shotwell proposed selling 123,970 shares (~$19.1M) per SEC filing (4:40 PM ET); SpaceX caught Booster V3 on Starship Flight 16 (**TSLA** +0.02% at $391.60).\n\n## What this means for Tuesday's levels (Tue Dec 22, 2026)\nNothing after hours invalidates the levels from the 4:00 PM close recap; Globex reopens at 6:00 PM ET with **QQQ/NQ** sitting right around today's close and semis slightly soft on the House chip-bill vote:\n- **SPY / ES:** **PDH 733.45** | **PDL 728.35** | Close 731.48 _(ES RTH H **7,434.50** / L **7,383.00**; Globex L 7,354.50)_. EOD 2m EMA stack remains bullish (13 > 48 > 200).\n- **QQQ / NQ:** **PDH 681.60** | **PDL 672.93** | Close 677.99 _(NQ RTH H **28,332.50** / L **27,972.50**; Globex H 28,342.25)_. Watch whether **677.88–678.00** holds on the 15m open if semis see overnight follow-through on the House chip export bill; downside magnet remains **673.62 / PDL 672.93**.\n- **IWM / RTY:** **PDH 268.35** | **PDL 265.83** | Close 267.60 _(RTY H **2,723.60** / L **2,698.50**)_.\n- **Tuesday catalysts (ET):** **Paychex (PAYX)** BMO, **KB Home (KBH)** AMC; **10:00 AM ET CB Consumer Confidence** (Dec, est. 101.6); **1:00 PM ET $13B 20-Year Bond Auction** with US 10Y sitting above 5.00% (5.018% close); Trump–Eisenkot White House meeting on Iran/Gaza. **Wed Dec 23 (8:30 AM ET)** brings **US GDP + Core PCE** ahead of Thu Dec 24 early close (1:00 PM ET).\n",
   "macro_markdown": null,
-  "source_file": "2026-12-18_afterhours.md"
+  "source_file": "2026-12-21_afterhours.md"
 }
