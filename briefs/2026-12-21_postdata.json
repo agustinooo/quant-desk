@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "type": "postdata",
+  "generated_at": "2026-12-21T08:45:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_Status: Quiet — no user alert sent. ETF data: Yahoo Finance 1-min (as of 8:45–8:46 AM ET). Futures, VIX, 10Y, WTI, DXY: Yahoo Finance 5-min (~10 min delayed, last prints 8:31–8:36 AM ET)._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "US Chicago Fed National Activity Index (Nov 2026): -0.15 actual vs -0.02 consensus | Prior -0.06 (revised to 0.00) _(LiveSquawk / FinancialJuice)_. Low-impact release; slight miss with no meaningful market reaction.",
+      "Breaking Headlines Since 8:00 AM ET (FinancialJuice / FirstSquawk / LiveSquawk / ZeroHedge):",
+      "AI / Tech: OpenAI and Anthropic floating multi-million-dollar deals for unreleased frontier AI models (Axios); OpenAI offering early model access to Shopify, Mazda, and Epic Games, highlighting its unreleased GPT-Ada model for chip design. Amazon and Instinct launching an AI shopping experience via iMessage and RCS in the US.",
+      "Pre-Market Movers: Mag 7 broadly higher — GOOGL (+3.7%), META (+2.4%), TSLA (+1.8%), AMZN (+1.5%), MSFT (+1.4%), NVDA (+1.2%), AAPL (-0.05%). Nuclear/power names rallying on Amazon's Beaver Valley feasibility pact (X-Energy +11%, Vistra +4%, NuScale +5.5%).",
+      "Geopolitics / Macro: Car blast near Tehran reported as a targeted assassination of a nuclear expert (nudged crude slightly higher); Poland foiled a Russian military intelligence arson plot in Gdansk; Fitch said French budget adoption reduces uncertainty though fiscal challenges have grown; EU failed to reach a negotiating mandate on \"Made in Europe\" industrial rules and vehicle CO2 standards (pushed to 2027); US Senate failed to pass the defense bill; SOFR printed 4.18% (Dec 18 vs 4.17% Dec 17).",
+      "@Team2Trading: No new posts today as of 8:46 AM ET."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Mon Dec 21, 2026 (8:45 AM ET)\n_Status: **Quiet — no user alert sent.** ETF data: Yahoo Finance 1-min (as of 8:45–8:46 AM ET). Futures, VIX, 10Y, WTI, DXY: Yahoo Finance 5-min (~10 min delayed, last prints 8:31–8:36 AM ET)._\n\n## 1. 8:30 AM ET Economic Data & Breaking Headlines\n- **US Chicago Fed National Activity Index (Nov 2026):** **-0.15** actual vs **-0.02** consensus | Prior **-0.06** (revised to **0.00**) _(LiveSquawk / FinancialJuice)_. Low-impact release; slight miss with no meaningful market reaction.\n- **Breaking Headlines Since 8:00 AM ET (FinancialJuice / FirstSquawk / LiveSquawk / ZeroHedge):**\n  - **AI / Tech:** OpenAI and Anthropic floating multi-million-dollar deals for unreleased frontier AI models (Axios); OpenAI offering early model access to Shopify, Mazda, and Epic Games, highlighting its unreleased GPT-Ada model for chip design. Amazon and Instinct launching an AI shopping experience via iMessage and RCS in the US.\n  - **Pre-Market Movers:** Mag 7 broadly higher — GOOGL (+3.7%), META (+2.4%), TSLA (+1.8%), AMZN (+1.5%), MSFT (+1.4%), NVDA (+1.2%), AAPL (-0.05%). Nuclear/power names rallying on Amazon's Beaver Valley feasibility pact (X-Energy +11%, Vistra +4%, NuScale +5.5%).\n  - **Geopolitics / Macro:** Car blast near Tehran reported as a targeted assassination of a nuclear expert (nudged crude slightly higher); Poland foiled a Russian military intelligence arson plot in Gdansk; Fitch said French budget adoption reduces uncertainty though fiscal challenges have grown; EU failed to reach a negotiating mandate on \"Made in Europe\" industrial rules and vehicle CO2 standards (pushed to 2027); US Senate failed to pass the defense bill; SOFR printed 4.18% (Dec 18 vs 4.17% Dec 17).\n  - **@Team2Trading:** No new posts today as of 8:46 AM ET.\n\n---\n\n## 2. Market Reaction (8:00 AM → 8:45 AM ET)\nNo drastic move, no post-8:30 breakout, and no VIX spike:\n\n| Instrument | 8:00 AM ET | 8:30 AM ET | Latest (ET) | Move vs 8:00 AM | Post-8:30 Range |\n|---|---:|---:|---:|---:|---:|\n| **SPY** | 731.32 | 730.73 | **731.04** (8:45) | -0.04% | 730.68 – 731.40 |\n| **QQQ** | 679.60 | 678.73 | **678.95** (8:46) | -0.10% | 678.68 – 679.56 |\n| **IWM** | 267.79 | 267.61 | **267.53** (8:45) | -0.10% | 267.53 – 267.78 |\n| **ES=F** | 7415.50 | 7413.75 | **7413.25** (8:35) | -0.03% | 7406.50 – 7414.00 |\n| **NQ=F** | 28,264.25 | 28,247.25 | **28,242.00** (8:35) | -0.08% | 28,209.75 – 28,247.75 |\n| **RTY=F** | 2719.60 | 2717.80 | **2717.70** (8:35) | -0.07% | 2716.00 – 2718.20 |\n| **VIX** | 17.29 | 17.42 | **17.42** (8:31) | +0.13 | 17.39 – 17.42 |\n| **US 10Y (^TNX)** | ~4.997% | 5.005% | **5.005%** (8:31) | +0.8 bps | 5.005% – 5.007% |\n| **WTI Crude (CL=F)** | $81.29 | $81.35 | **$81.37** (8:35) | +0.10% | $81.34 – $81.64 |\n| **DXY** | 106.14 | 106.18 | **106.18** (8:36) | +0.04% | 106.17 – 106.19 |\n\n---\n\n## 3. Dealer Positioning & Options Flow (Quant Data)\n- **⚠️ Quant Data remains signed out.** At ~8:45 AM ET, `https://app.quantdata.us` redirected to `https://app.quantdata.us/login?redirectTo=%2F`. No tabs were opened and no filters were touched.\n- Live GEX flip levels, gamma walls, heatmap magnets, and 9,000+ contract options flow remain unavailable until signed back in.\n\n---\n\n## 4. Updated Levels & Game Plan (Unchanged)\nPre-market highs nudged slightly higher at 8:05 AM ET before fading back into the 8:00 AM ranges; no levels broke on the 8:30 AM data:\n- **SPY:** Updated **PMH 731.75** (8:05 AM) / **PML 729.75** | **PDH 728.45** / **PDL 714.69**. Key bull/bear cluster remains **728.45–729.75** (~7384–7397 ES). Wait for a 15m close above **731.75** or below **729.75 / 728.45** after 9:45 AM ET.\n- **QQQ:** **PMH 681.88** / effective **PML 678.51** _(note: a single-bar thin pre-market print briefly wicked to 677.39 at 8:08 AM ET and closed right back at 679.83 with zero NQ confirmation — NQ=F's pre-market low held 28,202.50 from 7:40 AM)_. **PDH 677.88** / **PDL 663.34**. Key cluster **677.80–679.05** (~28,179–28,231 NQ) remains the primary pivot.\n- **IWM:** Updated **PMH 267.97** (8:05 AM) / **PML 267.01** | **PDH 268.25** / **PDL 263.77**. Still inside Friday's range; wait for a 15m close above **268.25** or below **267.01** after 9:45 AM ET.\n- **Macro watch:** US 10Y is sitting just over **5.00%** (5.005%) and WTI crude is hovering around **$81.37** — watch both into the 9:30 AM ET cash open.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-21_postdata.md"
+}
