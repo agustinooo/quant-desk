@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-22T08:56:19-05:00",
-  "count": 155,
+  "updated_at": "2026-12-22T16:26:32-05:00",
+  "count": 156,
   "briefs": [
+    {
+      "date": "2026-12-22",
+      "type": "close",
+      "path": "briefs/2026-12-22_close.json",
+      "md_path": "briefs/2026-12-22_close.md",
+      "generated_at": "2026-12-22T16:25:00-05:00",
+      "summary": "_As of ~4:25 PM ET. Cash ETF closes & cross-assets: CNBC / Yahoo Finance. Intraday 1-min/5-min timestamps & 15-min candle counts: Yahoo Finance. Headlines: Financial Juice, FirstSquawk, Reuters, Helio"
+    },
     {
       "date": "2026-12-22",
       "type": "postdata",
