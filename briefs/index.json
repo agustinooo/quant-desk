@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-22T16:26:32-05:00",
-  "count": 156,
+  "updated_at": "2026-12-22T17:09:50-05:00",
+  "count": 157,
   "briefs": [
+    {
+      "date": "2026-12-22",
+      "type": "afterhours",
+      "path": "briefs/2026-12-22_afterhours.json",
+      "md_path": "briefs/2026-12-22_afterhours.md",
+      "generated_at": "2026-12-22T17:00:00-05:00",
+      "summary": "_Sources: Yahoo Finance 1-min bars (CME futures pre-halt prints 4:58 PM ET; ETFs/equities 5:06\u20135:08 PM ET); Financial Juice RSS, @FirstSquawk, @zerohedge, @unusual_whales, and @Benzinga on X (4:00\u20135:0"
+    },
     {
       "date": "2026-12-22",
       "type": "close",
