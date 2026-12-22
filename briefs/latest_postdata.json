@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "type": "postdata",
-  "generated_at": "2026-12-21T08:45:00-05:00",
+  "generated_at": "2026-12-22T08:45:00-05:00",
   "generated_at_source": "text",
-  "summary": "_Status: Quiet — no user alert sent. ETF data: Yahoo Finance 1-min (as of 8:45–8:46 AM ET). Futures, VIX, 10Y, WTI, DXY: Yahoo Finance 5-min (~10 min delayed, last prints 8:31–8:36 AM ET)._",
+  "summary": "_As of ~8:55 AM ET. ETF pre-market & 1-min/2-min data: Yahoo Finance (last prints 8:53–8:55 AM ET; official Mon 4:00 PM ET closes: SPY 731.48, QQQ 677.99, IWM 267.59). Futures & cross-assets: Yahoo Finance 1-min/5-min (last prints 8:40–8:45 AM ET). ES/NQ/RTY equivalents are approximate (ES/SPY 10.1417, NQ/QQQ 41.5973, RTY/IWM 10.1539)._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": null,
+      "spot": 731.48,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": null,
+      "spot": 677.99,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": null,
+      "spot": 267.59,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -79,7 +79,7 @@
       "pdc": null,
       "pmh": null,
       "pml": null,
-      "ratio_to_etf": null,
+      "ratio_to_etf": 41.5973,
       "approximate": true,
       "basis": null
     },
@@ -89,7 +89,7 @@
       "pdc": null,
       "pmh": null,
       "pml": null,
-      "ratio_to_etf": null,
+      "ratio_to_etf": 10.1417,
       "approximate": true,
       "basis": null
     }
@@ -99,12 +99,13 @@
     "calendar": null,
     "earnings": null,
     "headlines": [
-      "US Chicago Fed National Activity Index (Nov 2026): -0.15 actual vs -0.02 consensus | Prior -0.06 (revised to 0.00) _(LiveSquawk / FinancialJuice)_. Low-impact release; slight miss with no meaningful market reaction.",
-      "Breaking Headlines Since 8:00 AM ET (FinancialJuice / FirstSquawk / LiveSquawk / ZeroHedge):",
-      "AI / Tech: OpenAI and Anthropic floating multi-million-dollar deals for unreleased frontier AI models (Axios); OpenAI offering early model access to Shopify, Mazda, and Epic Games, highlighting its unreleased GPT-Ada model for chip design. Amazon and Instinct launching an AI shopping experience via iMessage and RCS in the US.",
-      "Pre-Market Movers: Mag 7 broadly higher — GOOGL (+3.7%), META (+2.4%), TSLA (+1.8%), AMZN (+1.5%), MSFT (+1.4%), NVDA (+1.2%), AAPL (-0.05%). Nuclear/power names rallying on Amazon's Beaver Valley feasibility pact (X-Energy +11%, Vistra +4%, NuScale +5.5%).",
-      "Geopolitics / Macro: Car blast near Tehran reported as a targeted assassination of a nuclear expert (nudged crude slightly higher); Poland foiled a Russian military intelligence arson plot in Gdansk; Fitch said French budget adoption reduces uncertainty though fiscal challenges have grown; EU failed to reach a negotiating mandate on \"Made in Europe\" industrial rules and vehicle CO2 standards (pushed to 2027); US Senate failed to pass the defense bill; SOFR printed 4.18% (Dec 18 vs 4.17% Dec 17).",
-      "@Team2Trading: No new posts today as of 8:46 AM ET."
+      "8:15 AM — US ADP Weekly Employment Change (Dec 5): 4.75K vs. Prior 1.25K *(no consensus; firmer weekly pace — equities printed their pre-market lows right on this 8:15 AM bar)*.",
+      "8:30 AM — US Philadelphia Fed Non-Manufacturing Activity (Dec): -12.7 vs. Consensus -8.9, Prior -1.5 *(notable miss / deeper regional services contraction; equities held above the 8:15 AM lows after the print)*.",
+      "Upcoming: 10:00 AM ET CB Consumer Confidence (est. 101.6–101.9, prior 103.3) & Richmond Fed Mfg (est. 4, prior 3); 1:00 PM ET 20-Year Treasury Bond Auction ($13B, high impact).",
+      "7:59 AM ET — Strait of Hormuz Escalation (Primary New Catalyst): Iran's IRGC claimed 4 tankers caught fire in the Strait of Hormuz Tuesday (IRNA / FirstSquawk). WTI crude (CL=F) surged from $83.02 (+1.32% in the 8:00 AM brief) to $84.99 at 8:11 AM ET before settling near $84.59 (+3.58%).",
+      "8:37 AM ET — China Chip Retaliation Rhetoric: China Semiconductor Association urged China to review tariffs on US chip products (Financial Juice), adding pressure to the semiconductor selloff following Monday's 331–0 House passage of the MATCH Act (SMH -5.21% to $441.67, NVDA -5.25% to $134.01, AMD -5.78% to $475.76 vs. Mon RTH close).",
+      "8:41 / 8:46 AM ET — Iran Retaliation Warning: Adviser to Iran's Supreme Leader warned that the \"terrorist\" attack on Iranian nationals and interests in Iraq \"will not go unanswered\" (State Media / Financial Juice / FirstSquawk).",
+      "@Team2Trading: No new posts today as of 8:55 AM ET."
     ],
     "cross_asset": {
       "vix": null,
@@ -116,7 +117,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Mon Dec 21, 2026 (8:45 AM ET)\n_Status: **Quiet — no user alert sent.** ETF data: Yahoo Finance 1-min (as of 8:45–8:46 AM ET). Futures, VIX, 10Y, WTI, DXY: Yahoo Finance 5-min (~10 min delayed, last prints 8:31–8:36 AM ET)._\n\n## 1. 8:30 AM ET Economic Data & Breaking Headlines\n- **US Chicago Fed National Activity Index (Nov 2026):** **-0.15** actual vs **-0.02** consensus | Prior **-0.06** (revised to **0.00**) _(LiveSquawk / FinancialJuice)_. Low-impact release; slight miss with no meaningful market reaction.\n- **Breaking Headlines Since 8:00 AM ET (FinancialJuice / FirstSquawk / LiveSquawk / ZeroHedge):**\n  - **AI / Tech:** OpenAI and Anthropic floating multi-million-dollar deals for unreleased frontier AI models (Axios); OpenAI offering early model access to Shopify, Mazda, and Epic Games, highlighting its unreleased GPT-Ada model for chip design. Amazon and Instinct launching an AI shopping experience via iMessage and RCS in the US.\n  - **Pre-Market Movers:** Mag 7 broadly higher — GOOGL (+3.7%), META (+2.4%), TSLA (+1.8%), AMZN (+1.5%), MSFT (+1.4%), NVDA (+1.2%), AAPL (-0.05%). Nuclear/power names rallying on Amazon's Beaver Valley feasibility pact (X-Energy +11%, Vistra +4%, NuScale +5.5%).\n  - **Geopolitics / Macro:** Car blast near Tehran reported as a targeted assassination of a nuclear expert (nudged crude slightly higher); Poland foiled a Russian military intelligence arson plot in Gdansk; Fitch said French budget adoption reduces uncertainty though fiscal challenges have grown; EU failed to reach a negotiating mandate on \"Made in Europe\" industrial rules and vehicle CO2 standards (pushed to 2027); US Senate failed to pass the defense bill; SOFR printed 4.18% (Dec 18 vs 4.17% Dec 17).\n  - **@Team2Trading:** No new posts today as of 8:46 AM ET.\n\n---\n\n## 2. Market Reaction (8:00 AM → 8:45 AM ET)\nNo drastic move, no post-8:30 breakout, and no VIX spike:\n\n| Instrument | 8:00 AM ET | 8:30 AM ET | Latest (ET) | Move vs 8:00 AM | Post-8:30 Range |\n|---|---:|---:|---:|---:|---:|\n| **SPY** | 731.32 | 730.73 | **731.04** (8:45) | -0.04% | 730.68 – 731.40 |\n| **QQQ** | 679.60 | 678.73 | **678.95** (8:46) | -0.10% | 678.68 – 679.56 |\n| **IWM** | 267.79 | 267.61 | **267.53** (8:45) | -0.10% | 267.53 – 267.78 |\n| **ES=F** | 7415.50 | 7413.75 | **7413.25** (8:35) | -0.03% | 7406.50 – 7414.00 |\n| **NQ=F** | 28,264.25 | 28,247.25 | **28,242.00** (8:35) | -0.08% | 28,209.75 – 28,247.75 |\n| **RTY=F** | 2719.60 | 2717.80 | **2717.70** (8:35) | -0.07% | 2716.00 – 2718.20 |\n| **VIX** | 17.29 | 17.42 | **17.42** (8:31) | +0.13 | 17.39 – 17.42 |\n| **US 10Y (^TNX)** | ~4.997% | 5.005% | **5.005%** (8:31) | +0.8 bps | 5.005% – 5.007% |\n| **WTI Crude (CL=F)** | $81.29 | $81.35 | **$81.37** (8:35) | +0.10% | $81.34 – $81.64 |\n| **DXY** | 106.14 | 106.18 | **106.18** (8:36) | +0.04% | 106.17 – 106.19 |\n\n---\n\n## 3. Dealer Positioning & Options Flow (Quant Data)\n- **⚠️ Quant Data remains signed out.** At ~8:45 AM ET, `https://app.quantdata.us` redirected to `https://app.quantdata.us/login?redirectTo=%2F`. No tabs were opened and no filters were touched.\n- Live GEX flip levels, gamma walls, heatmap magnets, and 9,000+ contract options flow remain unavailable until signed back in.\n\n---\n\n## 4. Updated Levels & Game Plan (Unchanged)\nPre-market highs nudged slightly higher at 8:05 AM ET before fading back into the 8:00 AM ranges; no levels broke on the 8:30 AM data:\n- **SPY:** Updated **PMH 731.75** (8:05 AM) / **PML 729.75** | **PDH 728.45** / **PDL 714.69**. Key bull/bear cluster remains **728.45–729.75** (~7384–7397 ES). Wait for a 15m close above **731.75** or below **729.75 / 728.45** after 9:45 AM ET.\n- **QQQ:** **PMH 681.88** / effective **PML 678.51** _(note: a single-bar thin pre-market print briefly wicked to 677.39 at 8:08 AM ET and closed right back at 679.83 with zero NQ confirmation — NQ=F's pre-market low held 28,202.50 from 7:40 AM)_. **PDH 677.88** / **PDL 663.34**. Key cluster **677.80–679.05** (~28,179–28,231 NQ) remains the primary pivot.\n- **IWM:** Updated **PMH 267.97** (8:05 AM) / **PML 267.01** | **PDH 268.25** / **PDL 263.77**. Still inside Friday's range; wait for a 15m close above **268.25** or below **267.01** after 9:45 AM ET.\n- **Macro watch:** US 10Y is sitting just over **5.00%** (5.005%) and WTI crude is hovering around **$81.37** — watch both into the 9:30 AM ET cash open.\n",
+  "markdown": "# Post-Data Check: Tue Dec 22, 2026 (8:45 AM ET)\n_As of ~8:55 AM ET. ETF pre-market & 1-min/2-min data: Yahoo Finance (last prints 8:53–8:55 AM ET; official Mon 4:00 PM ET closes: SPY 731.48, QQQ 677.99, IWM 267.59). Futures & cross-assets: Yahoo Finance 1-min/5-min (last prints 8:40–8:45 AM ET). ES/NQ/RTY equivalents are **approximate** (ES/SPY 10.1417, NQ/QQQ 41.5973, RTY/IWM 10.1539)._\n\n**Alert Triggered:** **YES — Message Sent.** All three index ETFs (**SPY, QQQ, IWM**) broke their 8:00 AM pre-market lows (with **SPY** cleanly losing Monday's PDL at **728.35**) following major Middle East oil headlines (**4 tankers on fire in the Strait of Hormuz**, WTI crude surging **+3.58%** to **$84.59**, intraday high **$84.99**), a **Philly Fed Non-Manufacturing miss (-12.7 vs. -8.9 est)**, and fresh China chip-tariff retaliation rhetoric.\n\n---\n\n## 1. 8:15 / 8:30 AM Economic Data & Breaking Headlines Since 8:00 AM ET\n\n### **Economic Releases (Actual vs. Consensus)**\n- **8:15 AM — US ADP Weekly Employment Change (Dec 5):** **4.75K** vs. Prior **1.25K** *(no consensus; firmer weekly pace — equities printed their pre-market lows right on this 8:15 AM bar)*.\n- **8:30 AM — US Philadelphia Fed Non-Manufacturing Activity (Dec):** **-12.7** vs. Consensus **-8.9**, Prior **-1.5** *(notable miss / deeper regional services contraction; equities held above the 8:15 AM lows after the print)*.\n- **Upcoming:** **10:00 AM ET** CB Consumer Confidence (est. 101.6–101.9, prior 103.3) & Richmond Fed Mfg (est. 4, prior 3); **1:00 PM ET** 20-Year Treasury Bond Auction ($13B, high impact).\n\n### **Breaking Headlines (Financial Juice / FirstSquawk / LiveSquawk)**\n- **7:59 AM ET — Strait of Hormuz Escalation (Primary New Catalyst):** Iran's IRGC claimed **4 tankers caught fire in the Strait of Hormuz** Tuesday (IRNA / FirstSquawk). WTI crude (CL=F) surged from $83.02 (+1.32% in the 8:00 AM brief) to **$84.99** at 8:11 AM ET before settling near **$84.59 (+3.58%)**.\n- **8:37 AM ET — China Chip Retaliation Rhetoric:** China Semiconductor Association urged China to **review tariffs on US chip products** (Financial Juice), adding pressure to the semiconductor selloff following Monday's 331–0 House passage of the MATCH Act (SMH -5.21% to $441.67, NVDA -5.25% to $134.01, AMD -5.78% to $475.76 vs. Mon RTH close).\n- **8:41 / 8:46 AM ET — Iran Retaliation Warning:** Adviser to Iran's Supreme Leader warned that the \"terrorist\" attack on Iranian nationals and interests in Iraq \"will not go unanswered\" (State Media / Financial Juice / FirstSquawk).\n- **@Team2Trading:** No new posts today as of 8:55 AM ET.\n\n---\n\n## 2. Market Reaction (8:00 AM Brief → 8:55 AM ET)\n\n| Instrument | 8:00 AM Brief (~7:47 AM) | 8:00 AM ET | 8:30 AM ET | Latest (ET) | vs. Mon Close / Prev | Post-8:00 Low (Time) |\n|---|---:|---:|---:|---:|---:|---|\n| **SPY** | 728.30 | 727.59 | 727.41 | **727.64** (8:55) | **-0.52%** | **726.76** (8:15) — *new PML* |\n| **QQQ** | 668.79 | 667.67 | 667.60 | **668.12** (8:55) | **-1.46%** | **666.68** (8:15) — *new PML* |\n| **IWM** | 266.77 | 266.40 | 266.48 | **266.49** (8:55) | **-0.41%** | **266.05** (8:09) — *new PML* |\n| **ES=F** | 7,389.25 | 7,374.75 | 7,373.00 | **7,379.50** (8:45) | **-0.48%** | **7,366.25** (8:15) |\n| **NQ=F** | 27,830.00 | 27,751.00 | 27,750.00 | **27,792.00** (8:45) | **-1.37%** | **27,713.25** (8:15) |\n| **RTY=F** | 2,709.30 | 2,704.40 | 2,705.10 | **2,705.90** (8:45) | **-0.41%** | **2,701.00** (8:09) |\n| **VIX** | 17.68 | 17.94 | 18.02 | **17.71** (8:40) | **+1.84%** | High **18.14** (8:15) |\n| **10Y T-Note (ZN=F)** | — | 105.92 | 105.94 | **105.91** (8:43) | **-0.07%** | Low **105.86** (8:05) — *yields steady* |\n| **WTI Crude (CL=F)** | 83.02 | 83.88 | 84.38 | **84.59** (8:45) | **+3.58%** | High **84.99** (8:11) |\n| **DXY** | 106.14 | 106.19 | 106.11 | **106.11** (8:44) | **-0.04%** | Flat |\n\n- **Key Takeaway on Price Action:** The sharpest leg lower happened between **7:59 AM and 8:15 AM ET** as the Hormuz 4-tanker fire headline and WTI spike collided with the 8:15 AM ADP print. All three ETFs broke their 8:00 AM pre-market lows, and **SPY broke below Monday's PDL (728.35)**. After the 8:30 AM Philly Fed miss (-12.7), futures stabilized and bounced slightly off the 8:15 AM lows, with VIX cooling from **18.14** back to **17.71**.\n\n---\n\n## 3. Dealer Positioning & Options Flow (Quant Data)\n**⚠️ Still signed out.** Checked https://app.quantdata.us in the box browser — still redirecting to https://app.quantdata.us/login?redirectTo=%2F. No live GEX flip, gamma walls, heatmap magnets, or 9,000+ contract options flow available until signed back in.\n\n---\n\n## 4. Updated Levels & Game Plan (@Team2Trading Structure)\n_Wait for a **15-minute candle close** beyond a key level and avoid forcing trades before **9:45 AM ET**. All three 2-min EMA stacks (13/48/200) remain **bearish**._\n\n- **SPY** (Last **727.64** | ~7,380 ES) — **2m EMAs:** 13 (727.73) < 48 (727.96) < 200 (729.15)\n  - **Updated Levels:** PMH **730.27** (~7,406 ES) | Mon PDL **728.35** (~7,387 ES, *now overhead resistance*) | **New PML 726.76** (~7,371 ES)\n  - **Game Plan (info, not advice):** _Hold below **728.35** (PDL) and lose **726.76** (new PML) on a 15m close → puts toward **725.01–725.70** untested 15m base (~7,353–7,360 ES). Reclaim **728.35** and clear **730.27** (PMH) → calls toward 731.48 gap fill / 733.45 PDH._\n\n- **QQQ** (Last **668.12** | ~27,792 NQ) — **2m EMAs:** 13 (668.23) < 48 (668.44) < 200 (671.13)\n  - **Updated Levels:** Mon PDL **672.93** (~27,992 NQ) | PMH **672.30** (~27,966 NQ) | Prior PML **668.79** | **New PML 666.68** (~27,732 NQ)\n  - **Game Plan (info, not advice):** _Lose **666.68** (new PML) on a 15m close → puts toward **663.07–663.34** untested 15m demand (~27,582–27,593 NQ). Any weak bounce into **671.13–672.93** (2m 200 EMA / PMH / PDL cluster) is overhead resistance until a 15m close reclaims 672.93._\n\n- **IWM** (Last **266.49** | ~2,706 RTY) — **2m EMAs:** 13 (266.49) < 48 (266.58) < 200 (267.04)\n  - **Updated Levels:** PMH **267.44** (~2,716 RTY) | **New PML 266.05** (~2,701 RTY) | Mon PDL **265.83** (~2,699 RTY)\n  - **Game Plan (info, not advice):** _Still inside Monday's range but pressing lower; lose **266.05** (new PML) / **265.83** (PDL) on a 15m close → puts toward **263.77–263.83** (~2,678 RTY). Reclaim **267.44** (PMH) → calls toward **268.25–268.35** PDH._\n\n*(Information only, not financial advice.)*\n",
   "macro_markdown": null,
-  "source_file": "2026-12-21_postdata.md"
+  "source_file": "2026-12-22_postdata.md"
 }
