@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23T08:51:13-05:00",
-  "count": 159,
+  "updated_at": "2026-12-23T16:23:01-05:00",
+  "count": 160,
   "briefs": [
+    {
+      "date": "2026-12-23",
+      "type": "close",
+      "path": "briefs/2026-12-23_close.json",
+      "md_path": "briefs/2026-12-23_close.md",
+      "generated_at": "2026-12-23T16:00:00-05:00",
+      "summary": "_As of ~4:19 PM ET. Official ETF 4:00 PM ET closes & intraday 1m/2m/15m data: Yahoo Finance. Futures (ES=F, NQ=F, RTY=F), VIX, DXY, Crude & Gold: Yahoo Finance (~10-min delayed; last prints 4:05\u20134:10 "
+    },
     {
       "date": "2026-12-23",
       "type": "postdata",
