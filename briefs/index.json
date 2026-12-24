@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-24T08:55:19-05:00",
-  "count": 163,
+  "updated_at": "2026-12-24T16:24:25-05:00",
+  "count": 164,
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "type": "close",
+      "path": "briefs/2026-12-24_close.json",
+      "md_path": "briefs/2026-12-24_close.md",
+      "generated_at": "2026-12-24T13:00:00-05:00",
+      "summary": "_As of ~4:20 PM ET. Equities & options closed at 1:00 PM ET, CME equity index futures halted at 1:15 PM ET, and US bonds (SIFMA) closed at 2:00 PM ET. All US markets are CLOSED tomorrow (Fri Dec 25) f"
+    },
     {
       "date": "2026-12-24",
       "type": "premarket",
