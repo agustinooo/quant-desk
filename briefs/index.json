@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23T17:15:34-05:00",
-  "count": 161,
+  "updated_at": "2026-12-24T07:45:58-05:00",
+  "count": 162,
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "type": "premarket",
+      "path": "briefs/2026-12-24_premarket.json",
+      "md_path": "briefs/2026-12-24_premarket.md",
+      "generated_at": "2026-12-24T13:00:00-05:00",
+      "summary": "_As of ~7:43 AM ET. ETF pre-market & 1-min/2-min/15-min data: Yahoo Finance (last prints 7:32\u20137:43 AM ET; official Wed Dec 23 4:00 PM ET closes: SPY 734.44, QQQ 677.26, IWM 266.77). Futures & cross-as"
+    },
     {
       "date": "2026-12-23",
       "type": "afterhours",
