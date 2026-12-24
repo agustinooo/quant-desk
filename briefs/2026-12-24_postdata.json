@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "type": "postdata",
+  "generated_at": "2026-12-24T08:45:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:53 AM ET. ETF pre-market & 1-min/2-min data: Yahoo Finance (live prints 8:52–8:53 AM ET; official Wed Dec 23 4:00 PM ET closes: SPY 734.44, QQQ 677.26, IWM 266.77). Futures, VIX & cross-assets: Yahoo Finance (~10-min delayed; last prints 8:38–8:43 AM ET). Implied ES/NQ/RTY equivalents are approximate (ES/SPY 10.1261, NQ/QQQ 41.5398, RTY/IWM 10.1457)._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 734.44,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 677.26,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 266.77,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": 41.5398,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": 10.1261,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "United States: None. Weekly Initial Jobless Claims was released early on Wed Dec 23 (181K vs. 190K consensus; next release Thu Dec 31).",
+      "Canada (8:31 AM ET — FirstSquawk): Nov Wholesale Sales +1.3% MoM (non-event for US index futures).",
+      "Remaining Today (ET): 10:30 AM EIA Natural Gas Storage; 11:30 AM US 4W & 8W Bill Auctions; 12:00 PM Freddie Mac Mortgage Survey; 1:00 PM NYSE/Nasdaq early close; 1:15 PM CME equity futures halt; 2:00 PM SIFMA bond close.",
+      "8:51 AM ET — Iran (FirstSquawk): Iranian FM Araghchi stated *\"US pressure will not force Iran to surrender\"* — no visible reaction in crude ($80.57, -0.89%) or equities.",
+      "8:37–8:39 AM ET — Russia/China Gas (Financial Juice / FirstSquawk): Gazprom said it supplied 39.5 bcm of gas to China via Power of Siberia in 2026 and its Far Eastern gas route to China will begin operating in a month.",
+      "8:22 AM ET — Macro Note (FirstSquawk): BCG analysts argued a recession warning in a risky segment of the US corporate-bond market may not be accurate.",
+      "8:02–8:05 AM ET — Tech / Policy (LiveSquawk / FirstSquawk): Politico reported Congress is pressing forward on additional chips bills *\"veto or not\"*; The Information reported ByteDance's former AI head Wu Yonghui is leaving the company.",
+      "@Team2Trading: No new posts today as of 8:53 AM ET (last posts were late Wed Dec 23 evening)."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Thu Dec 24, 2026 (8:45 AM ET — Christmas Eve 1:00 PM ET Early Close)\n_As of ~8:53 AM ET. ETF pre-market & 1-min/2-min data: Yahoo Finance (live prints 8:52–8:53 AM ET; official Wed Dec 23 4:00 PM ET closes: SPY 734.44, QQQ 677.26, IWM 266.77). Futures, VIX & cross-assets: Yahoo Finance (~10-min delayed; last prints 8:38–8:43 AM ET). Implied ES/NQ/RTY equivalents are **approximate** (ES/SPY 10.1261, NQ/QQQ 41.5398, RTY/IWM 10.1457)._\n\n**Alert Triggered:** **NO — No Message Sent.** Quiet Christmas Eve pre-market with **no US 8:30 AM ET economic data** (weekly Initial Jobless Claims was pulled forward to Wed Dec 23 and already printed 181K). No index ETF broke its 8:00 AM pre-market high or low, futures moved less than +0.05% since the 8:00 AM brief, VIX edged lower to **15.43** (-0.96% vs. 8:00 AM), 10Y yields held flat at **5.028%**, and no market-moving headlines hit the tape.\n\n---\n\n## 1. 8:30 AM Economic Data & Breaking Headlines Since 8:00 AM ET\n\n### **8:30 AM ET Economic Releases**\n- **United States:** **None.** Weekly Initial Jobless Claims was released early on Wed Dec 23 (**181K** vs. 190K consensus; next release Thu Dec 31).\n- **Canada (8:31 AM ET — FirstSquawk):** **Nov Wholesale Sales +1.3% MoM** (non-event for US index futures).\n- **Remaining Today (ET):** **10:30 AM** EIA Natural Gas Storage; **11:30 AM** US 4W & 8W Bill Auctions; **12:00 PM** Freddie Mac Mortgage Survey; **1:00 PM** NYSE/Nasdaq early close; **1:15 PM** CME equity futures halt; **2:00 PM** SIFMA bond close.\n\n### **Headlines Since 8:00 AM ET (Financial Juice / FirstSquawk / LiveSquawk / Unusual Whales)**\n- **8:51 AM ET — Iran (FirstSquawk):** Iranian FM Araghchi stated *\"US pressure will not force Iran to surrender\"* — no visible reaction in crude ($80.57, -0.89%) or equities.\n- **8:37–8:39 AM ET — Russia/China Gas (Financial Juice / FirstSquawk):** Gazprom said it supplied 39.5 bcm of gas to China via Power of Siberia in 2026 and its Far Eastern gas route to China will begin operating in a month.\n- **8:22 AM ET — Macro Note (FirstSquawk):** BCG analysts argued a recession warning in a risky segment of the US corporate-bond market may not be accurate.\n- **8:02–8:05 AM ET — Tech / Policy (LiveSquawk / FirstSquawk):** Politico reported Congress is pressing forward on additional chips bills *\"veto or not\"*; The Information reported ByteDance's former AI head Wu Yonghui is leaving the company.\n- **@Team2Trading:** No new posts today as of 8:53 AM ET (last posts were late Wed Dec 23 evening).\n\n---\n\n## 2. Market Reaction (8:00 AM Brief → 8:53 AM ET)\n\n| Instrument | 8:00 AM ET | 8:30 AM ET | Post-8:30 High (ET) | Post-8:30 Low (ET) | Latest (ET) | vs. 8:00 AM / Brief | vs. Wed Close / Prev |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| **SPY** | 736.55 | 736.57 | **736.95** (8:53) | **736.54** (8:41) | **736.93** (8:53) | **+0.05%** | **+0.34%** |\n| **QQQ** | 679.19 | 679.35 | **679.63** (8:33) | **679.20** (8:40) | **679.48** (8:53) | **+0.04%** | **+0.33%** |\n| **IWM** | 267.50 | 267.55 | **267.70** (8:52) | **267.53** (8:39) | **267.70** (8:52) | **+0.07%** | **+0.35%** |\n| **ES=F** *(~10m delay)* | 7,458.75 _(7:33)_ | — | — | — | **7,462.25** (8:43) | **+0.05%** | **+0.28%** _(vs 7,441.50)_ |\n| **NQ=F** *(~10m delay)* | 28,222.00 _(7:34)_ | — | — | — | **28,225.50** (8:43) | **+0.01%** | **+0.29%** _(vs 28,142.50)_ |\n| **RTY=F** *(~10m delay)* | 2,715.60 _(7:31)_ | — | — | — | **2,716.00** (8:43) | **+0.01%** | **+0.25%** _(vs 2,709.10)_ |\n| **VIX** | 15.58 | 15.51 | **15.51** (8:30) | **15.43** (8:37) | **15.43** (8:38) | **-0.96%** | **-1.59%** _(vs 15.68)_ |\n| **US 10Y (^TNX)** | 5.028% | — | — | — | **5.028%** (8:38) | **0.0 bps** | **0.0 bps** _(ZN=F 105.94, +0.04%)_ |\n| **DXY** | 106.214 _(7:34)_ | — | — | — | **106.168** (8:43) | **-0.04%** | **-0.19%** _(vs 106.365)_ |\n| **WTI (CL=F)** | $80.63 _(7:34)_ | — | — | — | **$80.57** (8:43) | **-0.07%** | **-0.89%** _(vs $81.29)_ |\n| **Gold (GC=F)** | $3,654.90 _(7:33)_ | — | — | — | **$3,661.40** (8:43) | **+0.18%** | **+1.18%** _(vs $3,618.60)_ |\n\n### **Pre-Market High / Low & PDH Status**\n- **SPY:** **NO BREAK.** Held inside 8:00 AM PM range (**735.77–737.00**), creeping up to **736.95** at 8:53 AM ET — knocking within $0.05 of PMH (**737.00**, confluent with Dec 2 low 736.75). Still well above PDH (**734.82**).\n- **QQQ:** **NO BREAK.** Quietly mid-range inside **677.94–680.59** (post-8:30 range **679.20–679.63**), comfortably above the **677.74–678.00** PDH/PML/Dec 18 confluence shelf.\n- **IWM:** **NO POST-8:00 BREAK.** Note a tiny 4-cent pre-8:00 wick to **267.45** at 7:55 AM ET (updating session PML from 267.49 to **267.45**); post-8:30 stayed tight at **267.53–267.70**, just $0.12 under PMH (**267.82** / Dec 21 resistance **267.84**).\n\n---\n\n## 3. Dealer Positioning & Options Flow (Quant Data)\n- **Status:** **Unavailable (billing/renewal block unchanged).** As noted in the 8:00 AM pre-market brief, the logged-in Quant Data browser session (`https://v3.quantdata.us`) has no active subscription and redirects to the pricing page. Live GEX flip levels, call/put gamma walls, heatmap magnets, and the 9,000+ contract Unconsolidated Order Flow feed remain offline until renewed at `https://v3.quantdata.us/user/settings/billing`.\n- **External Flow Check:** No 9,000+ contract SPY/QQQ/IWM/index sweep prints flagged on X/Unusual Whales since 8:00 AM ET.\n\n---\n\n## 4. Updated Levels & Game Plan Into the 9:30 AM Open (Info, Not Advice)\n_Team2Trading rules: pre-market range (PMH–PML) is a **no-trade zone**, wait for a **15-minute candle close** through a level, and **no entries before 9:45 AM ET**. Expect thin holiday liquidity and weekly OPEX pinning into the **1:00 PM ET** early close._\n\n- **SPY (Last 736.93 | 2m EMAs BULLISH: `736.78 > 736.62 > 735.85`):**\n  - Testing right under **PMH 737.00** (ES ~7,463). A 15m close above **737.00** after 9:45 AM favors calls toward **740.24–741.32** (Dec 1–3 highs).\n  - Support: **PML 735.77** (ES ~7,450), then **PDH 734.82** (ES ~7,441). Losing 734.82 on a 15m close opens a gap-fill fade to **732.30**.\n- **QQQ (Last 679.48 | 2m EMAs turned BULLISH: `679.44 > 679.33 > 678.61`):**\n  - Resolved the 8:00 AM mixed/bunched stack back to bullish above the **677.74–678.00** PDH/PML/Dec 18 confluence shelf (NQ ~28,153–28,164).\n  - Upside trigger: 15m close above **PMH 680.59** (NQ ~28,272) targets **681.60** (Dec 21 high) then **688.75**. Downside trigger: 15m close below **677.74** targets **674.19**.\n- **IWM (Last 267.70 | 2m EMAs BULLISH: `267.63 > 267.58 > 267.16`):**\n  - Coiled in an ultra-tight $0.37 pre-market box (**267.45–267.82**). A 15m close above **267.82–267.84** (RTY ~2,717) puts **268.25–268.35** (Dec 18–21 double top) on deck immediately, then **270.51**.\n  - Support: **PML 267.45**, then **PDH 266.99** (RTY ~2,709); losing 266.99 targets **266.14**.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-24_postdata.md"
+}
