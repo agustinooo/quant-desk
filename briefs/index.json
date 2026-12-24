@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-24T16:24:25-05:00",
-  "count": 164,
+  "updated_at": "2026-12-24T17:12:17-05:00",
+  "count": 165,
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "type": "afterhours",
+      "path": "briefs/2026-12-24_afterhours.json",
+      "md_path": "briefs/2026-12-24_afterhours.md",
+      "generated_at": "2026-12-24T17:00:00-05:00",
+      "summary": "_Sources: Yahoo Finance 1-min & 5-min bars (CME futures halted early at 1:15 PM ET; equity extended-hours session closed at 5:00 PM ET); Financial Juice RSS, @FirstSquawk, @KobeissiLetter, @unusual_wh"
+    },
     {
       "date": "2026-12-24",
       "type": "close",
