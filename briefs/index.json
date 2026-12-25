@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T16:17:51-05:00",
-  "count": 168,
+  "updated_at": "2026-12-25T17:08:43-05:00",
+  "count": 169,
   "briefs": [
+    {
+      "date": "2026-12-25",
+      "type": "afterhours",
+      "path": "briefs/2026-12-25_afterhours.json",
+      "md_path": "briefs/2026-12-25_afterhours.md",
+      "generated_at": "2026-12-25T17:00:00-05:00",
+      "summary": "_As of ~5:08 PM ET. All US equity, options, bond, and CME equity index futures markets are CLOSED today (Fri Dec 25) for Christmas Day. Next open: CME Globex equity futures reopen Sun Dec 27 at 6:00 P"
+    },
     {
       "date": "2026-12-25",
       "type": "close",
