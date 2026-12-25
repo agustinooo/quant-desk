@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T08:49:16-05:00",
-  "count": 167,
+  "updated_at": "2026-12-25T16:17:51-05:00",
+  "count": 168,
   "briefs": [
+    {
+      "date": "2026-12-25",
+      "type": "close",
+      "path": "briefs/2026-12-25_close.json",
+      "md_path": "briefs/2026-12-25_close.md",
+      "generated_at": "2026-12-25T16:17:00-05:00",
+      "summary": "_As of ~4:17 PM ET. All US equity, options, bond, and CME equity index futures markets were CLOSED today (Fri Dec 25) for Christmas Day. European markets, Hong Kong, South Korea, and Australia were al"
+    },
     {
       "date": "2026-12-25",
       "type": "postdata",
