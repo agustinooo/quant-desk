@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T17:08:43-05:00",
-  "count": 169,
+  "updated_at": "2026-12-28T07:43:16-05:00",
+  "count": 170,
   "briefs": [
+    {
+      "date": "2026-12-28",
+      "type": "premarket",
+      "path": "briefs/2026-12-28_premarket.json",
+      "md_path": "briefs/2026-12-28_premarket.md",
+      "generated_at": "2026-12-28T07:45:00-05:00",
+      "summary": "_As of ~7:45 AM ET. Sources: Yahoo Finance (futures, ETFs, global, FX, commodities), CNBC (Treasury yields), ForexFactory calendar, Financial Juice RSS, X (Reuters/FirstSquawk wires, X News, @Team2Tra"
+    },
     {
       "date": "2026-12-25",
       "type": "afterhours",
