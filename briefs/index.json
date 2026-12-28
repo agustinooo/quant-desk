@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-28T08:48:51-05:00",
-  "count": 171,
+  "updated_at": "2026-12-28T16:22:26-05:00",
+  "count": 172,
   "briefs": [
+    {
+      "date": "2026-12-28",
+      "type": "close",
+      "path": "briefs/2026-12-28_close.json",
+      "md_path": "briefs/2026-12-28_close.md",
+      "generated_at": "2026-12-28T16:20:00-05:00",
+      "summary": "_As of ~4:20 PM ET. Sources: Yahoo Finance (ETFs, futures, VIX, 10Y, DXY, gold, BTC; 5m RTH bars), Financial Juice RSS (headlines, data, auctions, settles, market wrap), ForexFactory calendar, Yahoo e"
+    },
     {
       "date": "2026-12-28",
       "type": "postdata",

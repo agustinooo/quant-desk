@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "type": "close",
+  "generated_at": "2026-12-28T16:20:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~4:20 PM ET. Sources: Yahoo Finance (ETFs, futures, VIX, 10Y, DXY, gold, BTC; 5m RTH bars), Financial Juice RSS (headlines, data, auctions, settles, market wrap), ForexFactory calendar, Yahoo earnings calendar. Quant Data was rechecked at ~4:18 PM ET._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 679.38,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": 15.46,
+      "us10y": null,
+      "dxy": 106.44,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Close Recap: Mon Dec 28, 2026\n_As of ~4:20 PM ET. Sources: Yahoo Finance (ETFs, futures, VIX, 10Y, DXY, gold, BTC; 5m RTH bars), Financial Juice RSS (headlines, data, auctions, settles, market wrap), ForexFactory calendar, Yahoo earnings calendar. Quant Data was rechecked at ~4:18 PM ET._\n\n> **⚠️ Quant Data is still offline, so there's no GEX, flip, walls, or 9k+ flow tonight.** The browser is signed in, but it redirects to `https://v3.quantdata.us/pricing?planType=OPTIONS` because the account has **no active plan**. You can renew at `https://v3.quantdata.us/user/settings/billing`. I left the contract flow page untouched.\n\n**Headline:** It was a **gap-down-and-recover** day. The Cuba strike and the chip-export bill knocked everything to its lows by 9:40. Trump's 9:50 press conference (\"strikes were a complete success… don't think more action would be necessary\") then set the low for the day, and the market ground higher. Every index still **closed red**, with **tech lagging** on the chip-bill worries.\n\n---\n\n## 1. Closes\n| | Close | % Chg | RTH High | RTH Low | Notes |\n|---|---:|---:|---:|---:|---|\n| **SPY** | **738.64** | −0.21% | 739.12 (3:20p) | 734.78 (9:40a) | Opened 736.55 |\n| **QQQ** | **678.67** | −0.32% | 679.38 (3:55p) | 672.19 (9:40a) | Opened 676.04 |\n| **IWM** | **267.21** | −0.32% | 268.25 (10:35a) | 266.60 (11:45a) | Opened 267.23 |\n| **ES** | ~7,481.50 | −0.17% | 7,485.50 | 7,441.00 | Full session range 7,441.25–7,498.00 |\n| **NQ** | ~28,193.25 | −0.28% | 28,216.75 | 27,918.25 | Full session range 27,861–28,283 |\n| **RTY** | ~2,713.90 | −0.21% | 2,722.30 | 2,705.20 | Full session range 2,703.9–2,722 |\n_The S&P 500 finished at 7,418.97 (−0.16%) and the Nasdaq Composite at 25,090.63 (−0.38%). Futures are the ~4:15 PM ET prints; % change is vs Thu Dec 24's settle._\n\n## 2. Morning Levels: Held or Broke (15m closes)\n- **SPY:** The **734.8–735.1 support cluster HELD**: it wicked to 734.78 but the 9:30 15m candle closed at 734.92. The **736.3–736.7 resistance BROKE** with a 10:00 15m close at 737.53, which triggered the calls setup. It topped at 739.12, **short of 740.23–740.47**, so those levels are still untested.\n- **QQQ:** The **PML at 672.76 was pierced** (low 672.19), and the 9:30 15m candle closed at 672.75, basically on the level. There was **no follow-through**, so 666.27 and 663.35 were never tested. The **675–675.8 reclaim area BROKE upward** with a 10:00 15m close at 677.01, and the **678.54 target was hit**. It closed at 678.67, **back above Thursday's PDL**.\n- **IWM:** It dipped below the **PDL at 266.73** (15m close 266.67 at 11:30) but the **PML at 266.40 held** (low 266.60). The **266.4–266.7 pivot held**, and it spent the day rotating inside 266.6–268.25. The **PDH at 268.88 was never tested**.\n\n## 3. Drivers (sources)\n- **US strike on Cuba** (FJ): Gen. Caine said strikes began at 1:57 AM ET. Cuba cut diplomatic ties at 9:01. At the 9:50–10:40 press conference, Trump said \"phase one starts now,\" \"if Cuba doesn't satisfy us, we're not finished,\" and \"can't be confident we got every last drone.\" At 1:28 PM Díaz-Canel said Cuba is willing to have a \"constructive dialogue,\" and the market kept firming into the afternoon.\n- **Chip export bill** (FJ wrap): it becomes law Jan 1 and China has threatened countermeasures. Most megacap tech fell, which is why QQQ and NQ lagged. Also at 8:48, Changxin Memory was removed from the 1260H list.\n- **Data (soft):** the goods trade deficit came in at −$162.7B vs −$146.4B expected. Wholesale inventories rose 0.2% vs 0.6% expected. The **Dallas Fed manufacturing index was −1.9 vs +5 expected** (prior 6.8).\n- **Treasury auctions:** the 2Y sold at 4.864% (bid-to-cover 2.47 vs 2.65 prior). The 5Y sold at **4.888% vs 4.880% when-issued**, a tail of about 0.8bp, with bid-to-cover 2.26 vs 2.37. Demand was soft.\n- **FJ market wrap:** \"Cuba Strike and China Trade Tensions Rattle Markets.\" The dollar firmed, emerging-market assets and crypto fell, and **BTC dropped below $50K**. Crypto Fear & Greed is at 13 (extreme fear). CNN Fear & Greed is at 51 (neutral).\n\n## 4. Cross-Asset\n- **VIX 15.46** (+4.3% vs 14.82). It hit 17.29 early and then faded hard, giving back most of the morning spike.\n- **10Y 5.036%** (+0.8bp, range 5.01–5.05). **DXY 106.44** (+0.36%).\n- **WTI settled at $79.89** (−1.29%), and **Brent at $90.15** (−0.72%). Nat gas settled at $2.987.\n- **Gold ~$3,607** (−1.1%). **BTC ~$48.8K** (−1%).\n\n## 5. Dealer Positioning / 9k+ Flow\n- **Not available** because there's no active Quant Data plan (see the top of this recap). I haven't made up any GEX, walls, or prints.\n\n## 6. Tonight & Tomorrow (Tue Dec 29)\n- **After-close earnings** (Yahoo): DRVN (Driven Brands), DAVA (Endava), RR, DRUG, BZAI, ZENA, CNTY, KPTI and other small caps. **None of them move the index.**\n- **Tue events (ET):** 9:00 AM Case-Shiller 20-city y/y (est 2.4%, prior 2.6%) and FHFA HPI m/m (est 0.1%). 4:30 PM API crude inventories. Tuesday FX options expiries are listed on FJ.\n- **Rest of the week:** **Wed 2:00 PM FOMC minutes (high impact)**, Wed 9:45 Chicago PMI, Thu 8:30 jobless claims (est 189K). **Markets are closed Fri Jan 1.**\n- **Weekend risk:** Cuba follow-up (the \"phase one\" wording) and any Chinese retaliation for the chip law.\n\n## 7. Tomorrow's Levels (today becomes the previous day)\n- **SPY:** PDH **739.12** | PDC 738.64 | PDL **734.78**. Overhead is untested at **740.23–740.47** (Thursday's highs). 736.3–736.7 is now support.\n- **QQQ:** PDH **679.38** | PDC 678.67 | PDL **672.19**. Overhead is untested at **680.84 / 683.49**. 675–675.8 is the midpoint shelf.\n- **IWM:** PDH **268.25** | PDC 267.21 | PDL **266.60**. Above is 268.88, the untested Dec 24 high. Below, the 266.4 pivot, then 264.57.\n- **ES (RTH):** 7,485.50 / 7,441.00. **NQ (RTH):** 28,216.75 / 27,918.25. **RTY (RTH):** 2,722.30 / 2,705.20.\n\n**Takeaway (info, not advice):** The morning's bearish setups failed fast and the reclaim setups paid: SPY and QQQ both triggered with 10:00 15m closes back through the PMH/PDL band. SPY and QQQ closed near their highs, just under Thursday's untested highs, while IWM chopped around its pivot. With the FOMC minutes Wednesday and Cuba headlines still live, watch for a 15m close through **SPY 739.12 / QQQ 679.38** (continuation) or back under **736.3 / 675** (failed rally).\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-28_close.md"
+}
