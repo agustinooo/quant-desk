@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-28T07:43:16-05:00",
-  "count": 170,
+  "updated_at": "2026-12-28T08:48:51-05:00",
+  "count": 171,
   "briefs": [
+    {
+      "date": "2026-12-28",
+      "type": "postdata",
+      "path": "briefs/2026-12-28_postdata.json",
+      "md_path": "briefs/2026-12-28_postdata.md",
+      "generated_at": "2026-12-28T08:45:00-05:00",
+      "summary": "_As of ~8:50 AM ET. Sources: Financial Juice RSS (data actuals, headlines), Yahoo Finance 5-min bars (ES/NQ/RTY futures through ~8:38 ET, SPY/QQQ/IWM pre-market through 8:47 ET, VIX, ^TNX). The Quant "
+    },
     {
       "date": "2026-12-28",
       "type": "premarket",
