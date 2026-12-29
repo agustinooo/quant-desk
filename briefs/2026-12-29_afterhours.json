@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "type": "afterhours",
+  "generated_at": "2026-12-29T17:00:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~5:10 PM ET. Sources: Yahoo Finance (ES/NQ/RTY/CL futures 5m, SPY/QQQ/IWM extended hours), Financial Juice RSS, X posts/wires (UKMTO, CGTN America, Reuters via X), X News, 4:00 PM close recap._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 673.29,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# After-Hours Check: Tue Dec 29, 2026 (5:00 PM ET)\n_As of ~5:10 PM ET. Sources: Yahoo Finance (ES/NQ/RTY/CL futures 5m, SPY/QQQ/IWM extended hours), Financial Juice RSS, X posts/wires (UKMTO, CGTN America, Reuters via X), X News, 4:00 PM close recap._\n\n**Verdict: ALERT for breaking geopolitical news (energy routes).** Futures are flat so far, but CME was in its 5:00–6:00 PM halt when the headlines hit. No index-moving earnings came out.\n\n## 1. Futures & ETFs vs the 4:00 PM close\n| | 4:00 PM | Last | Change |\n|---|---:|---:|---:|\n| ES | 7,454.00 | 7,452.50 (4:57 PM) | −0.02% |\n| NQ | 28,012.75 | 28,007.25 (4:57 PM) | −0.02% |\n| RTY | 2,705.80 | 2,704.80 (4:57 PM) | −0.04% |\n| SPY | 736.11 (close 736.27) | 736.27 (5:07 PM) | flat |\n| QQQ | 674.61 (close 674.72) | 674.14 (5:07 PM) | −0.09% vs close |\n| IWM | 266.66 (close 266.58) | 266.50 (5:07 PM) | −0.03% vs close |\n| WTI | 78.76 | 78.78 (4:57 PM) | flat |\n\n## 2. After-close earnings\nOnly small caps (AVXL, GKPRF, OPWEF per the close recap). **Nothing that moves the index.**\n\n## 3. News after 4:00 PM ET\n- **5:02–5:04 PM, Houthis / Saudi Red Sea:** Yemen's Houthi-run humanitarian operations coordination centre called for the **immediate evacuation of all Saudi ports on the Red Sea**, saying they will become a \"military operations zone\" (FJ, CGTN America). This threatens Saudi Arabia's Red Sea export route, the main bypass for Hormuz. Context (X News): the Yemen truce has collapsed, Saudi-led airstrikes have resumed, Houthis are firing at Saudi energy sites and airports, and the US has warned Americans in Saudi Arabia and Kuwait.\n- **5:02–5:03 PM, Strait of Hormuz:** UKMTO warning 279-26 says a tanker was **struck by an unknown projectile during an inbound transit**. The crew is safe. Reuters (via X) also reported a projectile exploding near a tanker 42nm south of Iraq's Al Faw. This follows Monday's tanker hit off Khasab.\n- **4:42 PM, API crude:** **+8.5M** (est −2.1M), a big build. Gasoline −2.1M, distillates +1.1M, Cushing −0.4M.\n- Also: Putin sent a letter to Kim Jong Un (KCNA).\n- **Market reaction:** none yet. The headlines landed during the CME halt, and oil was flat at ~$78.8 at 4:57 PM. Watch the 6:00 PM reopen in CL/Brent, ES and NQ.\n\n## 4. Tomorrow's levels (unchanged from the 4:00 PM recap)\n- **SPY:** PDH 738.67 | PDC 736.27 | PDL 734.55. Pivot ~736.50, resistance 736.99–737.43, support 732.30 below.\n- **QQQ:** PDH 679.33 | PDC 674.72 | PDL 673.29. Resistance 675.2–675.8 (pivot 675.78), support 674.00, then 672.19.\n- **IWM:** PDH 267.69 | PDC 266.58 | PDL 265.70. Pivot ~266.66, support 266.00.\n- **ES (RTH)** 7,479.50 / 7,438.00. **NQ** 28,212.00 / 27,962.75. **RTY** 2,716.30 / 2,696.20.\n- **Triggers:** a 15m close below **SPY 734.55 / QQQ 673.29** means downside continuation. Back above **SPY 737.43 / QQQ 675.78** means a failed breakdown. An overnight oil spike on the Red Sea or Hormuz news would favor the downside test.\n- **Wed:** 9:45 AM Chicago PMI, 10:30 AM EIA crude, **2:00 PM FOMC minutes**.\n- Quant Data is still offline (no active plan), so there's no GEX or 9k+ flow.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-29_afterhours.md"
+}
