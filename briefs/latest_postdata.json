@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "type": "postdata",
-  "generated_at": "2026-12-28T08:45:00-05:00",
+  "generated_at": "2026-12-29T08:45:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Sources: Financial Juice RSS (data actuals, headlines), Yahoo Finance 5-min bars (ES/NQ/RTY futures through ~8:38 ET, SPY/QQQ/IWM pre-market through 8:47 ET, VIX, ^TNX). The Quant Data browser session was rechecked at ~8:48 AM ET._",
+  "summary": "_As of ~8:50 AM ET. Sources: Yahoo Finance 5-min bars (NQ/ES/RTY futures through ~8:38 ET; SPY/QQQ/IWM pre-market through 8:45 ET; VIX; ^TNX), Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge). Quant Data was not rechecked: the 7:52 AM check found every plan Expired._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 735.97,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 266.94,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -99,11 +99,11 @@
     "calendar": null,
     "earnings": null,
     "headlines": [
-      "8:29: Trump will hold a press conference at Mar-a-Lago on Cuba at 9:30 ET. It's headline risk at the cash open.",
-      "8:08–8:09: Trump told Fox that Rubio spoke with Cuba, and that \"Cubans told Rubio they want peace.\"",
-      "8:10: Schumer said Trump presented no evidence to justify the Cuba strike and Congress wasn't consulted.",
-      "8:06: The Strategic Petroleum Reserve fell to 255.7M bbl, a record low.",
-      "Earlier: Cuba says it will try to avoid escalation. China, Russia, France and Italy condemned the strike."
+      "7:58 (FJ): UKMTO received a report of an incident in Hormuz (Dec 28). It adds to the string of Gulf shipping incidents. Oil and risk showed no visible reaction.",
+      "8:45–8:46 (Reuters/FirstSquawk): the UK leads allied backlash over Trump's Cuba strikes. That's ongoing political risk, not a new escalation.",
+      "8:30: China will subsidize new EV purchases at 6% of price (CCTV). Reuters exclusive: China is near its 25M-ton US soybean purchase target.",
+      "8:12: Mag 7 pre-market is mostly flat to −0.2%.",
+      "@Team2Trading had no new posts in this window."
     ],
     "cross_asset": {
       "vix": null,
@@ -115,7 +115,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Mon Dec 28, 2026 (8:45 AM ET)\n_As of ~8:50 AM ET. Sources: Financial Juice RSS (data actuals, headlines), Yahoo Finance 5-min bars (ES/NQ/RTY futures through ~8:38 ET, SPY/QQQ/IWM pre-market through 8:47 ET, VIX, ^TNX). The Quant Data browser session was rechecked at ~8:48 AM ET._\n\n**Alert Triggered:** **YES.** QQQ broke its pre-market high (675.00) on the 8:30 bar, the goods trade deficit missed badly, and Trump has a Cuba press conference at 9:30 ET, right at the open.\n\n---\n\n## 1. 8:30 AM Economic Data (actual vs. forecast)\n- **Advance Goods Trade Balance:** **−$162.7B** vs −$146.4B forecast (prior −$149.68B). That's about $16B wider than expected, a drag on Q4 GDP.\n- **Wholesale Inventories m/m (adv):** **+0.2%** vs +0.6% forecast (prior +1.0%). A miss.\n- **Retail Inventories ex-Auto (adv):** **−0.3%** (no forecast; prior +0.6%).\n- These are low-impact releases. Futures barely reacted beyond the drift they were already on.\n\n## 2. Headlines Since 8:00 AM ET (Financial Juice)\n- **8:29: Trump will hold a press conference at Mar-a-Lago on Cuba at 9:30 ET.** It's headline risk at the cash open.\n- 8:08–8:09: Trump told Fox that Rubio spoke with Cuba, and that \"Cubans told Rubio they want peace.\"\n- 8:10: Schumer said Trump presented no evidence to justify the Cuba strike and Congress wasn't consulted.\n- 8:06: The Strategic Petroleum Reserve fell to 255.7M bbl, a record low.\n- Earlier: Cuba says it will try to avoid escalation. China, Russia, France and Italy condemned the strike.\n\n## 3. Futures, ETFs, VIX & Yields\n- **NQ:** 27,995 at 8:00 → **28,063** (~8:38), **+0.24% since 8:00**. Post-8:30 high 28,073, up ~200 pts off the 27,861 overnight low but still −0.7% vs 28,272.50.\n- **ES:** 7,449 → **7,456** (+0.09%). Post-8:30 range 7,451–7,457.5.\n- **RTY:** 2,706.6 → **2,709.3** (+0.10%).\n- **VIX:** 17.15 → **17.08**, flat (still up from 14.82 Thu). **US 10Y:** 5.02%, unchanged.\n- No futures move reached the 0.5% threshold. It's a slow grind higher off the lows, led by tech.\n\n### Pre-market levels\n- **QQQ:** **broke PMH 675.00** after 8:30 (8:30–8:45 high **676.05**). Last 675.10, so it's **retesting the old PMH**. The 2m 200 EMA reclaim zone was 675–675.8. PDL 678.54 is still overhead as resistance.\n- **SPY:** high 736.48, last 735.97. Still under PMH 736.70 and inside the 736.3–736.7 resistance band (PDL/PMH).\n- **IWM:** high 267.06, last 266.94. Back above the 266.4–266.7 pivot (PDL 266.73) but under PMH 267.43.\n- None moved meaningfully toward PDH. All three are still below their PDLs except IWM, which is hovering at its PDL.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline:** I rechecked at ~8:48 AM ET. The signed-in browser redirects to `https://v3.quantdata.us/pricing?planType=OPTIONS` because there's no active plan. That means no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented.\n\n## 5. Updated Game Plan (info, not advice; @Team2Trading rules)\n- **QQQ:** the PMH break came pre-market, and that range is a no-trade zone, so it's not a signal. After 9:45, a 15m close holding above 675–675.8 means calls toward PDL 678.54 (resistance from below). Falling back under 672.76 means puts toward 666.27 / 663.35.\n- **SPY:** a 15m close above 736.7 means calls toward 740.23–740.47. Losing 734.82 means puts toward 726.94.\n- **IWM:** a 15m close above 267.43 means calls toward 268.16–268.88. Losing 266.40 means puts toward 264.57.\n- **Big risk:** the Trump Cuba presser at 9:30 can whipsaw the open in thin holiday liquidity. Wait for the 9:45 15m close.\n",
+  "markdown": "# Post-Data Check: Tue Dec 29, 2026 (8:45 AM ET)\n_As of ~8:50 AM ET. Sources: Yahoo Finance 5-min bars (NQ/ES/RTY futures through ~8:38 ET; SPY/QQQ/IWM pre-market through 8:45 ET; VIX; ^TNX), Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge). Quant Data was not rechecked: the 7:52 AM check found every plan Expired._\n\n**Alert triggered:** **NO.** There was no 8:30 data, futures were flat since 8:00, no pre-market high or low broke, VIX was steady, and there were no market-moving headlines.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **No 8:30 releases today.** Next up is **9:00 AM: FHFA HPI m/m** (consensus 0.1%) and **Case-Shiller 20-city y/y** (consensus 2.4%). Both are low impact.\n- zerohedge (8:26) notes the year's **final coupon auction** is today, as a global bond selloff pushes yields higher.\n\n## 2. Headlines Since 8:00 AM ET\n- 7:58 (FJ): **UKMTO received a report of an incident in Hormuz** (Dec 28). It adds to the string of Gulf shipping incidents. Oil and risk showed no visible reaction.\n- 8:45–8:46 (Reuters/FirstSquawk): the UK leads allied backlash over Trump's Cuba strikes. That's ongoing political risk, not a new escalation.\n- 8:30: China will subsidize new EV purchases at 6% of price (CCTV). Reuters exclusive: China is near its 25M-ton US soybean purchase target.\n- 8:12: Mag 7 pre-market is mostly flat to −0.2%.\n- @Team2Trading had no new posts in this window.\n\n## 3. Futures, ETFs, VIX & Yields (since 8:00)\n- **NQ:** 28,136.50 → **28,131.25** (−0.02%). Range since 8:00 is 28,102.50–28,151.75. A brief dip to 28,102.50 on the 8:35 bar was bought.\n- **ES:** 7,477.00 → **7,475.50** (−0.02%). Range 7,474.25–7,479.50.\n- **RTY:** 2,706.60 → **2,706.40** (flat). Range 2,704.90–2,707.80.\n- **VIX:** 15.83 → **15.79**, flat. **US 10Y (^TNX):** ~**5.06%** (zerohedge cited a 5.10% high in the bond selloff).\n- No move reached the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY:** 738.14 (range since 7:55 is 738.05–738.65). It's inside PMH 738.80 / PML 737.43, under the 738.8–739.1 ceiling and above the 737.0–737.4 support band.\n- **QQQ:** 676.91 (bar closes 676.8–677.65). It's inside PMH 679.48 / PML 675.77. It dipped to ~676.6 after 8:30. Still below the 2m 200 EMA area (~677.6), so the slight bearish tilt holds.\n- **IWM:** 266.69 (266.59–266.86). It ticked a few cents above the 7:49 PMH of 266.66 with no news behind it. It's still sitting on the **266.60–266.71 pivot** (PDL / PMH / 200 EMA). This doesn't count as a breakout.\n- None moved toward PDH or PDL.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:52 AM check today found all subscriptions Expired (Options + Futures Nov 12, API Nov 22). So there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. Renew at https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (unchanged from the 8:00 brief; info, not advice; @Team2Trading rules)\n- Nothing before 9:45 ET. Wait for a 15m close beyond a level. The pre-market range is a no-trade zone.\n- **SPY:** above 739.12 means calls toward 740.23–740.47. Losing 736.99 means puts toward 735.58 / 734.78.\n- **QQQ:** above 679.5 means calls toward 680.84 / 683.49. Losing 675.25 means puts toward 674.00 / 672.19.\n- **IWM:** holding above 266.71 means calls toward 267.46–267.56. Losing 266.00 means puts toward 265.04 / 264.57.\n- **Watch:** the 9:00 home-price data (low impact), rising yields into today's auction, and Gulf shipping headlines.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-28_postdata.md"
+  "source_file": "2026-12-29_postdata.md"
 }

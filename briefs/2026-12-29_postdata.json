@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "type": "postdata",
+  "generated_at": "2026-12-29T08:45:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:50 AM ET. Sources: Yahoo Finance 5-min bars (NQ/ES/RTY futures through ~8:38 ET; SPY/QQQ/IWM pre-market through 8:45 ET; VIX; ^TNX), Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge). Quant Data was not rechecked: the 7:52 AM check found every plan Expired._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "7:58 (FJ): UKMTO received a report of an incident in Hormuz (Dec 28). It adds to the string of Gulf shipping incidents. Oil and risk showed no visible reaction.",
+      "8:45–8:46 (Reuters/FirstSquawk): the UK leads allied backlash over Trump's Cuba strikes. That's ongoing political risk, not a new escalation.",
+      "8:30: China will subsidize new EV purchases at 6% of price (CCTV). Reuters exclusive: China is near its 25M-ton US soybean purchase target.",
+      "8:12: Mag 7 pre-market is mostly flat to −0.2%.",
+      "@Team2Trading had no new posts in this window."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Tue Dec 29, 2026 (8:45 AM ET)\n_As of ~8:50 AM ET. Sources: Yahoo Finance 5-min bars (NQ/ES/RTY futures through ~8:38 ET; SPY/QQQ/IWM pre-market through 8:45 ET; VIX; ^TNX), Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge). Quant Data was not rechecked: the 7:52 AM check found every plan Expired._\n\n**Alert triggered:** **NO.** There was no 8:30 data, futures were flat since 8:00, no pre-market high or low broke, VIX was steady, and there were no market-moving headlines.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **No 8:30 releases today.** Next up is **9:00 AM: FHFA HPI m/m** (consensus 0.1%) and **Case-Shiller 20-city y/y** (consensus 2.4%). Both are low impact.\n- zerohedge (8:26) notes the year's **final coupon auction** is today, as a global bond selloff pushes yields higher.\n\n## 2. Headlines Since 8:00 AM ET\n- 7:58 (FJ): **UKMTO received a report of an incident in Hormuz** (Dec 28). It adds to the string of Gulf shipping incidents. Oil and risk showed no visible reaction.\n- 8:45–8:46 (Reuters/FirstSquawk): the UK leads allied backlash over Trump's Cuba strikes. That's ongoing political risk, not a new escalation.\n- 8:30: China will subsidize new EV purchases at 6% of price (CCTV). Reuters exclusive: China is near its 25M-ton US soybean purchase target.\n- 8:12: Mag 7 pre-market is mostly flat to −0.2%.\n- @Team2Trading had no new posts in this window.\n\n## 3. Futures, ETFs, VIX & Yields (since 8:00)\n- **NQ:** 28,136.50 → **28,131.25** (−0.02%). Range since 8:00 is 28,102.50–28,151.75. A brief dip to 28,102.50 on the 8:35 bar was bought.\n- **ES:** 7,477.00 → **7,475.50** (−0.02%). Range 7,474.25–7,479.50.\n- **RTY:** 2,706.60 → **2,706.40** (flat). Range 2,704.90–2,707.80.\n- **VIX:** 15.83 → **15.79**, flat. **US 10Y (^TNX):** ~**5.06%** (zerohedge cited a 5.10% high in the bond selloff).\n- No move reached the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY:** 738.14 (range since 7:55 is 738.05–738.65). It's inside PMH 738.80 / PML 737.43, under the 738.8–739.1 ceiling and above the 737.0–737.4 support band.\n- **QQQ:** 676.91 (bar closes 676.8–677.65). It's inside PMH 679.48 / PML 675.77. It dipped to ~676.6 after 8:30. Still below the 2m 200 EMA area (~677.6), so the slight bearish tilt holds.\n- **IWM:** 266.69 (266.59–266.86). It ticked a few cents above the 7:49 PMH of 266.66 with no news behind it. It's still sitting on the **266.60–266.71 pivot** (PDL / PMH / 200 EMA). This doesn't count as a breakout.\n- None moved toward PDH or PDL.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:52 AM check today found all subscriptions Expired (Options + Futures Nov 12, API Nov 22). So there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. Renew at https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (unchanged from the 8:00 brief; info, not advice; @Team2Trading rules)\n- Nothing before 9:45 ET. Wait for a 15m close beyond a level. The pre-market range is a no-trade zone.\n- **SPY:** above 739.12 means calls toward 740.23–740.47. Losing 736.99 means puts toward 735.58 / 734.78.\n- **QQQ:** above 679.5 means calls toward 680.84 / 683.49. Losing 675.25 means puts toward 674.00 / 672.19.\n- **IWM:** holding above 266.71 means calls toward 267.46–267.56. Losing 266.00 means puts toward 265.04 / 264.57.\n- **Watch:** the 9:00 home-price data (low impact), rising yields into today's auction, and Gulf shipping headlines.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-29_postdata.md"
+}
