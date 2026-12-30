@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "type": "postdata",
-  "generated_at": "2026-12-30T08:45:00-05:00",
+  "type": "close",
+  "generated_at": "2026-12-30T16:30:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge, @Team2Trading). Quant Data was not rechecked: the 7:41–7:44 AM check today found every plan Expired._",
+  "summary": "_As of ~4:30 PM ET. Sources: CNBC (ETFs, futures, indexes, VIX, yields, DXY, oil, gold, BTC; 1m bars), Financial Juice RSS (data, Fed minutes, settles, MOC), X (News stories; Reuters/FirstSquawk/DeItaone wires; @Team2Trading), ForexFactory calendar, TreasuryDirect, EarningShark._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,10 +27,10 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 737.28,
-      "pdh": null,
-      "pdl": null,
-      "pdc": null,
+      "spot": null,
+      "pdh": 729.82,
+      "pdl": 729.16,
+      "pdc": 731.08,
       "pmh": null,
       "pml": null,
       "net_gex_b": null,
@@ -42,10 +42,10 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 678.03,
-      "pdh": null,
-      "pdl": null,
-      "pdc": null,
+      "spot": 676.15,
+      "pdh": 669.51,
+      "pdl": 668.57,
+      "pdc": 670.57,
       "pmh": null,
       "pml": null,
       "net_gex_b": null,
@@ -57,10 +57,10 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 266.93,
-      "pdh": null,
-      "pdl": null,
-      "pdc": null,
+      "spot": 261.5,
+      "pdh": 262.36,
+      "pdl": 262.18,
+      "pdc": 263.14,
       "pmh": null,
       "pml": null,
       "net_gex_b": null,
@@ -98,24 +98,18 @@
   "macro": {
     "calendar": null,
     "earnings": null,
-    "headlines": [
-      "8:50–8:52 (FJ/FirstSquawk/DeItaone): Trump says he spoke with Putin and has a \"strong feeling\" Putin wants to end the war. Russia and Ukraine will swap another 1,404 prisoners. Futures showed no visible reaction.",
-      "8:39–8:40: a Russian strike temporarily halted gas flows through Ukraine, per the operator. Zelenskyy says Russia hit the power grid. WTI is ~$77.0, up from $76.7 at 7:59, but still down on the day.",
-      "8:22: gold hit its lowest level since Nov 25 (~$3,528) on a strong dollar and hawkish Fed pricing.",
-      "8:30 (zerohedge): \"Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides.\" Cuba remains a political story, with no new escalation.",
-      "8:19: Citi cut its BofA target to $57. @Team2Trading had no new posts in this window."
-    ],
+    "headlines": null,
     "cross_asset": {
       "vix": null,
       "us10y": null,
       "dxy": null,
-      "wti": null,
-      "brent": null,
+      "wti": 77.29,
+      "brent": 87.08,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Wed Dec 30, 2026 (8:45 AM ET)\n_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge, @Team2Trading). Quant Data was not rechecked: the 7:41–7:44 AM check today found every plan Expired._\n\n**Alert triggered:** **NO.** There was no 8:30 data, futures drifted slightly lower (−0.08%) since 8:00, no pre-market high or low broke after 8:00, VIX was flat, and no headline moved markets.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **No 8:30 releases today.** Still to come: **9:45 Chicago PMI** (consensus 56.2), **10:30 EIA crude inventories** (consensus 0.5M), and **2:00 PM FOMC Minutes** (high impact).\n\n## 2. Headlines Since 8:00 AM ET\n- 8:50–8:52 (FJ/FirstSquawk/DeItaone): **Trump says he spoke with Putin** and has a \"strong feeling\" Putin wants to end the war. Russia and Ukraine will swap another 1,404 prisoners. Futures showed no visible reaction.\n- 8:39–8:40: **a Russian strike temporarily halted gas flows through Ukraine**, per the operator. Zelenskyy says Russia hit the power grid. WTI is ~$77.0, up from $76.7 at 7:59, but still down on the day.\n- 8:22: gold hit its lowest level since Nov 25 (~$3,528) on a strong dollar and hawkish Fed pricing.\n- 8:30 (zerohedge): \"Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides.\" Cuba remains a political story, with no new escalation.\n- 8:19: Citi cut its BofA target to $57. **@Team2Trading had no new posts** in this window.\n\n## 3. Futures, ETFs, VIX & Yields (7:59 → 8:55 ET)\n- **NQ:** 28,178.75 → **28,156.25** (−0.08%). Range since 8:00 is 28,131.25–28,187.25.\n- **ES:** 7,469.75 → **7,464.00** (−0.08%). Range 7,460.25–7,469.75.\n- **RTY:** 2,711.7 → **2,708.0** (−0.14%). Range 2,706.5–2,711.9.\n- **VIX:** 15.53 → **15.59**, flat. **US 10Y:** 5.074% → **5.072%**, with a 5.093% high at ~8:35. **WTI:** 76.70 → 77.04.\n- No move came close to the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY 737.28.** Its range since 8:00 is 736.92–737.79. It pushed above the 7:40 PMH of 737.53 before 8:00 (session high 738.01), then faded. It's still above PML 736.09 and the 736.1–736.3 gap-fill support, and well below the **738.7–739.1** ceiling (PDH 738.67).\n- **QQQ 678.03.** Range since 8:00 is 677.50–678.78 (pre-market high ~679.01, just under PDH 679.33). It's still above PML 676.15.\n- **IWM 266.93.** Range since 8:00 is 266.82–267.29 (pre-market high 267.33). It's still above PML 266.55 and below PDH 267.69.\n- None moved toward PDH or PDL after the data window. There was a small giveback of the overnight semis bounce.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:41 AM check found all subscriptions Expired, so there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. Renew at https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (unchanged from the 8:00 brief; info, not advice; @Team2Trading rules)\n- No trades before 9:45 ET. Wait for a 15m close beyond PDH/PDL or the pre-market high/low. A break and retest is a continuation; a wick that closes back inside is a rejection.\n- **SPY:** above 738.67–739.12 → 740.23–740.47. Below 736.09 → 734.55 / 732.30.\n- **QQQ:** above 679.4 → 680.84 / 683.49. Below 676.15 → 674.7 / 673.29.\n- **IWM:** above 267.69 → 268.25 / 268.88. Below 266.55 → 265.70 / 265.04.\n- The 9:45 Chicago PMI lands right as the first 15m candle closes. Thin holiday tape plus the 2:00 PM FOMC Minutes means whipsaw risk.\n",
+  "markdown": "# Close Recap: Wed Dec 30, 2026\n_As of ~4:30 PM ET. Sources: CNBC (ETFs, futures, indexes, VIX, yields, DXY, oil, gold, BTC; 1m bars), Financial Juice RSS (data, Fed minutes, settles, MOC), X (News stories; Reuters/FirstSquawk/DeItaone wires; @Team2Trading), ForexFactory calendar, TreasuryDirect, EarningShark._\n\n> **⚠️ Quant Data is still offline (day 3), so tonight there's no GEX, flip, walls, or 9k+ flow.** I checked at ~4:25 PM ET. https://v3.quantdata.us/ still redirects to the **pricing page** (no active plan), even though the browser is signed in. I didn't touch the contract flow page. You can renew at https://v3.quantdata.us/user/settings/billing.\n\n**Headline:** It was a **trend-down day**. A weak Chicago PMI, AI-trade jitters (an NYT report on SpaceX/Tesla and Anthropic's Claude), and **hawkish FOMC minutes** at 2:00 PM all hit the tape. Every morning support broke on a 15m close, and the lows came at **2:42 PM** (IWM at 3:09). A late bounce came with a **+$4.7B S&P MOC buy imbalance**. **Small caps were the weakest** (IWM −1.55%). VIX rose 8%, and the dollar is at a two-year high.\n\n---\n\n## 1. Closes\n| | Close | % Chg | RTH High | RTH Low | Notes |\n|---|---:|---:|---:|---:|---|\n| **SPY** | **729.61** | −0.90% | 736.98 (9:48a) | 726.93 (2:42p) | Opened 736.42; 3:59 bar closed 730.15 |\n| **QQQ** | **669.63** | −0.75% | 677.92 (9:48a) | 665.42 (2:42p) | Opened 676.37 |\n| **IWM** | **262.45** | −1.55% | 266.84 (9:30a) | 261.50 (3:09p) | Opened 266.67 |\n| **ES** | ~7,388.00 | −0.90% | 7,460.50 (9:46a) | 7,359.00 (2:42p) | Full session 7,359.00–7,472.00 |\n| **NQ** | ~27,798.00 | −0.79% | 28,150.25 (9:48a) | 27,631.00 (2:42p) | Full session 27,631.00–28,196.00 |\n| **RTY** | ~2,664.10 | −1.51% | 2,707.20 (9:30a) | 2,653.30 (3:09p) | Full session 2,653.30–2,712.10 |\n\n_S&P 500 7,331.44 (−0.84%) · Nasdaq Comp 24,729.82 (−0.83%) · Dow 49,962.51 (−0.98%) · Russell 2000 2,645.18 (−1.53%) · SOX −1.49%. Futures are the ~4:13 PM quotes vs Tuesday's settle. Times are the start of the 1m ET bar. ETF closes are CNBC's official last prices._\n_Megacaps: NVDA −2.46%, META −2.34%, MU −1.98%, ORCL −1.60%, GOOGL −1.23%, AVGO −1.08%, AAPL −1.00%, AMZN −0.78%, MSFT +0.07%, TSLA +0.86%, PLTR +2.11%._\n\n## 2. Morning Levels: Held or Broke (15m closes)\n_Candle times are the candle's start. Final pre-market ranges: **SPY** 736.09–738.01 (the PMH rose from 737.53 after the brief). **QQQ** 674.21–679.01 (the PML fell from 676.15 and the PMH rose from 678.41). **IWM** 266.55–267.33._\n- **SPY:** The **738.7–739.1 ceiling HELD** and was never tested (RTH high 736.98). The 736.1–736.3 gap filled on the 9:45 candle. **PML 736.09 BROKE** on the 10:15 close (735.23), which triggered the puts setup. The **PDL 734.55 target was hit and BROKE** on the 10:30 close (733.15). **732.30 BROKE** at 11:00 (732.19). **728.15 BROKE** at 2:15 PM (727.41), after the minutes. The low was **726.93 at 2:42 PM**. @Team2Trading had posted **726.95** as his below-PDL target before the open, two cents from the low.\n- **QQQ:** The **679.2–679.4 ceiling HELD** (high 677.92). **676.15 BROKE** on the 10:00 close (676.06), which triggered puts. The 10:30 candle took out the **674.7 gap fill, PDL 673.29, and 672.19** in one move, closing at 672.13. **669.73 BROKE** at 12:45 PM (669.16). The low was 665.42 at 2:42 PM. QQQ closed back just under 669.73.\n- **IWM:** The **266.55–266.70 pivot BROKE** on the very first candle (9:30 close 265.80). The **PDL 265.70 BROKE** at 9:45 (265.52), the first candle allowed under the \"nothing before 9:45\" rule. **265.04 was hit** at 10:00 (low 264.96) and **broke** along with **264.57–264.67** at 10:15 (264.44). IWM never closed a 15m candle back above any of these levels. It ground lower all day to 261.50.\n- **Futures:** **ES** lost Tuesday's 7,438 low on the 10:30 close (7,422.50). **NQ** lost 27,962.75 on the 10:30 close (27,908.75). **RTY** lost 2,696.20 on the 9:45 close (2,693.80). None of the upside triggers fired.\n- **2m EMA 13/48/200 at the close:** SPY 729.82/729.16/731.08, QQQ 669.51/668.57/670.57, IWM 262.36/262.18/263.14. The late bounce pushed the 13 back above the 48, but **both are still under the 200 EMA**. So the 200 (~731 SPY / ~670.6 QQQ) is the first resistance overnight.\n\n## 3. Dealer Positioning & 9k+ Flow\n- **Not available**: the Quant Data plan has lapsed (see the top). I haven't estimated any GEX levels.\n\n## 4. What Drove It\n- **9:45 AM Chicago PMI came in at 53.9**, against a 56.0 forecast and 57.4 prior. That's a clear miss (FJ).\n- **10:30 AM EIA crude rose +4.96M**, against a +0.5M forecast. Distillates rose +4.38M and gasoline fell −0.46M (FJ). **WTI settled at $76.36 (−3.26%)** and **Brent at $87.03 (−2.62%)**.\n- **AI-trade jitters:** around 10:32 AM, the NYT reported that SpaceX and Tesla covertly used Anthropic's Claude and that Anthropic cut them off. Musk later said he cut them off himself. Hackers also reportedly tried to breach Anthropic at the same time as Google's breach. Reuters tied the afternoon weakness to \"uncertainty surrounding the durability of the AI trade.\" The selloff accelerated in the 10:30 candle.\n- **2:00 PM FOMC minutes were hawkish:** **almost all participants** saw further hikes as likely appropriate. **A couple** said moves larger than 25bp might become appropriate. **Most** said inflation progress had **stalled**, and price pressures had become more widespread. Staff raised their inflation forecast. The minutes also flagged downside risks from a tech-sector reassessment and from cyber incidents (FJ, Reuters). SPY made its low 42 minutes later.\n- **Geopolitics:** Trump is holding a **cabinet-level meeting on Iran**. CBS and Axios say it's expected **this evening**, so it's an overnight headline risk. Trump spoke with Putin, and the Kremlin says new talks could happen in Abu Dhabi in January. Russian strikes briefly halted gas flows through Ukraine.\n- **Close:** **the MOC imbalance was +$4.7B for the S&P** (+$1.8B for the NDX). That matches the 3:15–3:45 PM bounce.\n\n## 5. Cross-Asset\n- **VIX was 16.82 (+8.2%)**, with a high of 17.51 at 3:09 PM. VX front month is 18.44 (+2.3%).\n- **The 10Y was 5.07%** (+0.6bp, RTH range 5.05–5.08). **The 2Y was 4.85%** (−1.4bp).\n- **The dollar (DXY) was 106.98 (+0.17%)**. X News calls this a **two-year high**, with USD/JPY around 162.4.\n- **Oil:** WTI 77.29 after hours (it settled at 76.36) and Brent 87.08. **Gold:** 3,534 (−0.84%). **BTC:** 48,439 (+1.1%).\n\n## 6. Tonight & Tomorrow (ET)\n- **After-close earnings tonight:** only small caps. EarningShark lists 15 reporters on Wednesday (AACG, AEXA, ALAR and others) and 5 after the close this week. **There are no companies of $5B or more**, so earnings shouldn't move the indexes.\n- **Tonight:** the Iran meeting (headline risk). **8:30 PM** China's official manufacturing and non-manufacturing PMIs.\n- **Thu Dec 31:** **8:30 AM jobless claims** (est 188K, prior 181K). **10:30 AM natural gas storage** (est −92B, prior −101B). TreasuryDirect lists 4-week and 8-week bill auctions. It's month, quarter, and year-end, so expect rebalancing and thin liquidity. Earnings include BZAI, DTSS and HUBG (all small).\n- **Fri Jan 1: markets closed.**\n\n## 7. Tomorrow's Levels (today becomes the previous day)\n_Classic pivots use today's RTH high, low, and official close._\n- **SPY:** PDH **736.98** | PDC 729.61 | PDL **726.93** (that's @Team2Trading's 726.95 zone). The pivot is ~731.17 (R1 735.41, S1 725.37). Above: the 2m 200 at ~731.1, then **732.2–732.3** (broken), **734.55** (old PDL), and 736.09. Below: 726.93, then S1 ~725.4.\n- **QQQ:** PDH **677.92** | PDC 669.63 | PDL **665.42**. The pivot is ~670.99 (R1 676.56, S1 664.06). Above: **669.73**, the 2m 200 at ~670.6, then **672.1–673.3** (the broken PDL band) and 674.7. Below: 665.42, then S1 ~664.1.\n- **IWM:** PDH **266.84** | PDC 262.45 | PDL **261.50**. The pivot is ~263.60 (R1 265.70, S1 260.35). Above: 263.14 (2m 200), **263.17** (the 11:00 breakdown), **264.4–265.0**, and 265.70. Below: 261.50, then S1 ~260.35.\n- **ES (RTH):** 7,460.50 / 7,359.00. **NQ (RTH):** 28,150.25 / 27,631.00. **RTY (RTH):** 2,707.20 / 2,653.30.\n\n**Takeaway (info, not advice):** All three morning short setups triggered (SPY on losing 736.09, QQQ 676.15, IWM 266.55/PDL) and ran well past their first targets. The upside ceilings were never challenged. Going into year-end, the closes sit **just under the 2m 200 EMAs** after a late MOC bounce. A 15m close back above **SPY ~731 / QQQ ~670.6** would mean the bounce is extending. A rejection there, or a 15m close under **SPY 726.93 / QQQ 665.42 / IWM 261.50**, would continue the trend. The Iran meeting and the 8:30 claims are the overnight and early risks.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-30_postdata.md"
+  "source_file": "2026-12-30_close.md"
 }

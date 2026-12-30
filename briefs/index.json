@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-30T08:57:17-05:00",
-  "count": 179,
+  "updated_at": "2026-12-30T16:25:29-05:00",
+  "count": 180,
   "briefs": [
+    {
+      "date": "2026-12-30",
+      "type": "close",
+      "path": "briefs/2026-12-30_close.json",
+      "md_path": "briefs/2026-12-30_close.md",
+      "generated_at": "2026-12-30T16:30:00-05:00",
+      "summary": "_As of ~4:30 PM ET. Sources: CNBC (ETFs, futures, indexes, VIX, yields, DXY, oil, gold, BTC; 1m bars), Financial Juice RSS (data, Fed minutes, settles, MOC), X (News stories; Reuters/FirstSquawk/DeIta"
+    },
     {
       "date": "2026-12-30",
       "type": "postdata",
