@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-29T17:08:10-05:00",
-  "count": 177,
+  "updated_at": "2026-12-30T07:45:06-05:00",
+  "count": 178,
   "briefs": [
+    {
+      "date": "2026-12-30",
+      "type": "premarket",
+      "path": "briefs/2026-12-30_premarket.json",
+      "md_path": "briefs/2026-12-30_premarket.md",
+      "generated_at": "2026-12-30T07:40:00-05:00",
+      "summary": "_As of ~7:40 AM ET. Sources: CNBC quote and bar feeds (futures, ETFs, global markets, FX, commodities, yields), the ForexFactory calendar, the Financial Juice RSS feed, X (Reuters, FirstSquawk, DeItao"
+    },
     {
       "date": "2026-12-29",
       "type": "afterhours",
