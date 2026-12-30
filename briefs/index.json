@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-30T16:25:29-05:00",
-  "count": 180,
+  "updated_at": "2026-12-30T17:14:33-05:00",
+  "count": 181,
   "briefs": [
+    {
+      "date": "2026-12-30",
+      "type": "afterhours",
+      "path": "briefs/2026-12-30_afterhours.json",
+      "md_path": "briefs/2026-12-30_afterhours.md",
+      "generated_at": "2026-12-30T17:00:00-05:00",
+      "summary": "_As of ~5:15 PM ET. Sources: Yahoo Finance (ES/NQ/RTY/CL futures, SPY/QQQ/IWM extended hours), Financial Juice RSS, X wires (FirstSquawk/DeItaone/Reuters/zerohedge), X News, Axios, 4:00 PM close recap"
+    },
     {
       "date": "2026-12-30",
       "type": "close",

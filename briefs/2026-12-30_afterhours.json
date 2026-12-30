@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "type": "afterhours",
+  "generated_at": "2026-12-30T17:00:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~5:15 PM ET. Sources: Yahoo Finance (ES/NQ/RTY/CL futures, SPY/QQQ/IWM extended hours), Financial Juice RSS, X wires (FirstSquawk/DeItaone/Reuters/zerohedge), X News, Axios, 4:00 PM close recap._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 665.42,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# After-Hours Check: Wed Dec 30, 2026 (5:00 PM ET)\n_As of ~5:15 PM ET. Sources: Yahoo Finance (ES/NQ/RTY/CL futures, SPY/QQQ/IWM extended hours), Financial Juice RSS, X wires (FirstSquawk/DeItaone/Reuters/zerohedge), X News, Axios, 4:00 PM close recap._\n\n**Verdict: QUIET. No alert sent.** Futures are flat versus the close, no index-moving earnings came out, and there's no new major headline. The Iran meeting is an **overnight risk**: no decision has been made yet.\n\n## 1. Futures & ETFs vs the 4:00 PM close\n| | 4:00 PM close | Last | Change |\n|---|---:|---:|---:|\n| ES | ~7,388.00 | 7,388.25 (4:59 PM) | flat |\n| NQ | ~27,798.00 | 27,793.00 (4:59 PM) | −0.02% |\n| RTY | ~2,664.10 | 2,663.50 (4:59 PM) | −0.02% |\n| SPY | 729.61 | 729.98 (5:13 PM) | +0.05% |\n| QQQ | 669.63 | 669.97 (5:12 PM) | +0.05% (brief tick to 670.21 at 5:10) |\n| IWM | 262.45 | 262.46 (5:11 PM) | flat |\n| WTI | 76.36 settle | 77.07 (4:59 PM) | +0.9% |\n\nCME is in its 5:00–6:00 PM halt. Watch the 6:00 PM reopen.\n\n## 2. After-close earnings\nThere were no mega-cap or semi reports. Starbucks declared its quarterly dividend ($0.63), which was routine. **Nothing that moves the index.**\n\n## 3. News after 4:00 PM ET\n- **Iran:** Axios (Barak Ravid) says Trump is meeting his national security team at Mar-a-Lago **this evening**: Vance, Rubio, Hegseth, Caine and Ratcliffe. He is weighing whether to **resume major combat operations in the coming days**. An official said Trump \"hasn't made a decision yet\" and called it \"the same discussion we have had multiple times.\" The close recap already flagged this meeting. **It's the main overnight headline risk:** a strike decision would likely lift oil and hit ES/NQ.\n- Russia says its New Year ceasefire with Ukraine is in effect (4:08 PM). Kim Jong Un replied to Putin (KCNA). France's PM warned of \"unprecedented\" cyberattacks. Commentary on the US strikes on Cuba continues.\n- Financial Juice had no market-moving items after 4:00 PM (as of 5:13 PM).\n\n## 4. Tomorrow's levels (unchanged from the 4:00 PM recap)\n- **SPY:** close 729.61, RTH low 726.93, high 736.98. The 2m 200 EMA at ~731 is first resistance, with 728.15 below.\n- **QQQ:** close 669.63, low 665.42. 669.73 is the pivot, and the 200 EMA sits at ~670.6.\n- **IWM:** close 262.45, low 261.50, 200 EMA ~263.14.\n- **ES** 7,460.50 / 7,359.00. **NQ** 28,150.25 / 27,631.00. **RTY** 2,707.20 / 2,653.30 (RTH high/low).\n- **Overnight:** an Iran strike headline plus an oil spike favors a retest of the lows (SPY 726.93 / QQQ 665.42). No news probably means a chop under the 200 EMA.\n- Quant Data is still lapsed, so there's no GEX or 9k+ flow.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-30_afterhours.md"
+}
