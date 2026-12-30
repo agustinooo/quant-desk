@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-30T07:45:06-05:00",
-  "count": 178,
+  "updated_at": "2026-12-30T08:57:17-05:00",
+  "count": 179,
   "briefs": [
+    {
+      "date": "2026-12-30",
+      "type": "postdata",
+      "path": "briefs/2026-12-30_postdata.json",
+      "md_path": "briefs/2026-12-30_postdata.md",
+      "generated_at": "2026-12-30T08:45:00-05:00",
+      "summary": "_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, De"
+    },
     {
       "date": "2026-12-30",
       "type": "premarket",

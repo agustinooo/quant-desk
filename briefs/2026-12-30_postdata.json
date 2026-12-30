@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "type": "postdata",
+  "generated_at": "2026-12-30T08:45:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge, @Team2Trading). Quant Data was not rechecked: the 7:41–7:44 AM check today found every plan Expired._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 737.28,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 678.03,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 266.93,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "8:50–8:52 (FJ/FirstSquawk/DeItaone): Trump says he spoke with Putin and has a \"strong feeling\" Putin wants to end the war. Russia and Ukraine will swap another 1,404 prisoners. Futures showed no visible reaction.",
+      "8:39–8:40: a Russian strike temporarily halted gas flows through Ukraine, per the operator. Zelenskyy says Russia hit the power grid. WTI is ~$77.0, up from $76.7 at 7:59, but still down on the day.",
+      "8:22: gold hit its lowest level since Nov 25 (~$3,528) on a strong dollar and hawkish Fed pricing.",
+      "8:30 (zerohedge): \"Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides.\" Cuba remains a political story, with no new escalation.",
+      "8:19: Citi cut its BofA target to $57. @Team2Trading had no new posts in this window."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Wed Dec 30, 2026 (8:45 AM ET)\n_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge, @Team2Trading). Quant Data was not rechecked: the 7:41–7:44 AM check today found every plan Expired._\n\n**Alert triggered:** **NO.** There was no 8:30 data, futures drifted slightly lower (−0.08%) since 8:00, no pre-market high or low broke after 8:00, VIX was flat, and no headline moved markets.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **No 8:30 releases today.** Still to come: **9:45 Chicago PMI** (consensus 56.2), **10:30 EIA crude inventories** (consensus 0.5M), and **2:00 PM FOMC Minutes** (high impact).\n\n## 2. Headlines Since 8:00 AM ET\n- 8:50–8:52 (FJ/FirstSquawk/DeItaone): **Trump says he spoke with Putin** and has a \"strong feeling\" Putin wants to end the war. Russia and Ukraine will swap another 1,404 prisoners. Futures showed no visible reaction.\n- 8:39–8:40: **a Russian strike temporarily halted gas flows through Ukraine**, per the operator. Zelenskyy says Russia hit the power grid. WTI is ~$77.0, up from $76.7 at 7:59, but still down on the day.\n- 8:22: gold hit its lowest level since Nov 25 (~$3,528) on a strong dollar and hawkish Fed pricing.\n- 8:30 (zerohedge): \"Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides.\" Cuba remains a political story, with no new escalation.\n- 8:19: Citi cut its BofA target to $57. **@Team2Trading had no new posts** in this window.\n\n## 3. Futures, ETFs, VIX & Yields (7:59 → 8:55 ET)\n- **NQ:** 28,178.75 → **28,156.25** (−0.08%). Range since 8:00 is 28,131.25–28,187.25.\n- **ES:** 7,469.75 → **7,464.00** (−0.08%). Range 7,460.25–7,469.75.\n- **RTY:** 2,711.7 → **2,708.0** (−0.14%). Range 2,706.5–2,711.9.\n- **VIX:** 15.53 → **15.59**, flat. **US 10Y:** 5.074% → **5.072%**, with a 5.093% high at ~8:35. **WTI:** 76.70 → 77.04.\n- No move came close to the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY 737.28.** Its range since 8:00 is 736.92–737.79. It pushed above the 7:40 PMH of 737.53 before 8:00 (session high 738.01), then faded. It's still above PML 736.09 and the 736.1–736.3 gap-fill support, and well below the **738.7–739.1** ceiling (PDH 738.67).\n- **QQQ 678.03.** Range since 8:00 is 677.50–678.78 (pre-market high ~679.01, just under PDH 679.33). It's still above PML 676.15.\n- **IWM 266.93.** Range since 8:00 is 266.82–267.29 (pre-market high 267.33). It's still above PML 266.55 and below PDH 267.69.\n- None moved toward PDH or PDL after the data window. There was a small giveback of the overnight semis bounce.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:41 AM check found all subscriptions Expired, so there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. Renew at https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (unchanged from the 8:00 brief; info, not advice; @Team2Trading rules)\n- No trades before 9:45 ET. Wait for a 15m close beyond PDH/PDL or the pre-market high/low. A break and retest is a continuation; a wick that closes back inside is a rejection.\n- **SPY:** above 738.67–739.12 → 740.23–740.47. Below 736.09 → 734.55 / 732.30.\n- **QQQ:** above 679.4 → 680.84 / 683.49. Below 676.15 → 674.7 / 673.29.\n- **IWM:** above 267.69 → 268.25 / 268.88. Below 266.55 → 265.70 / 265.04.\n- The 9:45 Chicago PMI lands right as the first 15m candle closes. Thin holiday tape plus the 2:00 PM FOMC Minutes means whipsaw risk.\n",
+  "macro_markdown": null,
+  "source_file": "2026-12-30_postdata.md"
+}

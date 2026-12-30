@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "type": "postdata",
-  "generated_at": "2026-12-29T08:45:00-05:00",
+  "generated_at": "2026-12-30T08:45:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:50 AM ET. Sources: Yahoo Finance 5-min bars (NQ/ES/RTY futures through ~8:38 ET; SPY/QQQ/IWM pre-market through 8:45 ET; VIX; ^TNX), Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge). Quant Data was not rechecked: the 7:52 AM check found every plan Expired._",
+  "summary": "_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge, @Team2Trading). Quant Data was not rechecked: the 7:41–7:44 AM check today found every plan Expired._",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": null,
+      "spot": 737.28,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": null,
+      "spot": 678.03,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": null,
+      "spot": 266.93,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -99,11 +99,11 @@
     "calendar": null,
     "earnings": null,
     "headlines": [
-      "7:58 (FJ): UKMTO received a report of an incident in Hormuz (Dec 28). It adds to the string of Gulf shipping incidents. Oil and risk showed no visible reaction.",
-      "8:45–8:46 (Reuters/FirstSquawk): the UK leads allied backlash over Trump's Cuba strikes. That's ongoing political risk, not a new escalation.",
-      "8:30: China will subsidize new EV purchases at 6% of price (CCTV). Reuters exclusive: China is near its 25M-ton US soybean purchase target.",
-      "8:12: Mag 7 pre-market is mostly flat to −0.2%.",
-      "@Team2Trading had no new posts in this window."
+      "8:50–8:52 (FJ/FirstSquawk/DeItaone): Trump says he spoke with Putin and has a \"strong feeling\" Putin wants to end the war. Russia and Ukraine will swap another 1,404 prisoners. Futures showed no visible reaction.",
+      "8:39–8:40: a Russian strike temporarily halted gas flows through Ukraine, per the operator. Zelenskyy says Russia hit the power grid. WTI is ~$77.0, up from $76.7 at 7:59, but still down on the day.",
+      "8:22: gold hit its lowest level since Nov 25 (~$3,528) on a strong dollar and hawkish Fed pricing.",
+      "8:30 (zerohedge): \"Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides.\" Cuba remains a political story, with no new escalation.",
+      "8:19: Citi cut its BofA target to $57. @Team2Trading had no new posts in this window."
     ],
     "cross_asset": {
       "vix": null,
@@ -115,7 +115,7 @@
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Tue Dec 29, 2026 (8:45 AM ET)\n_As of ~8:50 AM ET. Sources: Yahoo Finance 5-min bars (NQ/ES/RTY futures through ~8:38 ET; SPY/QQQ/IWM pre-market through 8:45 ET; VIX; ^TNX), Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge). Quant Data was not rechecked: the 7:52 AM check found every plan Expired._\n\n**Alert triggered:** **NO.** There was no 8:30 data, futures were flat since 8:00, no pre-market high or low broke, VIX was steady, and there were no market-moving headlines.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **No 8:30 releases today.** Next up is **9:00 AM: FHFA HPI m/m** (consensus 0.1%) and **Case-Shiller 20-city y/y** (consensus 2.4%). Both are low impact.\n- zerohedge (8:26) notes the year's **final coupon auction** is today, as a global bond selloff pushes yields higher.\n\n## 2. Headlines Since 8:00 AM ET\n- 7:58 (FJ): **UKMTO received a report of an incident in Hormuz** (Dec 28). It adds to the string of Gulf shipping incidents. Oil and risk showed no visible reaction.\n- 8:45–8:46 (Reuters/FirstSquawk): the UK leads allied backlash over Trump's Cuba strikes. That's ongoing political risk, not a new escalation.\n- 8:30: China will subsidize new EV purchases at 6% of price (CCTV). Reuters exclusive: China is near its 25M-ton US soybean purchase target.\n- 8:12: Mag 7 pre-market is mostly flat to −0.2%.\n- @Team2Trading had no new posts in this window.\n\n## 3. Futures, ETFs, VIX & Yields (since 8:00)\n- **NQ:** 28,136.50 → **28,131.25** (−0.02%). Range since 8:00 is 28,102.50–28,151.75. A brief dip to 28,102.50 on the 8:35 bar was bought.\n- **ES:** 7,477.00 → **7,475.50** (−0.02%). Range 7,474.25–7,479.50.\n- **RTY:** 2,706.60 → **2,706.40** (flat). Range 2,704.90–2,707.80.\n- **VIX:** 15.83 → **15.79**, flat. **US 10Y (^TNX):** ~**5.06%** (zerohedge cited a 5.10% high in the bond selloff).\n- No move reached the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY:** 738.14 (range since 7:55 is 738.05–738.65). It's inside PMH 738.80 / PML 737.43, under the 738.8–739.1 ceiling and above the 737.0–737.4 support band.\n- **QQQ:** 676.91 (bar closes 676.8–677.65). It's inside PMH 679.48 / PML 675.77. It dipped to ~676.6 after 8:30. Still below the 2m 200 EMA area (~677.6), so the slight bearish tilt holds.\n- **IWM:** 266.69 (266.59–266.86). It ticked a few cents above the 7:49 PMH of 266.66 with no news behind it. It's still sitting on the **266.60–266.71 pivot** (PDL / PMH / 200 EMA). This doesn't count as a breakout.\n- None moved toward PDH or PDL.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:52 AM check today found all subscriptions Expired (Options + Futures Nov 12, API Nov 22). So there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. Renew at https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (unchanged from the 8:00 brief; info, not advice; @Team2Trading rules)\n- Nothing before 9:45 ET. Wait for a 15m close beyond a level. The pre-market range is a no-trade zone.\n- **SPY:** above 739.12 means calls toward 740.23–740.47. Losing 736.99 means puts toward 735.58 / 734.78.\n- **QQQ:** above 679.5 means calls toward 680.84 / 683.49. Losing 675.25 means puts toward 674.00 / 672.19.\n- **IWM:** holding above 266.71 means calls toward 267.46–267.56. Losing 266.00 means puts toward 265.04 / 264.57.\n- **Watch:** the 9:00 home-price data (low impact), rising yields into today's auction, and Gulf shipping headlines.\n",
+  "markdown": "# Post-Data Check: Wed Dec 30, 2026 (8:45 AM ET)\n_As of ~8:56 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, US10Y, WTI through 8:55 ET), ForexFactory calendar, Financial Juice RSS, X wires (Reuters, FirstSquawk, DeItaone, zerohedge, @Team2Trading). Quant Data was not rechecked: the 7:41–7:44 AM check today found every plan Expired._\n\n**Alert triggered:** **NO.** There was no 8:30 data, futures drifted slightly lower (−0.08%) since 8:00, no pre-market high or low broke after 8:00, VIX was flat, and no headline moved markets.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **No 8:30 releases today.** Still to come: **9:45 Chicago PMI** (consensus 56.2), **10:30 EIA crude inventories** (consensus 0.5M), and **2:00 PM FOMC Minutes** (high impact).\n\n## 2. Headlines Since 8:00 AM ET\n- 8:50–8:52 (FJ/FirstSquawk/DeItaone): **Trump says he spoke with Putin** and has a \"strong feeling\" Putin wants to end the war. Russia and Ukraine will swap another 1,404 prisoners. Futures showed no visible reaction.\n- 8:39–8:40: **a Russian strike temporarily halted gas flows through Ukraine**, per the operator. Zelenskyy says Russia hit the power grid. WTI is ~$77.0, up from $76.7 at 7:59, but still down on the day.\n- 8:22: gold hit its lowest level since Nov 25 (~$3,528) on a strong dollar and hawkish Fed pricing.\n- 8:30 (zerohedge): \"Futures flat ahead of Fed minutes as Google hack lifts cyber stocks, oil slides.\" Cuba remains a political story, with no new escalation.\n- 8:19: Citi cut its BofA target to $57. **@Team2Trading had no new posts** in this window.\n\n## 3. Futures, ETFs, VIX & Yields (7:59 → 8:55 ET)\n- **NQ:** 28,178.75 → **28,156.25** (−0.08%). Range since 8:00 is 28,131.25–28,187.25.\n- **ES:** 7,469.75 → **7,464.00** (−0.08%). Range 7,460.25–7,469.75.\n- **RTY:** 2,711.7 → **2,708.0** (−0.14%). Range 2,706.5–2,711.9.\n- **VIX:** 15.53 → **15.59**, flat. **US 10Y:** 5.074% → **5.072%**, with a 5.093% high at ~8:35. **WTI:** 76.70 → 77.04.\n- No move came close to the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY 737.28.** Its range since 8:00 is 736.92–737.79. It pushed above the 7:40 PMH of 737.53 before 8:00 (session high 738.01), then faded. It's still above PML 736.09 and the 736.1–736.3 gap-fill support, and well below the **738.7–739.1** ceiling (PDH 738.67).\n- **QQQ 678.03.** Range since 8:00 is 677.50–678.78 (pre-market high ~679.01, just under PDH 679.33). It's still above PML 676.15.\n- **IWM 266.93.** Range since 8:00 is 266.82–267.29 (pre-market high 267.33). It's still above PML 266.55 and below PDH 267.69.\n- None moved toward PDH or PDL after the data window. There was a small giveback of the overnight semis bounce.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:41 AM check found all subscriptions Expired, so there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. Renew at https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (unchanged from the 8:00 brief; info, not advice; @Team2Trading rules)\n- No trades before 9:45 ET. Wait for a 15m close beyond PDH/PDL or the pre-market high/low. A break and retest is a continuation; a wick that closes back inside is a rejection.\n- **SPY:** above 738.67–739.12 → 740.23–740.47. Below 736.09 → 734.55 / 732.30.\n- **QQQ:** above 679.4 → 680.84 / 683.49. Below 676.15 → 674.7 / 673.29.\n- **IWM:** above 267.69 → 268.25 / 268.88. Below 266.55 → 265.70 / 265.04.\n- The 9:45 Chicago PMI lands right as the first 15m candle closes. Thin holiday tape plus the 2:00 PM FOMC Minutes means whipsaw risk.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-29_postdata.md"
+  "source_file": "2026-12-30_postdata.md"
 }
