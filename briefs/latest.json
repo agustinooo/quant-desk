@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "type": "premarket",
-  "generated_at": "2026-12-31T07:50:00-05:00",
+  "type": "postdata",
+  "generated_at": "2026-12-31T08:45:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~7:50 AM ET. Sources: CNBC quote and bar feeds (futures, ETFs, global markets, FX, commodities, yields), the ForexFactory calendar, the Financial Juice RSS feed, X (Reuters, FirstSquawk and zerohedge wires, plus @Team2Trading), EarningShark, Massive (options contracts), SIFMA, and MarketCalendars.com._",
+  "summary": "_As of ~8:47 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, VX front month, US10Y, WTI, DXY, gold, through 8:46 ET), ForexFactory calendar, Financial Juice RSS, X wires (FirstSquawk, DeItaone, zerohedge, Reuters, financialjuice) and @Team2Trading. Quant Data was not rechecked because the 7:46–7:48 AM check today found every plan Expired._",
   "futures": {
     "NQ": {
-      "last": 27643.75,
-      "change_pct": -0.63,
+      "last": null,
+      "change_pct": null,
       "high": null,
       "low": null
     },
     "ES": {
-      "last": 7355.0,
-      "change_pct": -0.49,
+      "last": null,
+      "change_pct": null,
       "high": null,
       "low": null
     },
     "RTY": {
-      "last": 2651.5,
-      "change_pct": -0.45,
+      "last": null,
+      "change_pct": null,
       "high": null,
       "low": null
     }
   },
   "tickers": {
     "SPY": {
-      "spot": 729.61,
+      "spot": 727.29,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -42,7 +42,7 @@
       "game_plan": null
     },
     "QQQ": {
-      "spot": 669.63,
+      "spot": 666.67,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 262.45,
+      "spot": 261.38,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -79,7 +79,7 @@
       "pdc": null,
       "pmh": null,
       "pml": null,
-      "ratio_to_etf": 41.502,
+      "ratio_to_etf": null,
       "approximate": true,
       "basis": null
     },
@@ -89,46 +89,33 @@
       "pdc": null,
       "pmh": null,
       "pml": null,
-      "ratio_to_etf": 10.118,
+      "ratio_to_etf": null,
       "approximate": true,
       "basis": null
     }
   },
   "big_flow": [],
   "macro": {
-    "calendar": [
-      "8:30 AM: initial jobless claims. Forecast 188K, prior 181K. Low impact in ForexFactory. It wasn't moved for New Year's Eve: ForexFactory lists it today, and FRED's calendar also shows today's date. Last week's release was Wed Dec 23.",
-      "10:30 AM: EIA natural gas storage. Forecast −92B, prior −101B. Low impact.",
-      "2:00 PM: bond market early close, as recommended by SIFMA (verified in its Dec 11 notice). US stocks trade a full session, 9:30 AM–4:00 PM ET.",
-      "Overnight data: China's official December manufacturing PMI was 49.5 (prior 49.4), and non-manufacturing PMI was 50.0 (prior 49.7). South Korean December CPI was 2.9% y/y, against a 2.7% forecast.",
-      "Fed speakers: none listed in the calendar feed.",
-      "Expiration: today is Thursday, and the December monthly opex was Dec 18, but today is still an expiration day. Massive lists standard SPY, QQQ, and IWM calls and puts expiring Dec 31, the end of the quarter and year. Cboe lists all three ETFs for its Quarterlys options, and the OCC calendar marks Dec 31 as a quarterly expiration date. This week's Friday weeklies also expire today because tomorrow is a holiday. @Team2Trading trades lightly on expiration days.",
-      "Year-end flows: expect possible quarter- and year-end rebalancing and window dressing, especially into the close. Liquidity is thin, with several overseas markets closed or on half-days.",
-      "Tomorrow (Fri Jan 1): US stocks and bonds are closed for New Year's Day.",
-      "Earnings (EarningShark): before the open today, only UXIN. Nine more have no confirmed time (including BZAI, HUBG, MTR, and PRT). Yesterday after the close, the only confirmed report was OPHI (EPS −1.89 vs −0.50 estimate). No confirmed after-close reports tonight. Nothing in earnings should move the indexes.",
-      "Source notes: the Nasdaq calendar feed didn't return data. EarningShark and ForexFactory covered earnings and the economic calendar. X returned no DeItaone posts since Wednesday's close, so no DeItaone headlines are included."
-    ],
+    "calendar": null,
     "earnings": null,
     "headlines": [
-      "Iran: Reuters reported that oil rose 5% after a report that the US is weighing new Iran strikes. zerohedge said Trump is seriously weighing major new strikes, two days after the Cuba strikes. At 1:20 AM ET, Iranian state media cited Iran's army as saying 7 tankers caught fire after hitting naval mines in the Strait of Hormuz. Iran's foreign minister said Iran is \"ready for war more than anytime before\", then later said there's a path to ending the war if the US is serious. Qatar and Oman discussed de-escalation.",
-      "Gulf: the Houthis demanded the evacuation of a commercial tower in Riyadh, and the Saudi-led coalition said it intercepted a Houthi ballistic missile toward Riyadh. Riyadh later said the danger had passed.",
-      "Copper: White House signed a decree modifying copper imports. zerohedge reported a 15% tariff on refined copper from Jan 1, 2027, rising to 30% on Jan 1, 2028. FirstSquawk and zerohedge said copper prices surged.",
-      "Cuba/Ukraine: Reuters reported that US intelligence hasn't found that Cuba is developing the missiles Trump cited. Russia's defense ministry said it's observing the Ukraine ceasefire and accused Kyiv of violations.",
-      "China: the PBOC injected 993.5B yuan via overnight reverse repos, and the yuan fixing is again the strongest since July 11, 2022. China criticized the US ban on Chinese cars and extended tariff suspensions on some Canadian goods through 2028.",
-      "Tech/semis: chip stocks lead the pre-market decline: MU −1.75%, AMD −1.53%, AVGO −1.32%, GOOGL −1.14%, NVDA −0.92%. TSM is +0.51%. American Air and United fell 2.2% and 2.1% (FirstSquawk). Crypto-related stocks rose with Bitcoin.",
-      "Other: traders boosted bets on ECB hikes, favoring two more 25bp hikes in 2027. Europe's ban on Russian LNG is in the headlines (zerohedge)."
+      "8:30–8:31: the claims prints above. FJ \"US Sentiment: No Santa Rally?\"",
+      "8:23: all Mag 7 names are lower pre-market (GOOGL −1%+, NVDA/AMZN/META −0.8%).",
+      "8:18–8:25 (overnight recap, not new): 15% tariff on refined copper imports starting Jan 1 (Reuters), oil up as much as 5% on a report that the US is weighing new Iran strikes, and Gulf bourses lower.",
+      "8:45: Cuba coverage (USAF tankers near GTMO; Reuters sources say US intel hasn't found the missiles Trump cited). No visible market reaction.",
+      "@Team2Trading had no new posts in this window."
     ],
     "cross_asset": {
-      "vix": 18.03,
+      "vix": null,
       "us10y": null,
-      "dxy": 107.04,
-      "wti": 80.83,
-      "brent": 89.15,
+      "dxy": 107.05,
+      "wti": null,
+      "brent": null,
       "gold": null
     }
   },
-  "takeaway": "- **Pivots, now acting as resistance:** SPY **726.23–726.93** (~ES 7,348–7,355), QQQ **665.20–665.42** (~NQ 27,607–27,617), and IWM **261.37–261.50** (~RTY 2,650–2,651). Each combines the pre-market low with Wednesday's PDL.\n- **Upside price targets:** the 2m 200 EMAs and pre-market highs, SPY **727.9–728.3**, QQQ **667.6–668.6**, and IWM **261.89–261.91**, then the gap fills at Wednesday's closes (SPY 729.61, QQQ 669.63, IWM 262.45) and the untested Wednesday rejections.\n- **Downside targets:** SPY **724.55**, QQQ **663.36**, and IWM **260.26**.\n- The 2m EMA stacks are **bearish on all three** going into the open. A gap-down below PDL, rising oil and yields, today's expiration, and thin year-end liquidity raise the risk of sharp moves in either direction.\n- **There are no dealer magnets today** because Quant Data is offline. These are price-only levels until the plan is renewed.",
-  "markdown": "# Pre-Market Brief: Thu Dec 31, 2026\n_As of ~7:50 AM ET. Sources: CNBC quote and bar feeds (futures, ETFs, global markets, FX, commodities, yields), the ForexFactory calendar, the Financial Juice RSS feed, X (Reuters, FirstSquawk and zerohedge wires, plus @Team2Trading), EarningShark, Massive (options contracts), SIFMA, and MarketCalendars.com._\n\n> **⚠️ Quant Data is still offline because the plan has lapsed. You're still signed in.** I checked at ~7:46–7:48 AM ET. Every subscription still shows **Expired**: Options + Futures Monthly on Nov 12 and API Monthly on Nov 22, and the API renewal payments on Nov 22–25 failed. Opening the site sends you to the pricing page, and neither Exposure nor My Pages (including contract flow) will open. Create/Manage Pages is disabled. That means there's **no Net GEX, flip, walls, heatmap magnets, or 9,000+ contract flow today.** No filters or dates were changed. To renew: https://v3.quantdata.us/user/settings/billing. Everything below comes from price action and public sources.\n\n**Headline:** Futures sold off to new overnight lows just before 7:50 AM ET as **oil jumped ~6%** on Iran risk, after Wednesday's trend-down day. As of the 7:49 AM bars, NQ is **−0.68%**, ES is **−0.51%**, and RTY is **−0.45%** versus Wednesday's 3:59 PM bars. **All three ETFs are trading below Wednesday's PDL.** **Jobless claims are out today at 8:30 AM ET**, on the normal Thursday schedule. It's the last trading day of the quarter and year, with **SPY/QQQ/IWM options expiring today**, and the bond market closes early at **2:00 PM ET**. VIX is **18.03**, the 10Y is **5.13%**, and WTI is **+5.85%**.\n\n---\n\n## 1. Dealer Positioning & Options Flow\n- **No GEX, gamma flip, walls, heatmap nodes, or 9k+ prints are available** because the Quant Data plan has lapsed. I haven't invented positioning levels to fill the gap.\n- **From your historical study:** heavy put selling at the bid during deep negative GEX came before snap-back rallies. Short-dated put buying into an event tended to come before whipsaws, and a lack of big prints didn't mean calm. With the selloff, the Iran headlines, and today's expiration, both patterns are worth watching for, but today we can't see the GEX or the flow to confirm either one.\n- In your big-moves history, US–Iran and Strait of Hormuz news drove some of the biggest up-days, mostly when tensions eased. On May 15, a jump in yields and oil hit small caps hardest, a backdrop similar to this morning.\n\n---\n\n## 2. Combined Levels Map (@Team2Trading layer)\n_PDH/PDL are from Wed Dec 30 RTH. The pre-market range covers 4:00 to 7:49 AM ET and **can still change before 9:30**. The 2m EMAs include extended hours. Futures equivalents use the 7:49 ratios (ES/SPY 10.118, NQ/QQQ 41.502, RTY/IWM 10.139) and are **approximate**._\n\n**Bias framing (his rules):** all three are set to open **below Wednesday's PDL**, which would turn each PDL into the main resistance. His bias stays short while the PDL holds on a retest. A 15m close back above the PDL, followed by a retest that holds, would undo that. Treat the pre-market range as a **no-trade zone**. Wait for a **15-minute close** beyond PDH/PDL or PMH/PML, and **take nothing before 9:45 ET**. His four triggers: a break and retest of PDH or a bounce at PDL is bullish; a rejection at PDH or a break and retest of PDL is bearish. Yesterday @Team2Trading highlighted that his pre-open SPY downside level, \"Below the PDL I'm looking at 726.95\", was two cents from Wednesday's SPY low of 726.93. SPY is now trading under that level.\n\n### SPY: pre-market 726.24 (−0.46% vs 729.61 close)\n- **PDH 736.98 | PDL 726.93 | PMH 728.28 | PML 726.23**\n- **Untested 15m zones:** above: **732.05** (Wed 12:15 PM rejection), then **736.98** (PDH) and **739.12** (Dec 28). Below: **724.55** (Dec 22), then **718.26** (Dec 18).\n- **2m EMA 13/48/200:** 726.99 / 727.26 / 727.89. **Bearish stack** (13 < 48 < 200), with price below all three.\n- **Confluence:** PML 726.23 and PDL 726.93 are 0.10% apart (the new lows came at 7:49 AM), and the 13 EMA at 726.99 sits on the PDL. That makes **726.2–727.0 the pivot**, now overhead. The 2m 200 EMA at 727.89 and PMH 728.28 are 0.05% apart, so **727.9–728.3 is the next ceiling**.\n- **Approx. ES:** PDH ~7,457 (ES Wed RTH high 7,460.50), 732.05 ~7,407, Wed close ~7,382, PMH/200 EMA ~7,365–7,369, PDL ~7,355 (ES Wed RTH low 7,359), PML ~7,348, 724.55 ~7,331. The ES overnight range is 7,347.00–7,393.50, last 7,348.00.\n- **Game plan (info, not advice):** Break 726.93 and calls toward 727.89–728.28, then 729.61; lose 726.23 and puts toward 724.55, then 718.26.\n\n### QQQ: pre-market 665.22 (−0.66% vs 669.63 close)\n- **PDH 677.92 | PDL 665.42 | PMH 668.59 | PML 665.20**\n- **Untested 15m zones:** above: **671.98** (Wed 12:15 PM rejection), then **677.92–678.00** (PDH and Dec 29). Below: **663.36** (Dec 22), just above the Dec 18 low of 663.33. The Dec 23 low at 666.39 is former support overhead.\n- **2m EMA 13/48/200:** 666.17 / 666.65 / 667.62. **Bearish stack**, and QQQ is the weakest of the three pre-market.\n- **Confluence:** PML 665.20 and PDL 665.42 are only 0.03% apart, so **665.2–665.4 is the key pivot**. The 2m 200 EMA at 667.62 is 0.15% below PMH 668.59.\n- **Approx. NQ:** PDH ~28,135 (NQ Wed RTH high 28,150.25), 671.98 ~27,889, Wed close ~27,791, PMH ~27,748, 200 EMA ~27,710, PDL ~27,617 (NQ Wed RTH low 27,631), PML ~27,607, 663.36 ~27,531. The NQ overnight range is 27,603.50–27,884.00, last 27,608.25.\n- **Game plan (info, not advice):** Break 665.42 and calls toward 667.62–668.59, then 669.63; lose 665.20 and puts toward 663.36.\n\n### IWM: pre-market 261.41 (−0.40% vs 262.45 close)\n- **PDH 266.84 | PDL 261.50 | PMH 261.89 | PML 261.37**\n- **Untested 15m zones:** above: **262.78** (Wed 12:15 PM minor rejection), then **266.84** (PDH) and **267.69** (Dec 29). Below: **no untested 15m bounce zones** in the recent sessions, because IWM is at its lowest since Dec 17. Older reference levels are **260.26** (Dec 17 low), **259.41** (Dec 16 high), and **255.45** (Dec 16 low).\n- **2m EMA 13/48/200:** 261.57 / 261.62 / 261.91. **Bearish stack**, but the 13 and 48 are very tight, which points to chop near the lows.\n- **Confluence:** PML 261.37 and PDL 261.50 are 0.05% apart, making **261.37–261.50 the pivot**. PMH 261.89 equals the 2m 200 EMA at 261.91, and Wednesday's close at 262.45 sits just under 262.78.\n- **Approx. RTY:** PDH ~2,705 (RTY Wed RTH high 2,707.20), 262.78 ~2,664, Wed close ~2,661, PMH/200 EMA ~2,655, PDL ~2,651 (RTY Wed RTH low 2,653.30), PML ~2,650, 260.26 ~2,639, 255.45 ~2,590. The RTY overnight range is 2,649.20–2,664.50, last 2,650.40.\n- **Game plan (info, not advice):** Break 261.91 and calls toward 262.45–262.78, then 266.84; lose 261.37 and puts toward 260.26, then 259.41.\n\n_History match:_ I didn't attempt one, because there's no GEX or flow data to compare against /workspace/history.\n\n---\n\n## 3. Macro & Calendar (ET)\n- **8:30 AM: initial jobless claims.** Forecast 188K, prior 181K. Low impact in ForexFactory. **It wasn't moved for New Year's Eve**: ForexFactory lists it today, and FRED's calendar also shows today's date. Last week's release was Wed Dec 23.\n- **10:30 AM: EIA natural gas storage.** Forecast −92B, prior −101B. Low impact.\n- **2:00 PM: bond market early close**, as recommended by SIFMA (verified in its Dec 11 notice). **US stocks trade a full session**, 9:30 AM–4:00 PM ET.\n- **Overnight data:** China's official December manufacturing PMI was 49.5 (prior 49.4), and non-manufacturing PMI was 50.0 (prior 49.7). South Korean December CPI was 2.9% y/y, against a 2.7% forecast.\n- **Fed speakers:** none listed in the calendar feed.\n- **Expiration:** today is Thursday, and the December monthly opex was Dec 18, but **today is still an expiration day**. Massive lists standard SPY, QQQ, and IWM calls and puts expiring **Dec 31**, the end of the quarter and year. Cboe lists all three ETFs for its Quarterlys options, and the OCC calendar marks Dec 31 as a quarterly expiration date. This week's Friday weeklies also expire today because tomorrow is a holiday. @Team2Trading trades lightly on expiration days.\n- **Year-end flows:** expect possible quarter- and year-end rebalancing and window dressing, especially into the close. Liquidity is thin, with several overseas markets closed or on half-days.\n- **Tomorrow (Fri Jan 1):** US stocks and bonds are closed for New Year's Day.\n- **Earnings (EarningShark):** before the open today, only **UXIN**. Nine more have no confirmed time (including BZAI, HUBG, MTR, and PRT). Yesterday after the close, the only confirmed report was **OPHI** (EPS −1.89 vs −0.50 estimate). No confirmed after-close reports tonight. **Nothing in earnings should move the indexes.**\n- **Source notes:** the Nasdaq calendar feed didn't return data. EarningShark and ForexFactory covered earnings and the economic calendar. X returned no DeItaone posts since Wednesday's close, so no DeItaone headlines are included.\n\n## 4. Headlines (Financial Juice / X wires, overnight to ~7:50 AM)\n- **Iran:** Reuters reported that oil rose 5% after a report that the **US is weighing new Iran strikes**. zerohedge said Trump is seriously weighing major new strikes, two days after the Cuba strikes. At 1:20 AM ET, Iranian state media cited Iran's army as saying **7 tankers caught fire** after hitting naval mines in the Strait of Hormuz. Iran's foreign minister said Iran is \"ready for war more than anytime before\", then later said there's a path to ending the war if the US is serious. Qatar and Oman discussed de-escalation.\n- **Gulf:** the Houthis demanded the evacuation of a commercial tower in Riyadh, and the Saudi-led coalition said it intercepted a Houthi ballistic missile toward Riyadh. Riyadh later said the danger had passed.\n- **Copper:** White House signed a decree modifying copper imports. zerohedge reported a **15% tariff on refined copper from Jan 1, 2027**, rising to 30% on Jan 1, 2028. FirstSquawk and zerohedge said copper prices surged.\n- **Cuba/Ukraine:** Reuters reported that US intelligence hasn't found that Cuba is developing the missiles Trump cited. Russia's defense ministry said it's observing the Ukraine ceasefire and accused Kyiv of violations.\n- **China:** the PBOC injected 993.5B yuan via overnight reverse repos, and the yuan fixing is again the strongest since July 11, 2022. China criticized the US ban on Chinese cars and extended tariff suspensions on some Canadian goods through 2028.\n- **Tech/semis:** chip stocks lead the pre-market decline: **MU −1.75%, AMD −1.53%, AVGO −1.32%, GOOGL −1.14%, NVDA −0.92%**. TSM is **+0.51%**. American Air and United fell 2.2% and 2.1% (FirstSquawk). Crypto-related stocks rose with Bitcoin.\n- **Other:** traders boosted bets on ECB hikes, favoring two more 25bp hikes in 2027. Europe's ban on Russian LNG is in the headlines (zerohedge).\n\n## 5. Cross-Asset\n- **Futures (7:49 AM bars):** ES 7,348.00, NQ 27,608.25, RTY 2,650.40. Versus Wednesday's 3:59 PM bars: **ES −37.50 (−0.51%)**, **NQ −188.75 (−0.68%)**, **RTY −12.10 (−0.45%)**. All three are below Wednesday's RTH lows.\n- **Futures quotes (delayed, 7:40 AM):** ES 7,355.00 (−0.49%), NQ 27,643.75 (−0.63%), RTY 2,651.50 (−0.45%), versus settlement.\n- **Overnight ranges (since 6:00 PM):** ES 7,347.00–7,393.50, NQ 27,603.50–27,884.00, RTY 2,649.20–2,664.50. ES and NQ hit their highs around 9:51–9:55 PM ET and their lows at 7:49 AM ET.\n- **Asia:** **Tokyo and Korea are closed** (last Wednesday: Nikkei +0.50%, Kospi −1.16%). **Hong Kong and Australia had half-days**: Hang Seng +0.22%, **ASX −0.90%**. Shanghai +0.76%.\n- **Europe:** **Germany (Xetra), Italy, Switzerland, and several other exchanges are closed** (DAX shows Wednesday's +0.35%). **London, Paris, and other Euronext markets have half-days**: FTSE +0.05% (closed 7:30 AM ET), **CAC −0.52%**, Stoxx 50 −0.22%. Paris closes at 8:05 AM ET.\n- **Volatility:** VIX 18.03 (+1.21, +7.19%). The front-month VX future is 19.00 (+3.00%), about 1 point above spot. The curve is still in contango, but the gap is much narrower than yesterday, and volatility is rising. The tone is defensive.\n- **Rates/FX:** 10Y 5.130% (+7.4bp), 2Y 4.894% (+5.5bp), DXY 107.04 (+0.04%).\n- **Commodities:** WTI $80.83 (**+5.85%**), Brent $89.15 (**+5.73%**), gold $3,566.70 (+0.94%). BTC $50,935 (+5.50%).\n\n---\n\n## Takeaway (information, not advice)\n- **Pivots, now acting as resistance:** SPY **726.23–726.93** (~ES 7,348–7,355), QQQ **665.20–665.42** (~NQ 27,607–27,617), and IWM **261.37–261.50** (~RTY 2,650–2,651). Each combines the pre-market low with Wednesday's PDL.\n- **Upside price targets:** the 2m 200 EMAs and pre-market highs, SPY **727.9–728.3**, QQQ **667.6–668.6**, and IWM **261.89–261.91**, then the gap fills at Wednesday's closes (SPY 729.61, QQQ 669.63, IWM 262.45) and the untested Wednesday rejections.\n- **Downside targets:** SPY **724.55**, QQQ **663.36**, and IWM **260.26**.\n- The 2m EMA stacks are **bearish on all three** going into the open. A gap-down below PDL, rising oil and yields, today's expiration, and thin year-end liquidity raise the risk of sharp moves in either direction.\n- **There are no dealer magnets today** because Quant Data is offline. These are price-only levels until the plan is renewed.\n",
+  "takeaway": null,
+  "markdown": "# Post-Data Check: Thu Dec 31, 2026 (8:45 AM ET)\n_As of ~8:47 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, VX front month, US10Y, WTI, DXY, gold, through 8:46 ET), ForexFactory calendar, Financial Juice RSS, X wires (FirstSquawk, DeItaone, zerohedge, Reuters, financialjuice) and @Team2Trading. Quant Data was not rechecked because the 7:46–7:48 AM check today found every plan Expired._\n\n**Alert triggered:** **NO.** Jobless claims came in roughly in line. Futures are slightly green since 8:00 (NQ +0.22%, ES +0.11%, RTY flat). VIX slipped, and no market-moving headline hit after 8:00. All three ETFs dipped a few cents under their pre-market lows at 8:07–8:08 ET, before the data. They recovered, and SPY and QQQ are back above Wednesday's PDL.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **Initial jobless claims: 188K** vs 190K forecast (prior 181K, revised to 182K). Roughly in line, a touch better than expected.\n- **Continuing claims: 1.637M** vs 1.6545M forecast (prior revised to 1.638M). A bit lower than expected.\n- Still to come: **10:30 natural gas storage** (forecast −92B). Bonds close early at **2:00 PM ET**. SPY/QQQ/IWM options expire today, the last trading day of the year.\n\n## 2. Headlines Since 8:00 AM ET\n- 8:30–8:31: the claims prints above. FJ \"US Sentiment: No Santa Rally?\"\n- 8:23: all Mag 7 names are lower pre-market (GOOGL −1%+, NVDA/AMZN/META −0.8%).\n- 8:18–8:25 (overnight recap, not new): **15% tariff on refined copper imports starting Jan 1** (Reuters), oil up as much as 5% on a report that the **US is weighing new Iran strikes**, and Gulf bourses lower.\n- 8:45: Cuba coverage (USAF tankers near GTMO; Reuters sources say US intel hasn't found the missiles Trump cited). No visible market reaction.\n- **@Team2Trading had no new posts** in this window.\n\n## 3. Futures, ETFs, VIX & Yields (7:59 → 8:46 ET)\n- **NQ:** 27,607.75 → **27,668.50** (+0.22%). Range since 8:00 is 27,584.25 (8:07) to 27,668.75 (8:46, at the high).\n- **ES:** 7,350.75 → **7,358.50** (+0.11%). Range is 7,346.25 (8:08) to 7,358.50.\n- **RTY:** 2,650.5 → **2,650.6** (flat). Range is 2,647.2–2,651.0.\n- **VIX:** 17.99 → **17.85**, with an 18.09 high at 8:08. VX front month: 19.05 → 18.93.\n- **US 10Y:** 5.123% → **5.140%**, with a 5.154% high at 8:33. Yields rose slightly on the claims print but stocks shrugged it off. **WTI:** 80.73 → 80.56, still up sharply on the day. DXY 107.05 → 107.17. Gold 3,564 → 3,576.\n- Nothing came near the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY 727.29.** It made a new pre-market low at **726.16** (8:07), 4 cents under the earlier 726.20–726.23 low, then bounced back **above PDL 726.93**. The high since 8:00 is 727.30, still below the **727.9–728.3** ceiling (2m 200 EMA / PMH 728.28). Updated PML: **726.16**.\n- **QQQ 666.67.** New pre-market low at **664.73** (8:07), under PDL 665.42, then it reclaimed the PDL and is at its high since 8:00. Overhead: 2m 200 EMA ~667.6, then **PMH 668.59**. Updated PML: **664.73**.\n- **IWM 261.38.** New pre-market low at **261.13** (8:08), still **below PDL 261.50** and the weakest of the three. PMH is 261.89. Updated PML: **261.13**.\n- These lows were small slips before the data, not breaks on the news. All three are still inside the pre-market range.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:46 AM check found every subscription Expired, so there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. To renew: https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (info, not advice; @Team2Trading rules)\n- No trades before 9:45 ET. Wait for a 15m close beyond PDH/PDL or the pre-market high/low. A break and retest is a continuation; a wick that closes back inside is a rejection.\n- **SPY:** It's back above PDL 726.93. A 15m hold above it, then above 727.9–728.3, opens 729.61 (Wed close), then 732.05. Losing 726.16 opens 724.55, then 718.26.\n- **QQQ:** It reclaimed PDL 665.42. Holding above it, then above 667.6–668.59, opens 669.63, then 671.98. Losing 664.73 opens 663.36.\n- **IWM:** It's still under PDL 261.50 (resistance). It needs a 15m close above 261.50–261.89 to flip. Losing 261.13 opens 260.26, then 259.41.\n- The pre-open bounce is led by QQQ. Oil/Iran headlines and the year-end expiration are still the swing factors.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-31_premarket.md"
+  "source_file": "2026-12-31_postdata.md"
 }
