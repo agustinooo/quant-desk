@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-31T16:23:44-05:00",
-  "count": 184,
+  "updated_at": "2026-12-31T17:10:17-05:00",
+  "count": 185,
   "briefs": [
+    {
+      "date": "2026-12-31",
+      "type": "afterhours",
+      "path": "briefs/2026-12-31_afterhours.json",
+      "md_path": "briefs/2026-12-31_afterhours.md",
+      "generated_at": "2026-12-31T17:00:00-05:00",
+      "summary": "_As of ~5:15 PM ET. Sources: Yahoo Finance (ES/NQ/RTY/CL futures quotes, SPY/QQQ/IWM extended-hours 1m bars), Financial Juice RSS, 4:00 PM close recap (EarningShark earnings list)._"
+    },
     {
       "date": "2026-12-31",
       "type": "close",
