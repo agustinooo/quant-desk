@@ -1,7 +1,15 @@
 {
-  "updated_at": "2027-01-01T08:57:08-05:00",
-  "count": 187,
+  "updated_at": "2027-01-01T16:21:39-05:00",
+  "count": 188,
   "briefs": [
+    {
+      "date": "2027-01-01",
+      "type": "close",
+      "path": "briefs/2027-01-01_close.json",
+      "md_path": "briefs/2027-01-01_close.md",
+      "generated_at": "2027-01-01T18:00:00-05:00",
+      "summary": "There was no session today. NYSE and Nasdaq were closed for New Year's Day, and CME Globex equity index futures (ES/NQ/RTY), crude and gold were shut all day. No cash bonds, no US data, no earnings. S"
+    },
     {
       "date": "2027-01-01",
       "type": "postdata",

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "type": "close",
+  "generated_at": "2027-01-01T18:00:00-05:00",
+  "generated_at_source": "text",
+  "summary": "There was no session today. NYSE and Nasdaq were closed for New Year's Day, and CME Globex equity index futures (ES/NQ/RTY), crude and gold were shut all day. No cash bonds, no US data, no earnings. So there are no closes, ranges, GEX, or 9k+ prints to report, and none of this morning's levels were tested.",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": [
+      "Mon Jan 4: S&P Global Manufacturing PMI (9:45), Construction Spending (10:00), 13- and 26-week bill auctions (11:30).",
+      "Tue Jan 5: ISM Manufacturing PMI 10:00 (forecast 55.1, previous 55.4; Prices Paid forecast 69.5) and JOLTS (forecast 7.75M).",
+      "Wed Jan 6: ADP 8:15 (forecast 45K), S&P Services PMI, EIA crude.",
+      "Thu Jan 7: Jobless claims, trade balance, ISM Services 10:00.",
+      "Fri Jan 8: Nonfarm payrolls and unemployment rate, 8:30."
+    ],
+    "earnings": null,
+    "headlines": [
+      "Oil and Iran: Reuters, via Dawn (Jan 1), reports oil up nearly 7% after Trump's security team met on next steps in the Iran war, on top of Houthi strikes on Saudi Arabia. Brent ~$90, WTI ~$81. Brent was +48% in 2026 and WTI +41%. Analysts point to thin holiday liquidity and the unresolved Strait of Hormuz disruption. Iran says it's \"ready for a return to all-out warfare,\" and Trump has warned he could resume strikes.",
+      "That extends Thursday's inflation scare (oil, copper and tariffs, yields +~14bp). Watch the Sunday 6 PM ET Globex open for a gap."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Close Recap: Fri Jan 1, 2027 (New Year's Day, markets closed)\n\n**There was no session today.** NYSE and Nasdaq were closed for New Year's Day, and CME Globex equity index futures (ES/NQ/RTY), crude and gold were shut all day. No cash bonds, no US data, no earnings. So there are no closes, ranges, GEX, or 9k+ prints to report, and none of this morning's levels were tested.\n- **Globex reopens Sun Jan 3, 6:00 PM ET.** Cash reopens **Mon Jan 4, 9:30 AM ET**.\n- **Quant Data:** I didn't run a pass because no options traded. As of Thursday's recap the plan had expired (every plan showed Expired in billing). It needs renewing before Monday's GEX and flow work: https://v3.quantdata.us/user/settings/billing\n\n## Last session (Thu Dec 31) for reference\n| | Close | % Chg | High | Low |\n|---|---:|---:|---:|---:|\n| SPY | 723.41 | −0.85% | 729.18 | 718.71 |\n| QQQ | 662.52 | −1.06% | 669.53 | 656.97 |\n| IWM | 259.94 | −0.96% | 262.24 | 258.08 |\n| ES (Mar) | ~7,311.00 | −1.09% | 7,393.50 (full session) | 7,272.00 |\n| NQ (Mar) | ~27,482.25 | −1.21% | 27,884.00 (full session) | 27,267.00 |\n| RTY (Mar) | ~2,633.00 | −1.15% | 2,664.50 (full session) | 2,617.10 |\n_The figures come from Thursday's close recap (CNBC). SPX finished 2026 +6.1% after four straight losses into year-end._\n\n## Holiday headlines (driver risk for the Sunday open)\n- **Oil and Iran:** Reuters, via Dawn (Jan 1), reports oil up nearly 7% after Trump's security team met on next steps in the Iran war, on top of Houthi strikes on Saudi Arabia. Brent ~$90, WTI ~$81. Brent was +48% in 2026 and WTI +41%. Analysts point to thin holiday liquidity and the unresolved Strait of Hormuz disruption. Iran says it's \"ready for a return to all-out warfare,\" and Trump has warned he could resume strikes.\n- That extends Thursday's inflation scare (oil, copper and tariffs, yields +~14bp). **Watch the Sunday 6 PM ET Globex open for a gap.**\n\n## Tonight's earnings\nNone (holiday).\n\n## Next session (Mon Jan 4) key levels\nPDH/PDL stay at **Thursday's** levels:\n- **SPY** 729.18 / 718.71. Wednesday's low of ~727 sits overhead.\n- **QQQ** 669.53 / 656.97. Wednesday's low of ~665.4 sits overhead.\n- **IWM** 262.24 / 258.08. Wednesday's low of ~261.5 sits overhead.\nRule: no trades in the pre-market range, wait for a 15m close through PDH/PDL or the PMH/PML, and nothing before 9:45.\n\n## Week ahead (Helious calendar, ET)\n- **Mon Jan 4:** S&P Global Manufacturing PMI (9:45), Construction Spending (10:00), 13- and 26-week bill auctions (11:30).\n- **Tue Jan 5:** **ISM Manufacturing PMI 10:00** (forecast 55.1, previous 55.4; Prices Paid forecast 69.5) and **JOLTS** (forecast 7.75M).\n- **Wed Jan 6:** **ADP 8:15** (forecast 45K), S&P Services PMI, EIA crude.\n- **Thu Jan 7:** Jobless claims, trade balance, **ISM Services 10:00**.\n- **Fri Jan 8:** **Nonfarm payrolls and unemployment rate, 8:30.**\n\n_Sources: this morning's brief and Thursday's close recap (CNBC and Massive data), Reuters via Dawn.com, and the helious.io week-of-Jan-4 calendar._\n",
+  "macro_markdown": null,
+  "source_file": "2027-01-01_close.md"
+}
