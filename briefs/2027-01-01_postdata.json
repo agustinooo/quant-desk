@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "type": "postdata",
+  "generated_at": "2027-01-01T18:00:00-05:00",
+  "generated_at_source": "text",
+  "summary": "Nothing drastic. Markets are closed.",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": "Nothing changes until the Sunday 6 PM ET Globex open. Watch for an ES/NQ gap there given oil and Iran. Monday's 8:00 brief will cover the levels, GEX and the flow."
+    },
+    "QQQ": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": null,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": null,
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# Post-Data Check — Fri Jan 1, 2027 (New Year's Day)\n\n**Nothing drastic. Markets are closed.**\n\n- **8:30 data:** No US economic releases today because of the federal holiday.\n- **Futures, VIX and yields:** CME Globex equity index futures (ES/NQ/RTY) are closed all day, and cash bonds and equities are closed too, so there was no reaction to measure. Globex reopens **Sun Jan 3, 6:00 PM ET**. Cash reopens **Mon Jan 4, 9:30 AM ET**.\n- **SPY/QQQ/IWM:** No session today, so no pre-market high/low. PDH/PDL for Monday are still Thursday's (Dec 31) levels: SPY 729.18 / 718.71, QQQ 669.53 / 656.97, IWM 262.24 / 258.08 (see today's pre-market brief).\n- **Quant Data GEX and 9k+ flow:** Skipped because no options trade today. Dealer positioning is unchanged from Thursday's close. The full pass runs Monday.\n- **Headlines:** Mehr News (citing Reuters, Jan 1) reports Brent +$6.01 (+7.1%) to $90.33 and WTI +$4.51 (+5.9%) to $80.87. The move is tied to the US–Iran conflict and the disruption of shipping through the Strait of Hormuz. Analysts cite thin holiday liquidity, and Trump has warned he could resume strikes. This continues the oil/Iran theme already flagged in the 8:00 brief. It is not a new development since 8:00, but it is a risk to watch for a possible gap when Globex opens Sunday.\n\n**Game plan:** Nothing changes until the Sunday 6 PM ET Globex open. Watch for an ES/NQ gap there given oil and Iran. Monday's 8:00 brief will cover the levels, GEX and the flow.\n",
+  "macro_markdown": null,
+  "source_file": "2027-01-01_postdata.md"
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "type": "postdata",
-  "generated_at": "2026-12-31T08:45:00-05:00",
+  "generated_at": "2027-01-01T18:00:00-05:00",
   "generated_at_source": "text",
-  "summary": "_As of ~8:47 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, VX front month, US10Y, WTI, DXY, gold, through 8:46 ET), ForexFactory calendar, Financial Juice RSS, X wires (FirstSquawk, DeItaone, zerohedge, Reuters, financialjuice) and @Team2Trading. Quant Data was not rechecked because the 7:46–7:48 AM check today found every plan Expired._",
+  "summary": "Nothing drastic. Markets are closed.",
   "futures": {
     "NQ": {
       "last": null,
@@ -27,7 +27,7 @@
   },
   "tickers": {
     "SPY": {
-      "spot": 727.29,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -39,10 +39,10 @@
       "call_walls": [],
       "put_walls": [],
       "dark_pool": [],
-      "game_plan": null
+      "game_plan": "Nothing changes until the Sunday 6 PM ET Globex open. Watch for an ES/NQ gap there given oil and Iran. Monday's 8:00 brief will cover the levels, GEX and the flow."
     },
     "QQQ": {
-      "spot": 666.67,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -57,7 +57,7 @@
       "game_plan": null
     },
     "IWM": {
-      "spot": 261.38,
+      "spot": null,
       "pdh": null,
       "pdl": null,
       "pdc": null,
@@ -98,24 +98,18 @@
   "macro": {
     "calendar": null,
     "earnings": null,
-    "headlines": [
-      "8:30–8:31: the claims prints above. FJ \"US Sentiment: No Santa Rally?\"",
-      "8:23: all Mag 7 names are lower pre-market (GOOGL −1%+, NVDA/AMZN/META −0.8%).",
-      "8:18–8:25 (overnight recap, not new): 15% tariff on refined copper imports starting Jan 1 (Reuters), oil up as much as 5% on a report that the US is weighing new Iran strikes, and Gulf bourses lower.",
-      "8:45: Cuba coverage (USAF tankers near GTMO; Reuters sources say US intel hasn't found the missiles Trump cited). No visible market reaction.",
-      "@Team2Trading had no new posts in this window."
-    ],
+    "headlines": null,
     "cross_asset": {
       "vix": null,
       "us10y": null,
-      "dxy": 107.05,
+      "dxy": null,
       "wti": null,
       "brent": null,
       "gold": null
     }
   },
   "takeaway": null,
-  "markdown": "# Post-Data Check: Thu Dec 31, 2026 (8:45 AM ET)\n_As of ~8:47 AM ET. Sources: CNBC 1-min bars (NQ/ES/RTY futures, SPY/QQQ/IWM pre-market, VIX, VX front month, US10Y, WTI, DXY, gold, through 8:46 ET), ForexFactory calendar, Financial Juice RSS, X wires (FirstSquawk, DeItaone, zerohedge, Reuters, financialjuice) and @Team2Trading. Quant Data was not rechecked because the 7:46–7:48 AM check today found every plan Expired._\n\n**Alert triggered:** **NO.** Jobless claims came in roughly in line. Futures are slightly green since 8:00 (NQ +0.22%, ES +0.11%, RTY flat). VIX slipped, and no market-moving headline hit after 8:00. All three ETFs dipped a few cents under their pre-market lows at 8:07–8:08 ET, before the data. They recovered, and SPY and QQQ are back above Wednesday's PDL.\n\n---\n\n## 1. 8:30 AM Economic Data\n- **Initial jobless claims: 188K** vs 190K forecast (prior 181K, revised to 182K). Roughly in line, a touch better than expected.\n- **Continuing claims: 1.637M** vs 1.6545M forecast (prior revised to 1.638M). A bit lower than expected.\n- Still to come: **10:30 natural gas storage** (forecast −92B). Bonds close early at **2:00 PM ET**. SPY/QQQ/IWM options expire today, the last trading day of the year.\n\n## 2. Headlines Since 8:00 AM ET\n- 8:30–8:31: the claims prints above. FJ \"US Sentiment: No Santa Rally?\"\n- 8:23: all Mag 7 names are lower pre-market (GOOGL −1%+, NVDA/AMZN/META −0.8%).\n- 8:18–8:25 (overnight recap, not new): **15% tariff on refined copper imports starting Jan 1** (Reuters), oil up as much as 5% on a report that the **US is weighing new Iran strikes**, and Gulf bourses lower.\n- 8:45: Cuba coverage (USAF tankers near GTMO; Reuters sources say US intel hasn't found the missiles Trump cited). No visible market reaction.\n- **@Team2Trading had no new posts** in this window.\n\n## 3. Futures, ETFs, VIX & Yields (7:59 → 8:46 ET)\n- **NQ:** 27,607.75 → **27,668.50** (+0.22%). Range since 8:00 is 27,584.25 (8:07) to 27,668.75 (8:46, at the high).\n- **ES:** 7,350.75 → **7,358.50** (+0.11%). Range is 7,346.25 (8:08) to 7,358.50.\n- **RTY:** 2,650.5 → **2,650.6** (flat). Range is 2,647.2–2,651.0.\n- **VIX:** 17.99 → **17.85**, with an 18.09 high at 8:08. VX front month: 19.05 → 18.93.\n- **US 10Y:** 5.123% → **5.140%**, with a 5.154% high at 8:33. Yields rose slightly on the claims print but stocks shrugged it off. **WTI:** 80.73 → 80.56, still up sharply on the day. DXY 107.05 → 107.17. Gold 3,564 → 3,576.\n- Nothing came near the 0.5% threshold.\n\n### Pre-market levels (vs the 8:00 brief)\n- **SPY 727.29.** It made a new pre-market low at **726.16** (8:07), 4 cents under the earlier 726.20–726.23 low, then bounced back **above PDL 726.93**. The high since 8:00 is 727.30, still below the **727.9–728.3** ceiling (2m 200 EMA / PMH 728.28). Updated PML: **726.16**.\n- **QQQ 666.67.** New pre-market low at **664.73** (8:07), under PDL 665.42, then it reclaimed the PDL and is at its high since 8:00. Overhead: 2m 200 EMA ~667.6, then **PMH 668.59**. Updated PML: **664.73**.\n- **IWM 261.38.** New pre-market low at **261.13** (8:08), still **below PDL 261.50** and the weakest of the three. PMH is 261.89. Updated PML: **261.13**.\n- These lows were small slips before the data, not breaks on the news. All three are still inside the pre-market range.\n\n## 4. Dealer Positioning & Options Flow (Quant Data)\n- **Still offline.** The 7:46 AM check found every subscription Expired, so there's no GEX, flip, walls, magnets, or 9,000+ contract prints. Nothing here is invented. To renew: https://v3.quantdata.us/user/settings/billing.\n\n## 5. Game Plan (info, not advice; @Team2Trading rules)\n- No trades before 9:45 ET. Wait for a 15m close beyond PDH/PDL or the pre-market high/low. A break and retest is a continuation; a wick that closes back inside is a rejection.\n- **SPY:** It's back above PDL 726.93. A 15m hold above it, then above 727.9–728.3, opens 729.61 (Wed close), then 732.05. Losing 726.16 opens 724.55, then 718.26.\n- **QQQ:** It reclaimed PDL 665.42. Holding above it, then above 667.6–668.59, opens 669.63, then 671.98. Losing 664.73 opens 663.36.\n- **IWM:** It's still under PDL 261.50 (resistance). It needs a 15m close above 261.50–261.89 to flip. Losing 261.13 opens 260.26, then 259.41.\n- The pre-open bounce is led by QQQ. Oil/Iran headlines and the year-end expiration are still the swing factors.\n",
+  "markdown": "# Post-Data Check — Fri Jan 1, 2027 (New Year's Day)\n\n**Nothing drastic. Markets are closed.**\n\n- **8:30 data:** No US economic releases today because of the federal holiday.\n- **Futures, VIX and yields:** CME Globex equity index futures (ES/NQ/RTY) are closed all day, and cash bonds and equities are closed too, so there was no reaction to measure. Globex reopens **Sun Jan 3, 6:00 PM ET**. Cash reopens **Mon Jan 4, 9:30 AM ET**.\n- **SPY/QQQ/IWM:** No session today, so no pre-market high/low. PDH/PDL for Monday are still Thursday's (Dec 31) levels: SPY 729.18 / 718.71, QQQ 669.53 / 656.97, IWM 262.24 / 258.08 (see today's pre-market brief).\n- **Quant Data GEX and 9k+ flow:** Skipped because no options trade today. Dealer positioning is unchanged from Thursday's close. The full pass runs Monday.\n- **Headlines:** Mehr News (citing Reuters, Jan 1) reports Brent +$6.01 (+7.1%) to $90.33 and WTI +$4.51 (+5.9%) to $80.87. The move is tied to the US–Iran conflict and the disruption of shipping through the Strait of Hormuz. Analysts cite thin holiday liquidity, and Trump has warned he could resume strikes. This continues the oil/Iran theme already flagged in the 8:00 brief. It is not a new development since 8:00, but it is a risk to watch for a possible gap when Globex opens Sunday.\n\n**Game plan:** Nothing changes until the Sunday 6 PM ET Globex open. Watch for an ES/NQ gap there given oil and Iran. Monday's 8:00 brief will cover the levels, GEX and the flow.\n",
   "macro_markdown": null,
-  "source_file": "2026-12-31_postdata.md"
+  "source_file": "2027-01-01_postdata.md"
 }

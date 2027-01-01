@@ -1,7 +1,15 @@
 {
-  "updated_at": "2027-01-01T07:46:26-05:00",
-  "count": 186,
+  "updated_at": "2027-01-01T08:57:08-05:00",
+  "count": 187,
   "briefs": [
+    {
+      "date": "2027-01-01",
+      "type": "postdata",
+      "path": "briefs/2027-01-01_postdata.json",
+      "md_path": "briefs/2027-01-01_postdata.md",
+      "generated_at": "2027-01-01T18:00:00-05:00",
+      "summary": "Nothing drastic. Markets are closed."
+    },
     {
       "date": "2027-01-01",
       "type": "premarket",
