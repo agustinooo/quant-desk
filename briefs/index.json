@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-31T17:10:17-05:00",
-  "count": 185,
+  "updated_at": "2027-01-01T07:46:26-05:00",
+  "count": 186,
   "briefs": [
+    {
+      "date": "2027-01-01",
+      "type": "premarket",
+      "path": "briefs/2027-01-01_premarket.json",
+      "md_path": "briefs/2027-01-01_premarket.md",
+      "generated_at": "2027-01-01T18:00:00-05:00",
+      "summary": "MARKETS CLOSED TODAY. NYSE/Nasdaq are closed for New Year's Day. CME Globex equity index futures (ES/NQ/RTY/MES/MNQ), plus crude and gold, are closed all day. Globex reopens Sun Jan 3 at 6:00 PM ET. C"
+    },
     {
       "date": "2026-12-31",
       "type": "afterhours",
