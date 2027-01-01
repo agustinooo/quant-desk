@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T16:21:39-05:00",
-  "count": 188,
+  "updated_at": "2027-01-01T17:06:45-05:00",
+  "count": 189,
   "briefs": [
     {
       "date": "2027-01-01",
@@ -25,6 +25,14 @@
       "md_path": "briefs/2027-01-01_premarket.md",
       "generated_at": "2027-01-01T18:00:00-05:00",
       "summary": "MARKETS CLOSED TODAY. NYSE/Nasdaq are closed for New Year's Day. CME Globex equity index futures (ES/NQ/RTY/MES/MNQ), plus crude and gold, are closed all day. Globex reopens Sun Jan 3 at 6:00 PM ET. C"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "afterhours",
+      "path": "briefs/2027-01-01_afterhours.json",
+      "md_path": "briefs/2027-01-01_afterhours.md",
+      "generated_at": "2027-01-01T17:00:00-05:00",
+      "summary": "_As of ~5:10 PM ET. Sources: CME holiday schedule (gameoffutures.com), X News, Korea Economic Daily via Bloomingbit, today's close recap. The Financial Juice RSS feed has shut down (it now says \"use t"
     },
     {
       "date": "2026-12-31",

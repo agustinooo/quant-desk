@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "type": "afterhours",
+  "generated_at": "2027-01-01T17:00:00-05:00",
+  "generated_at_source": "text",
+  "summary": "_As of ~5:10 PM ET. Sources: CME holiday schedule (gameoffutures.com), X News, Korea Economic Daily via Bloomingbit, today's close recap. The Financial Juice RSS feed has shut down (it now says \"use the FinancialJuice API instead\"), so no FJ headlines went into this check._",
+  "futures": {
+    "NQ": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "ES": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    },
+    "RTY": {
+      "last": null,
+      "change_pct": null,
+      "high": null,
+      "low": null
+    }
+  },
+  "tickers": {
+    "SPY": {
+      "spot": 723.41,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "QQQ": {
+      "spot": 662.52,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    },
+    "IWM": {
+      "spot": 259.94,
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "net_gex_b": null,
+      "flip": null,
+      "sign_change": null,
+      "call_walls": [],
+      "put_walls": [],
+      "dark_pool": [],
+      "game_plan": null
+    }
+  },
+  "futures_levels": {
+    "NQ": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    },
+    "ES": {
+      "pdh": null,
+      "pdl": null,
+      "pdc": null,
+      "pmh": null,
+      "pml": null,
+      "ratio_to_etf": null,
+      "approximate": true,
+      "basis": null
+    }
+  },
+  "big_flow": [],
+  "macro": {
+    "calendar": null,
+    "earnings": null,
+    "headlines": [
+      "Strait of Hormuz: reports say 13–15 vessels were hit or disabled over the past two days (Thursday's figure was 7). Iran's Navy blames naval mines.",
+      "Iran: Trump told Qatar's Emir that Iran \"must face punishment,\" and the Emir urged de-escalation. Iran's security chief Rezaei warned of an \"unprecedented response\" to any aggression. No new US strike has been reported.",
+      "Tariffs in effect Jan 1: 15% on refined copper (rising to 30% in 2028), Canadian auto tariffs raised to 35%, and duties on cabinets and vanities doubled to 50%. Most of this was already flagged Thursday.",
+      "Rates: the 10-year ended 2026 near 5.20%, a roughly 25-year high. Brent ~$90, WTI ~$81 (Thursday's settles)."
+    ],
+    "cross_asset": {
+      "vix": null,
+      "us10y": null,
+      "dxy": null,
+      "wti": null,
+      "brent": null,
+      "gold": null
+    }
+  },
+  "takeaway": null,
+  "markdown": "# After-Hours Check: Fri Jan 1, 2027 (5:00 PM ET)\n_As of ~5:10 PM ET. Sources: CME holiday schedule (gameoffutures.com), X News, Korea Economic Daily via Bloomingbit, today's close recap. The Financial Juice RSS feed has shut down (it now says \"use the FinancialJuice API instead\"), so no FJ headlines went into this check._\n\n**Verdict: QUIET. No alert sent.** New Year's Day: cash markets and CME Globex (ES/NQ/RTY) were closed all day, so there was no after-hours trading to measure and no earnings came out. **Globex reopens Sun Jan 3 at 6:00 PM ET. Cash reopens Mon Jan 4 at 9:30 AM ET.**\n\n## 1. Futures & ETFs vs the close\nNo trading today. The reference is still Thursday's close: SPY 723.41, QQQ 662.52, IWM 259.94, ES ~7,311, NQ ~27,482, RTY ~2,633.\n\n## 2. After-close earnings\nNone (holiday).\n\n## 3. Holiday headlines (X News, Jan 1). Risk for the Sunday open\n- **Strait of Hormuz:** reports say 13–15 vessels were hit or disabled over the past two days (Thursday's figure was 7). Iran's Navy blames naval mines.\n- **Iran:** Trump told Qatar's Emir that Iran \"must face punishment,\" and the Emir urged de-escalation. Iran's security chief Rezaei warned of an \"unprecedented response\" to any aggression. **No new US strike has been reported.**\n- **Tariffs in effect Jan 1:** 15% on refined copper (rising to 30% in 2028), Canadian auto tariffs raised to 35%, and duties on cabinets and vanities doubled to 50%. Most of this was already flagged Thursday.\n- **Rates:** the 10-year ended 2026 near 5.20%, a roughly 25-year high. Brent ~$90, WTI ~$81 (Thursday's settles).\n\n## What it means for Monday\nThe levels from today's close recap don't change. **SPY 729.18/718.71, QQQ 669.53/656.97, IWM 262.24/258.08** (Thursday's PDH/PDL). If Iran or Hormuz escalates further, the Sunday 6 PM open could gap down, with oil up and small caps weakest. If de-escalation headlines land, expect a relief gap. Wait for a 15m close through PDH/PDL or PMH/PML.\n\n_Quant Data plan shows Expired. Renew it before Monday's GEX and flow work._\n",
+  "macro_markdown": null,
+  "source_file": "2027-01-01_afterhours.md"
+}
